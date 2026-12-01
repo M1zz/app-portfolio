@@ -10,6 +10,9 @@ on:
       - 'scripts/build-service-check.py'
       - 'scripts/build-personas.py'
       - 'scripts/personas.json'
+      - 'scripts/build-buyers.py'
+      - 'scripts/buyers.json'
+      - 'scripts/paywall-plans.json'
       - 'scripts/showcase-content.json'
       - 'scripts/hub-links.json'
       - 'scripts/paywalls.json'
@@ -51,6 +54,9 @@ jobs:
 
       - name: Build personas page (앱이 사람이라면)
         run: python3 scripts/build-personas.py
+
+      - name: Build buyers page (누가 왜 돈을 낼까)
+        run: python3 scripts/build-buyers.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
