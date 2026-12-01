@@ -1,0 +1,3839 @@
+{
+ "checkedAt": "2026-12-02",
+ "territory": "KOR",
+ "_comment": "App Store Connect 실데이터 — sync-store-prices.py 가 쓴다. state 가 APPROVED 인 것이 판매 중.",
+ "apps": {
+  "bookmark-shot": [
+   {
+    "id": "com.leeo.bookmarkshot.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.plus.monthly",
+    "name": "Bookmark Shot Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.plus.weekly",
+    "name": "Bookmark Shot Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.plus.yearly",
+    "name": "Bookmark Shot Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.monthly",
+    "name": "Bookmark Shot Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.upgrade",
+    "name": "Pro Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.weekly",
+    "name": "Bookmark Shot Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.pro.yearly",
+    "name": "Bookmark Shot Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.bookmarkshot.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "burning-my-life": [
+   {
+    "id": "com.burningparchment.app.gift.plus",
+    "name": "com.burningparchment.app.gift.plus",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "22000"
+   },
+   {
+    "id": "com.burningparchment.app.gift.pro",
+    "name": "com.burningparchment.app.gift.pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "49000"
+   },
+   {
+    "id": "com.burningparchment.app.plus",
+    "name": "com.burningparchment.app.plus",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.burningparchment.app.plus.yearly",
+    "name": "com.burningparchment.app.plus.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "7700"
+   },
+   {
+    "id": "com.burningparchment.app.pro",
+    "name": "com.burningparchment.app.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "49000"
+   },
+   {
+    "id": "com.burningparchment.app.pro.yearly",
+    "name": "com.burningparchment.app.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.burningparchment.app.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.burningparchment.app.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.burningparchment.app.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "clip-keyboard": [
+   {
+    "id": "com.Ysoup.TokenMemo.forever",
+    "name": "언제나 평생 패스",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "149000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.forever.upgrade",
+    "name": "언제나 평생 패스 (평생 Pro 보유)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "119000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.forever.yearly",
+    "name": "언제나 패스 연 구독",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "49000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.gift.plus",
+    "name": "com.Ysoup.TokenMemo.gift.plus",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "20000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.gift.pro",
+    "name": "com.Ysoup.TokenMemo.gift.pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "39000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "1100"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "6600"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro",
+    "name": "com.Ysoup.TokenMemo.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro.graduate",
+    "name": "Pro 평생 (구독 졸업)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "27000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro.halfoff",
+    "name": "ClipKeyboard Pro (반값)",
+    "type": "NON_CONSUMABLE",
+    "state": "DEVELOPER_REMOVED_FROM_SALE",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "2200"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro.upgrade",
+    "name": "com.Ysoup.TokenMemo.pro.upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "19000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.pro.yearly",
+    "name": "com.Ysoup.TokenMemo.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.slots5",
+    "name": "슬롯5",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "20000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.slots5.pack",
+    "name": "com.Ysoup.TokenMemo.slots5.pack",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.tip.large",
+    "name": "com.Ysoup.TokenMemo.tip.large",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.tip.medium",
+    "name": "com.Ysoup.TokenMemo.tip.medium",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.tip.small",
+    "name": "com.Ysoup.TokenMemo.tip.small",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   },
+   {
+    "id": "com.Ysoup.TokenMemo.twodevice",
+    "name": "com.Ysoup.TokenMemo.twodevice",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "11000"
+   }
+  ],
+  "cooltime": [
+   {
+    "id": "com.Ysoup.CoolTime.plus.lifetime",
+    "name": "CoolTime Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.plus.monthly",
+    "name": "CoolTime Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.plus.weekly",
+    "name": "CoolTime Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.plus.yearly",
+    "name": "CoolTime Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.pro.graduate",
+    "name": "CoolTime Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.pro.monthly",
+    "name": "CoolTime Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.pro.weekly",
+    "name": "CoolTime Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.pro.yearly",
+    "name": "CoolTime Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.CoolTime.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   },
+   {
+    "id": "com.cooltime.pro.lifetime",
+    "name": "평생구매",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   }
+  ],
+  "daily-compliment": [
+   {
+    "id": "com.leeo.JuJob.pro.graduate",
+    "name": "Daily Hype Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.JuJob.pro.lifetime",
+    "name": "Daily Hype Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.JuJob.pro.monthly",
+    "name": "Daily Hype Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.JuJob.pro.weekly",
+    "name": "Daily Hype Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.JuJob.pro.yearly",
+    "name": "Daily Hype Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.JuJob.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.JuJob.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.JuJob.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "donkko-mart": [
+   {
+    "id": "com.dontgomart.Coffee",
+    "name": "Badge",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.dontgomart.tip.cake",
+    "name": "Cake",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "6600"
+   },
+   {
+    "id": "com.dontgomart.tip.coffee",
+    "name": "Coffee",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   },
+   {
+    "id": "com.dontgomart.tip.meal",
+    "name": "Meal",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "12000"
+   },
+   {
+    "id": "com.leeo.DontGoMart.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.DontGoMart.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.DontGoMart.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.DontGoMart.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.DontGoMart.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.DontGoMart.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.DontGoMart.pro.upgrade",
+    "name": "Pro Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.DontGoMart.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.DontGoMart.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   }
+  ],
+  "double-reminder": [
+   {
+    "id": "com.xa.toki.forever",
+    "name": "Forever Pass",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "149000"
+   },
+   {
+    "id": "com.xa.toki.forever.graduate",
+    "name": "Forever Pass for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "99000"
+   },
+   {
+    "id": "com.xa.toki.forever.upgrade",
+    "name": "Forever Pass for Pro Owners",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "119000"
+   },
+   {
+    "id": "com.xa.toki.forever.yearly",
+    "name": "Forever Pass Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "49000"
+   },
+   {
+    "id": "com.xa.toki.gift.plus",
+    "name": "Gift Remember",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "14000"
+   },
+   {
+    "id": "com.xa.toki.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "27000"
+   },
+   {
+    "id": "com.xa.toki.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "4400"
+   },
+   {
+    "id": "com.xa.toki.pro",
+    "name": "com.xa.toki.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "27000"
+   },
+   {
+    "id": "com.xa.toki.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "19000"
+   },
+   {
+    "id": "com.xa.toki.pro.upgrade",
+    "name": "com.xa.toki.pro.upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "13000"
+   },
+   {
+    "id": "com.xa.toki.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.xa.toki.remember",
+    "name": "com.xa.toki.remember",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "14000"
+   },
+   {
+    "id": "com.xa.toki.tip.large",
+    "name": "Tip Large",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "5500"
+   },
+   {
+    "id": "com.xa.toki.tip.medium",
+    "name": "Tip Medium",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "3300"
+   },
+   {
+    "id": "com.xa.toki.tip.small",
+    "name": "Tip Small",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "family-bank": [
+   {
+    "id": "com.family.FamilyBank.plus",
+    "name": "SukSuk Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.family.FamilyBank.plus.monthly",
+    "name": "SukSuk Plus (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.family.FamilyBank.plus.weekly",
+    "name": "SukSuk Plus (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.family.FamilyBank.plus.yearly",
+    "name": "SukSuk Plus (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.family.FamilyBank.pro",
+    "name": "SukSuk Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.family.FamilyBank.pro.graduate",
+    "name": "SukSuk Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.family.FamilyBank.pro.monthly",
+    "name": "SukSuk Pro (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.family.FamilyBank.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.family.FamilyBank.pro.weekly",
+    "name": "SukSuk Pro (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.family.FamilyBank.pro.yearly",
+    "name": "SukSuk Pro (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.family.FamilyBank.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.family.FamilyBank.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.family.FamilyBank.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "family-court": [
+   {
+    "id": "com.family.familycourt.pro",
+    "name": "Family Court Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.family.familycourt.pro.graduate",
+    "name": "Family Court Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.family.familycourt.pro.monthly",
+    "name": "Family Court Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.family.familycourt.pro.weekly",
+    "name": "Family Court Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.family.familycourt.pro.yearly",
+    "name": "Family Court Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.family.familycourt.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.family.familycourt.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.family.familycourt.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "fire-tracker": [
+   {
+    "id": "com.devkoan.FireTracker.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "229000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.plus",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro",
+    "name": "com.devkoan.FireTracker.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "65000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro.upgrade",
+    "name": "Pro Lifetime Upgrade from Plus",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "29000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.FireTracker.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.FireTracker.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.FireTracker.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "flip-book": [
+   {
+    "id": "com.leeo.RotoscopeiPad.gift.pro",
+    "name": "Gift Lifetime Pass",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.RotoscopeiPad.lifetime",
+    "name": "com.leeo.RotoscopeiPad.lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.RotoscopeiPad.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.RotoscopeiPad.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.RotoscopeiPad.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "footprint-diary": [
+   {
+    "id": "com.leeo.FootprintDiary.plus",
+    "name": "Buktu Buktu Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.plus.monthly",
+    "name": "Buktu Buktu Plus (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.plus.weekly",
+    "name": "Buktu Buktu Plus (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.plus.yearly",
+    "name": "Buktu Buktu Plus (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro",
+    "name": "Buktu Buktu Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "52000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro.graduate",
+    "name": "Buktu Buktu Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro.monthly",
+    "name": "Buktu Buktu Pro (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro.weekly",
+    "name": "Buktu Buktu Pro (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.pro.yearly",
+    "name": "Buktu Buktu Pro (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.FootprintDiary.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "geusaie": [
+   {
+    "id": "com.leeo.geusaie.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.pro.monthly",
+    "name": "Geusaie Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.pro.weekly",
+    "name": "Geusaie Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.pro.yearly",
+    "name": "Geusaie Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.geusaie.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   }
+  ],
+  "hands-free-metronome": [
+   {
+    "id": "com.leeo.HandsFreeMetronome.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.HandsFreeMetronome.pro.lifetime",
+    "name": "com.leeo.HandsFreeMetronome.pro.lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.HandsFreeMetronome.pro.yearly",
+    "name": "com.leeo.HandsFreeMetronome.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.HandsFreeMetronome.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.HandsFreeMetronome.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.HandsFreeMetronome.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "hig-gym": [
+   {
+    "id": "com.leeo.higgym.pro",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "66000"
+   },
+   {
+    "id": "com.leeo.higgym.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "9900"
+   },
+   {
+    "id": "com.leeo.higgym.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2900"
+   },
+   {
+    "id": "com.leeo.higgym.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.higgym.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.higgym.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "junior-mistakes": [
+   {
+    "id": "com.leeo.JuniorDevMistakes.pro.1lifetime",
+    "name": "com.leeo.JuniorDevMistakes.pro.1lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "33000"
+   },
+   {
+    "id": "com.leeo.JuniorDevMistakes.pro.1monthly",
+    "name": "com.leeo.JuniorDevMistakes.pro.1monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.JuniorDevMistakes.pro.1yearly",
+    "name": "com.leeo.JuniorDevMistakes.pro.1yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.JuniorDevMistakes.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.JuniorDevMistakes.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.JuniorDevMistakes.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "kid-calendar": [
+   {
+    "id": "com.devkoan.CalendarSnap.plus",
+    "name": "Kids Schedule Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.plus.monthly",
+    "name": "Kids Schedule Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.plus.weekly",
+    "name": "Kids Schedule Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.plus.yearly",
+    "name": "Kids Schedule Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro",
+    "name": "Kids Schedule Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "52000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro.graduate",
+    "name": "Kids Schedule Pro Lifetime (Subscriber)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro.monthly",
+    "name": "Kids Schedule Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro.upgrade",
+    "name": "Upgrade to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro.weekly",
+    "name": "Kids Schedule Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.pro.yearly",
+    "name": "Kids Schedule Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.CalendarSnap.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "korea-navi": [
+   {
+    "id": "com.kora.leeo.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.kora.leeo.pro",
+    "name": "com.kora.leeo.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.kora.leeo.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.kora.leeo.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.kora.leeo.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "lecture-q": [
+   {
+    "id": "com.lectureq.LectureQ.plus",
+    "name": "LectureQ Plus (Lifetime)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.plus.monthly",
+    "name": "LectureQ Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.lectureq.LectureQ.plus.weekly",
+    "name": "LectureQ Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.lectureq.LectureQ.plus.yearly",
+    "name": "LectureQ Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro",
+    "name": "LectureQ Pro (Lifetime)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro.graduate",
+    "name": "LectureQ Pro Lifetime (Subscribers)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro.monthly",
+    "name": "LectureQ Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro.upgrade",
+    "name": "Upgrade to LectureQ Pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro.weekly",
+    "name": "LectureQ Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.lectureq.LectureQ.pro.yearly",
+    "name": "LectureQ Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.lectureq.LectureQ.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.lectureq.LectureQ.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "leeocon": [],
+  "life-restaurant": [
+   {
+    "id": "com.Ysoup.restaurantmap.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.upgrade",
+    "name": "Plus to Pro Lifetime Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.restaurantmap.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "moonlit-arcade": [
+   {
+    "id": "com.example.MoonlitOrder.pro",
+    "name": "Moonlit Arcade Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.example.MoonlitOrder.pro.graduate",
+    "name": "Moonlit Arcade Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.example.MoonlitOrder.pro.monthly",
+    "name": "Moonlit Arcade Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.example.MoonlitOrder.pro.weekly",
+    "name": "Moonlit Arcade Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.example.MoonlitOrder.pro.yearly",
+    "name": "Moonlit Arcade Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.example.MoonlitOrder.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.example.MoonlitOrder.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.example.MoonlitOrder.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "pixel-mimi": [
+   {
+    "id": "com.hantam.pro.monthly",
+    "name": "com.hantam.pro.monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "7700"
+   },
+   {
+    "id": "com.hantam.pro.yearly",
+    "name": "com.hantam.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "22000"
+   },
+   {
+    "id": "com.leeo.PixelMe.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.leeo.PixelMe.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.leeo.PixelMe.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.PixelMe.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "14000"
+   },
+   {
+    "id": "com.leeo.PixelMe.pro.graduate",
+    "name": "Pro Lifetime Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.leeo.PixelMe.pro.upgrade",
+    "name": "Pro Upgrade from Plus",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "29000"
+   },
+   {
+    "id": "com.leeo.PixelMe.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "3300"
+   },
+   {
+    "id": "com.pixelme.pro.lifetime",
+    "name": "com.pixelme.pro.lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "65000"
+   },
+   {
+    "id": "com.pixelme.pro.monthly",
+    "name": "com.pixelme.pro.monthly",
+    "type": "NON_CONSUMABLE",
+    "state": "DEVELOPER_REMOVED_FROM_SALE",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.pixelme.pro.weekly",
+    "name": "com.pixelme.pro.weekly",
+    "type": "NON_CONSUMABLE",
+    "state": "DEVELOPER_REMOVED_FROM_SALE",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.pixelme.pro.yearly",
+    "name": "com.pixelme.pro.yearly",
+    "type": "NON_CONSUMABLE",
+    "state": "DEVELOPER_REMOVED_FROM_SALE",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.pixelme.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.pixelme.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.pixelme.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "punching": [
+   {
+    "id": "com.devkoan.StampCamera.plus.lifetime",
+    "name": "Plus 평생",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.plus.monthly",
+    "name": "Punching Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.StampCamera.plus.weekly",
+    "name": "Punching Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.devkoan.StampCamera.plus.yearly",
+    "name": "Punching Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.graduate",
+    "name": "Punching Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.lifetime",
+    "name": "Pro 평생",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.monthly",
+    "name": "Punching Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.weekly",
+    "name": "Punching Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.devkoan.StampCamera.pro.yearly",
+    "name": "Punching Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.StampCamera.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.StampCamera.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "rainbow-of-desire": [
+   {
+    "id": "com.example.ScheduleDensityApp.gift.plus",
+    "name": "Plus 선물",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "15000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.gift.pro",
+    "name": "Pro 선물",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "66000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.plus",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "14000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.plus.annual",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "4400"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.pro",
+    "name": "com.example.ScheduleDensityApp.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "25000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.pro.annual",
+    "name": "com.example.ScheduleDensityApp.pro.annual",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "25000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "19000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.pro.monthly",
+    "name": "com.example.ScheduleDensityApp.pro.monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "13000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.example.ScheduleDensityApp.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "rainbow-workshop": [
+   {
+    "id": "com.devkoan.ScheduleDensityApp.plus",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "15000"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.pro.graduate",
+    "name": "Pro Lifetime (Subscribers)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.pro.monthly",
+    "name": "com.devkoan.ScheduleDensityApp.pro.monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.pro.upgrade",
+    "name": "Pro Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "15000"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.pro.yearly",
+    "name": "com.devkoan.ScheduleDensityApp.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "25000"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.sync",
+    "name": "com.devkoan.ScheduleDensityApp.sync",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.devkoan.ScheduleDensityApp.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   }
+  ],
+  "rebound-journal": [
+   {
+    "id": "com.leeo.ReboundJournal.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.pro",
+    "name": "ZinggumDol Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.pro.monthly",
+    "name": "Mochimo Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "1500"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.pro.yearly",
+    "name": "Mochimo Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "9900"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.ReboundJournal.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "relax-on": [
+   {
+    "id": "com.leeo.LullabyRecipe.pro.lifetime",
+    "name": "Premium Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.LullabyRecipe.pro.yearly",
+    "name": "Premium Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.LullabyRecipe.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.LullabyRecipe.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.LullabyRecipe.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   },
+   {
+    "id": "month",
+    "name": "month",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "1100"
+   }
+  ],
+  "sanoramyeon": [
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "14000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "43000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.lifetime",
+    "name": "com.devkoan.IndonesianSmallTalk.pro.lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "65000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "7700"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.upgrade",
+    "name": "Plus to Pro Lifetime Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "29000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.pro.yearly",
+    "name": "com.devkoan.IndonesianSmallTalk.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "22000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.IndonesianSmallTalk.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "shared-day-designer": [
+   {
+    "id": "com.Ysoup.LeaveWise.family.yearly",
+    "name": "com.Ysoup.LeaveWise.family.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "49000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.gift.plus",
+    "name": "Gift Plus",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "52000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.gift.pro",
+    "name": "Gift Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "99000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.plus",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "52000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.plus.annual",
+    "name": "com.Ysoup.LeaveWise.plus.annual",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro",
+    "name": "com.Ysoup.LeaveWise.pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "99000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro.graduate",
+    "name": "Pro Lifetime (Subscribers)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "69000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "9900"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro.upgrade",
+    "name": "Pro Upgrade (Lifetime)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "49000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "3300"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.pro.yearly",
+    "name": "com.Ysoup.LeaveWise.pro.yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "33000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.Ysoup.LeaveWise.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "sight-singer": [
+   {
+    "id": "com.devkoan.StaffSinger.pro.graduate",
+    "name": "StaffSinger Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.pro.lifetime",
+    "name": "StaffSinger Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.pro.monthly",
+    "name": "StaffSinger Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.pro.weekly",
+    "name": "StaffSinger Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.pro.yearly",
+    "name": "StaffSinger Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.StaffSinger.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "sky-dex": [
+   {
+    "id": "com.leeo.SkyDex.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.SkyDex.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.SkyDex.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.SkyDex.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.upgrade",
+    "name": "Pro Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.SkyDex.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.leeo.SkyDex.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.SkyDex.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.SkyDex.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "slide-snap": [
+   {
+    "id": "com.leeo.slidesnap.gift.plus",
+    "name": "Gift CatchSlide Plus",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "25000"
+   },
+   {
+    "id": "com.leeo.slidesnap.gift.pro",
+    "name": "Gift CatchSlide Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "44000"
+   },
+   {
+    "id": "com.leeo.slidesnap.plus",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "25000"
+   },
+   {
+    "id": "com.leeo.slidesnap.plus.monthly",
+    "name": "Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.slidesnap.plus.weekly",
+    "name": "Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.slidesnap.plus.yearly",
+    "name": "Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "44000"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "29000"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro.upgrade",
+    "name": "Pro Upgrade from Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.slidesnap.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.slidesnap.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.slidesnap.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.slidesnap.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "sticky-presenter-remote": [
+   {
+    "id": "com.leeo.StickyPresenter.Remote.pro.graduate",
+    "name": "Remote Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.pro.lifetime",
+    "name": "Remote Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.pro.monthly",
+    "name": "Remote Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.pro.weekly",
+    "name": "Remote Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.pro.yearly",
+    "name": "Remote Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.Remote.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   }
+  ],
+  "sticky-presenter": [
+   {
+    "id": "com.leeo.StickyPresenter.mac.plus.lifetime",
+    "name": "Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.plus.monthly",
+    "name": "StickyPresenter Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.plus.weekly",
+    "name": "StickyPresenter Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.plus.yearly",
+    "name": "StickyPresenter Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.monthly",
+    "name": "StickyPresenter Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.upgrade",
+    "name": "Pro Upgrade",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.weekly",
+    "name": "StickyPresenter Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.mac.pro.yearly",
+    "name": "StickyPresenter Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.leeo.StickyPresenter.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   }
+  ],
+  "sunflower": [
+   {
+    "id": "com.leeo.sunflower.pro.graduate",
+    "name": "Sunflower Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.sunflower.pro.lifetime",
+    "name": "Sunflower Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.sunflower.pro.monthly",
+    "name": "Sunflower Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.sunflower.pro.weekly",
+    "name": "Sunflower Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.sunflower.pro.yearly",
+    "name": "Sunflower Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.sunflower.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.sunflower.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.sunflower.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "tap-clip-keyboard": [
+   {
+    "id": "com.ysoup.TokenMemo.tap.plus",
+    "name": "ClipKeyboard Mac Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.plus.monthly",
+    "name": "ClipKeyboard Mac Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.plus.weekly",
+    "name": "ClipKeyboard Mac Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.plus.yearly",
+    "name": "ClipKeyboard Mac Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro",
+    "name": "ClipKeyboard Mac Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro.graduate",
+    "name": "ClipKeyboard Mac Pro Graduate Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro.monthly",
+    "name": "ClipKeyboard Mac Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "월",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro.upgrade",
+    "name": "ClipKeyboard Mac Pro Upgrade from Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "평생",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro.weekly",
+    "name": "ClipKeyboard Mac Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "주",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.pro.yearly",
+    "name": "ClipKeyboard Mac Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "READY_TO_SUBMIT",
+    "period": "연",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   },
+   {
+    "id": "com.ysoup.TokenMemo.tap.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "READY_TO_SUBMIT",
+    "period": "1회",
+    "krw": null
+   }
+  ],
+  "tetra-tint": [
+   {
+    "id": "com.leeo.TetraTint.plus",
+    "name": "TetraTint Plus (Lifetime)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.TetraTint.plus.monthly",
+    "name": "TetraTint Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.TetraTint.plus.weekly",
+    "name": "TetraTint Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.TetraTint.plus.yearly",
+    "name": "TetraTint Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro",
+    "name": "TetraTint Pro (Lifetime)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "52000"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro.graduate",
+    "name": "TetraTint Pro Lifetime (Subscribers)",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro.monthly",
+    "name": "TetraTint Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro.upgrade",
+    "name": "Upgrade to TetraTint Pro",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro.weekly",
+    "name": "TetraTint Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.TetraTint.pro.yearly",
+    "name": "TetraTint Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.TetraTint.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.TetraTint.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.TetraTint.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "think-flow": [
+   {
+    "id": "com.leeo.thinkflow.pro",
+    "name": "ThinkFlow Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.thinkflow.pro.graduate",
+    "name": "ThinkFlow Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.thinkflow.pro.monthly",
+    "name": "ThinkFlow Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.thinkflow.pro.weekly",
+    "name": "ThinkFlow Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.thinkflow.pro.yearly",
+    "name": "ThinkFlow Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.thinkflow.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.thinkflow.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.thinkflow.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "three-meals": [
+   {
+    "id": "com.ysoup.routinecamera.gift.pro",
+    "name": "Gift Sekki Pro",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "66000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.plus.lifetime",
+    "name": "Sekki Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "33000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.plus.monthly",
+    "name": "Sekki Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "1100"
+   },
+   {
+    "id": "com.ysoup.routinecamera.plus.yearly",
+    "name": "Sekki Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.pro.lifetime",
+    "name": "Sekki Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "66000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.pro.monthly",
+    "name": "Sekki Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.ysoup.routinecamera.pro.yearly",
+    "name": "Sekki Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "25000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.ysoup.routinecamera.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "7700"
+   },
+   {
+    "id": "com.ysoup.routinecamera.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "3300"
+   }
+  ],
+  "wifi-snap": [
+   {
+    "id": "com.leeo.wifisnap.plus",
+    "name": "MyFi Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.wifisnap.plus.monthly",
+    "name": "MyFi Plus Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.wifisnap.plus.weekly",
+    "name": "MyFi Plus Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.wifisnap.plus.yearly",
+    "name": "MyFi Plus Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro",
+    "name": "MyFi Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "39000"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro.graduate",
+    "name": "Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro.monthly",
+    "name": "MyFi Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro.upgrade",
+    "name": "Upgrade to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro.weekly",
+    "name": "MyFi Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.wifisnap.pro.yearly",
+    "name": "MyFi Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "13000"
+   },
+   {
+    "id": "com.leeo.wifisnap.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.wifisnap.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.wifisnap.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "worry-parking": [
+   {
+    "id": "com.devkoan.worryparking.pro.graduate",
+    "name": "Pro Graduate",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.worryparking.pro.lifetime",
+    "name": "Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "26000"
+   },
+   {
+    "id": "com.devkoan.worryparking.pro.monthly",
+    "name": "Pro Monthly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.devkoan.worryparking.pro.weekly",
+    "name": "Pro Weekly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.devkoan.worryparking.pro.yearly",
+    "name": "Pro Yearly",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "8800"
+   },
+   {
+    "id": "com.devkoan.worryparking.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.devkoan.worryparking.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.devkoan.worryparking.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ],
+  "yeoul": [
+   {
+    "id": "com.leeo.yeoul.plus",
+    "name": "Yeoul Plus Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.yeoul.plus.monthly",
+    "name": "Yeoul Plus (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "3300"
+   },
+   {
+    "id": "com.leeo.yeoul.plus.weekly",
+    "name": "Yeoul Plus (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "1100"
+   },
+   {
+    "id": "com.leeo.yeoul.plus.yearly",
+    "name": "Yeoul Plus (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "12000"
+   },
+   {
+    "id": "com.leeo.yeoul.pro",
+    "name": "Yeoul Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "52000"
+   },
+   {
+    "id": "com.leeo.yeoul.pro.graduate",
+    "name": "Yeoul Pro Lifetime for Subscribers",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "35000"
+   },
+   {
+    "id": "com.leeo.yeoul.pro.monthly",
+    "name": "Yeoul Pro (Monthly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "월",
+    "krw": "5500"
+   },
+   {
+    "id": "com.leeo.yeoul.pro.upgrade",
+    "name": "Plus to Pro Lifetime",
+    "type": "NON_CONSUMABLE",
+    "state": "APPROVED",
+    "period": "평생",
+    "krw": "22000"
+   },
+   {
+    "id": "com.leeo.yeoul.pro.weekly",
+    "name": "Yeoul Pro (Weekly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "주",
+    "krw": "2200"
+   },
+   {
+    "id": "com.leeo.yeoul.pro.yearly",
+    "name": "Yeoul Pro (Yearly)",
+    "type": "SUBSCRIPTION",
+    "state": "APPROVED",
+    "period": "연",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.yeoul.tip.large",
+    "name": "Large Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "17000"
+   },
+   {
+    "id": "com.leeo.yeoul.tip.medium",
+    "name": "Medium Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "4400"
+   },
+   {
+    "id": "com.leeo.yeoul.tip.small",
+    "name": "Small Tip",
+    "type": "CONSUMABLE",
+    "state": "APPROVED",
+    "period": "1회",
+    "krw": "1100"
+   }
+  ]
+ },
+ "onStore": {
+  "bookmark-shot": true,
+  "bucket-climb": false,
+  "burning-my-life": true,
+  "clip-keyboard": true,
+  "cooltime": true,
+  "daily-compliment": true,
+  "donkko-mart": true,
+  "dont-forget": false,
+  "double-reminder": true,
+  "family-bank": true,
+  "family-court": true,
+  "fire-tracker": true,
+  "flip-book": true,
+  "footprint-diary": true,
+  "geusaie": true,
+  "hands-free-metronome": true,
+  "hig-gym": true,
+  "junior-mistakes": true,
+  "kid-calendar": true,
+  "korea-navi": true,
+  "lecture-q": true,
+  "leeocon": true,
+  "life-restaurant": true,
+  "moonlit-arcade": true,
+  "pixel-mimi": true,
+  "punching": true,
+  "rainbow-of-desire": true,
+  "rainbow-workshop": true,
+  "rebound-journal": true,
+  "relax-on": true,
+  "sanoramyeon": true,
+  "schedule-assistant": false,
+  "shared-day-designer": true,
+  "sight-singer": true,
+  "sky-dex": true,
+  "slide-snap": true,
+  "sticky-presenter-remote": false,
+  "sticky-presenter": true,
+  "sunflower": true,
+  "tap-clip-keyboard": false,
+  "tetra-tint": true,
+  "think-flow": true,
+  "three-meals": true,
+  "wifi-snap": true,
+  "worry-parking": true,
+  "yeoul": true
+ },
+ "appPrice": {
+  "bookmark-shot": 0.0,
+  "burning-my-life": 0.0,
+  "clip-keyboard": 0.0,
+  "cooltime": 0.0,
+  "daily-compliment": 3300.0,
+  "donkko-mart": 0.0,
+  "double-reminder": 0.0,
+  "family-bank": 0.0,
+  "family-court": 0.0,
+  "fire-tracker": 229000.0,
+  "flip-book": 0.0,
+  "footprint-diary": 0.0,
+  "geusaie": 0.0,
+  "hands-free-metronome": 0.0,
+  "hig-gym": 0.0,
+  "junior-mistakes": 0.0,
+  "kid-calendar": 0.0,
+  "korea-navi": 0.0,
+  "lecture-q": 0.0,
+  "leeocon": 33000.0,
+  "life-restaurant": 0.0,
+  "moonlit-arcade": 0.0,
+  "pixel-mimi": 0.0,
+  "punching": 0.0,
+  "rainbow-of-desire": 0.0,
+  "rainbow-workshop": 0.0,
+  "rebound-journal": 0.0,
+  "relax-on": 0.0,
+  "sanoramyeon": 0.0,
+  "shared-day-designer": 0.0,
+  "sight-singer": 0.0,
+  "sky-dex": 0.0,
+  "slide-snap": 0.0,
+  "sticky-presenter": 0.0,
+  "sunflower": 0.0,
+  "tetra-tint": 0.0,
+  "think-flow": 0.0,
+  "three-meals": 0.0,
+  "wifi-snap": 0.0,
+  "worry-parking": 0.0,
+  "yeoul": 0.0
+ }
+}

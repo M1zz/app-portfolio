@@ -2401,6 +2401,7 @@ PW_CSS = BIZ_CSS + """
   .gl td small{display:block;font-size:.68rem;color:var(--muted)}
   .gl td.nt{text-align:center;color:var(--muted);border-left:1px solid var(--border)}
   .gl .na{color:var(--muted)}
+  .gl td.tp{border-left:1px solid var(--border);font-size:.74rem}
   .pt{border-collapse:collapse;width:100%;font-size:.8rem;background:var(--card)}
   .pt th,.pt td{border-bottom:1px solid var(--border);padding:9px 10px;text-align:right;white-space:nowrap;
     font-variant-numeric:tabular-nums}
@@ -2997,36 +2998,53 @@ document.addEventListener('click', function (e) {
 
 
 def price_glance(apps, pws):
-    """페이월 탭 맨 위 — 앱마다 로고 · 앱 가격 · Plus / Pro 의 월 · 연 · 평생을 한 줄로."""
-    dons = load_donations().get("apps") or {}
+    """페이월 탭 맨 위 — 앱마다 로고 · 앱 가격 · Plus / Pro 의 주 · 월 · 연 · 평생 · 개발자 응원.
+    가격은 scripts/store-prices.json(App Store Connect 에서 sync-store-prices.py 로 받은 판매 중 상품)에서만 읽는다."""
+    path = os.path.join(ROOT, "scripts", "store-prices.json")
+    if not os.path.exists(path):
+        return ""
+    with open(path, encoding="utf-8") as fh:
+        sp = json.load(fh)
+    won = lambda v: "￦{:,}".format(int(float(v))) if v else ""
     cols = [(k, per) for k in ("Plus", "Pro") for per in ("월", "연", "평생")]
     body = ""
-    for a in sorted(live(apps), key=maturity_rank(apps)):
-        pw = pws.get(a["_slug"]) or {}
-        trims = _now_trims(pw)
-        weekly = {k: r["주"] for k, r in trims.items() if r.get("주")}
-        p = a.get("price") or {}
-        ap = "￦{:,}".format(p["priceKRW"]) if p.get("priceKRW") else "무료"
-        if trims:
+    on = sp.get("onStore") or {}
+    for a in sorted([x for x in live(apps) if on.get(x["_slug"], True)], key=maturity_rank(apps)):
+        items = [x for x in sp["apps"].get(a["_slug"], []) if x.get("state") == "APPROVED" and x.get("krw")]
+        tips = sorted(float(x["krw"]) for x in items if ".tip" in (x.get("id") or ""))
+        known = {t.get("productId"): t.get("trim") for t in (pws.get(a["_slug"]) or {}).get("tiers") or []}
+        grid, weekly = {}, {}
+        # 칸 상품만 — 소모성(선물 · 팁 · 묶음) · 올리기 · 졸업 · 언제나 패스는 빼고, Plus / Pro 를 알 수 없는 것(기기 추가 등)도 뺀다
+        for x in sorted(items, key=lambda x: x.get("id") not in known):
+            word = (x.get("id") or "") + " " + (x.get("name") or "")
+            if x["type"] == "CONSUMABLE" or any(w in word for w in SPECIAL):
+                continue
+            if not (known.get(x.get("id")) or re.search(r"plus|pro|premium|플러스", word, re.I)):
+                continue
+            k = _trim_key(known.get(x.get("id")) or word)
+            if x["period"] == "주":
+                weekly.setdefault(k, x["krw"])
+            elif x["period"] in ("월", "연", "평생"):
+                grid.setdefault((k, x["period"]), x["krw"])
+        price = (sp.get("appPrice") or {}).get(a["_slug"])
+        ap = "￦{:,}".format(int(price)) if price else "무료"
+        if grid or weekly:
             cells = "".join(
-                '<td>%s%s</td>' % (esc(trims.get(k, {}).get(per) or "") or '<span class="na">–</span>',
-                                   '<small>주 %s</small>' % esc(weekly[k]) if per == "월" and k in weekly else "")
-                for k, per in cols)
+                '<td>%s%s</td>' % (esc(won(grid.get(c))) or '<span class="na">–</span>',
+                                   '<small>주 %s</small>' % esc(won(weekly[c[0]])) if c[1] == "월" and c[0] in weekly else "")
+                for c in cols)
         else:
-            if pw.get("kind") not in (None, "none", "tip-jar") and (pw.get("tiers") or []):
-                why = "결제 화면 꺼짐" if pw.get("hidden") else "유료 칸 준비 중"
-            else:
-                why = "유료 칸 없음"
-            if (dons.get(a["_slug"]) or {}).get("status") == "live":
-                why += " · 후원만"
-            cells = '<td class="nt" colspan="6">%s</td>' % esc(why)
-        body += '<tr><th>%s<span>%s</span></th><td class="ap">%s</td>%s</tr>' % (icon_img(a), esc(a["name"]), esc(ap), cells)
+            cells = '<td class="nt" colspan="6">판매 중인 유료 칸 없음</td>'
+        tip = " · ".join(won(t) for t in tips) if tips else '<span class="na">–</span>'
+        body += '<tr><th>%s<span>%s</span></th><td class="ap">%s</td>%s<td class="tp">%s</td></tr>' % (
+            icon_img(a), esc(a["name"]), esc(ap), cells, tip)
     head = ('<tr><th rowspan="2">앱</th><th rowspan="2">앱 가격</th><th colspan="3" class="tg">Plus</th>'
-            '<th colspan="3" class="tg">Pro</th></tr><tr>%s</tr>' % "".join("<th>%s</th>" % per for _, per in cols))
-    return ('<section><h2>한눈에 보는 가격</h2><p class="lead">앱마다 지금 App Store 에서 파는 값입니다(한국 스토어 원화). '
-            '올리기 · 졸업 · 선물 상품은 뺐습니다.</p><div class="tw"><table class="gl"><thead>%s</thead><tbody>%s</tbody>'
-            '</table></div></section>' % (head, body))
-
+            '<th colspan="3" class="tg">Pro</th><th rowspan="2" class="tg">개발자 응원</th></tr><tr>%s</tr>'
+            % "".join("<th>%s</th>" % per for _, per in cols))
+    return ('<section><h2>한눈에 보는 가격</h2><p class="lead">App Store Connect 에서 %s 에 받아 온, 지금 판매 중인 상품의 '
+            '한국 가격입니다. 올리기 · 졸업 · 선물 상품은 뺐고, 개발자 응원(팁)은 오른쪽 칸에 모았습니다.</p>'
+            '<div class="tw"><table class="gl"><thead>%s</thead><tbody>%s</tbody></table></div></section>'
+            % (esc(sp.get("checkedAt", "")), head, body))
 
 def paywalls_page(apps):
     ls = [a for a in live(apps) if (a.get("price") or {}).get("evaluatedAt")]
