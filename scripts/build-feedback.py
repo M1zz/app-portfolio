@@ -179,10 +179,10 @@ CSS = """
   .row{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
   .sc{flex:none;width:228px;scroll-snap-align:start;background:var(--card);border:1px solid var(--border);
     border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
-  .sc .img{width:100%;aspect-ratio:600/1304;border-radius:14px;overflow:hidden;background:var(--bg-soft);
+  .sc .img{width:100%;border-radius:14px;overflow:hidden;background:var(--bg-soft);
     border:1px solid var(--border)}
-  .sc .img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-  .sc .img.none{display:grid;place-items:center;text-align:center;padding:14px;font-size:.82rem;color:var(--muted);
+  .sc .img img{width:100%;height:auto;display:block}
+  .sc .img.none{aspect-ratio:600/1304;display:grid;place-items:center;text-align:center;padding:14px;font-size:.82rem;color:var(--muted);
     border-style:dashed;word-break:keep-all}
   .sc b{font-size:1rem}
   .sc .wh{font-size:.8rem;color:var(--accent);font-weight:700;word-break:keep-all;line-height:1.45}
