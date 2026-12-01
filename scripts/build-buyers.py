@@ -4,7 +4,7 @@
 
   docs/buyers.html   공개 (GitHub Pages)
 
-· 내용: scripts/buyers.json (앱마다 odds = high | mid | low, reason, who, need, when, why, doubt) — 손으로 쓴 예상.
+· 내용: scripts/buyers.json (앱마다 odds = high | mid | low, reason, who, need, when, why, doubt, fix — fix 는 낼 가능성이 낮은 앱에만) — 손으로 쓴 예상.
 · 아이디어: 제품 여정 1단계(Pre-MVP) 앱. 그 위는 앱.
 · 순서: 낼 가능성 높은 순, 같으면 제품 여정 단계가 높은 앱부터.
 · 지금 값: scripts/paywall-plans.json 의 currentPublic(없으면 current).
@@ -70,6 +70,8 @@ CSS = """
   .bc .doubt dd{color:var(--muted)}
   .bc .need{background:var(--bg-soft);border-radius:10px;padding:10px 12px}
   .bc .need dt{color:var(--accent)}
+  .bc .fix{border:1px solid var(--ok);border-radius:10px;padding:10px 12px}
+  .bc .fix dt{color:var(--ok)}
   .bc .need dd{font-weight:600}
   .bc .foot{margin-top:auto;padding-top:11px;border-top:1px solid var(--border);display:grid;gap:5px;
     font-size:1rem;color:var(--muted);word-break:keep-all}
@@ -143,13 +145,15 @@ def render(apps, data, plans):
             '<div class="need"><dt>니즈</dt><dd>%(need)s</dd></div>'
             '<div><dt>지갑을 여는 순간</dt><dd>%(when)s</dd></div>'
             '<div><dt>왜 내나</dt><dd>%(why)s</dd></div>'
-            '<div class="doubt"><dt>안 낼 이유</dt><dd>%(doubt)s</dd></div></dl>'
+            '<div class="doubt"><dt>안 낼 이유</dt><dd>%(doubt)s</dd></div>%(fix)s</dl>'
             '<div class="foot"><span><b>%(rk)s</b></span>%(price)s</div></article>'
             % {"o": b["odds"], "r": b["reason"], "k": kind, "icon": hub.icon_img(a),
                "href": hub.intro_link(a), "name": esc(a.get("name") or a["_slug"]),
                "idea": '<span class="idea">아이디어</span>' if kind == "idea" else "",
                "ok": ODDS_KR[b["odds"]], "who": esc(b["who"]), "need": esc(b["need"]), "when": esc(b["when"]),
-               "why": esc(b["why"]), "doubt": esc(b["doubt"]), "rk": esc(reasons[b["reason"]]),
+               "why": esc(b["why"]), "doubt": esc(b["doubt"]),
+               "fix": ("<div class=\"fix\"><dt>내게 하려면</dt><dd>%s</dd></div>" % esc(b["fix"])) if b.get("fix") else "",
+               "rk": esc(reasons[b["reason"]]),
                "price": ('<span>지금 값 · %s</span>' % esc(price)) if price else ""})
 
     total = len(cards)
@@ -176,7 +180,7 @@ def render(apps, data, plans):
     main = (
         '<p class="note"><b>예상이지 측정이 아닙니다.</b> 앱 소개 · 페이월 설계안 · 지금 가격을 읽고 쓴 판단이고, '
         '매출 자료로 잰 값이 아닙니다. 낼 가능성은 그 앱을 쓰게 된 사람이 결제까지 갈지를 본 것이라, '
-        '앱이 얼마나 알려졌는지는 들어 있지 않습니다.</p>'
+        '앱이 얼마나 알려졌는지는 들어 있지 않습니다. 낼 가능성이 낮은 앱에는 무엇을 바꾸면 낼지도 적었습니다.</p>'
         '<h2>사람들이 돈을 내는 이유</h2>'
         '<div class="why">%s</div>'
         '<h2>앱 · 아이디어별 예상</h2>%s%s'
