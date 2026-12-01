@@ -9,6 +9,9 @@
 · 손으로 쓰는 것: scripts/feedback-screens.json (장면 3 · 1분 과제 · 질문 3).
 · 가져오는 것: scripts/showcase-content.json (한 줄 · 쓰는 사람 · 상황 · 문제 · 해결),
   App Store 캐시 (아이콘 · 스크린샷 · 가격), 앱 JSON (지원 페이지 · 제품 여정 단계).
+· 앱마다 두 갈래: 서비스 피드백(위 다섯 장, '이 앱이 쓸모 있나') · 앱 화면 피드백('이 화면이 쓰기 편한가').
+  앱 화면 피드백은 scripts/app-screens.json — 소스를 읽어 만든 실제 화면의 위계, 화면마다 그림 · 가는 길 · 질문.
+  그림은 지금 빌드를 시뮬레이터로 찍어 docs/screens/<앱>/<이름>.jpg 에 둔다.
 · 폐기 앱은 넣지 않는다. 설계 내용이 없는 앱은 빌드 때 알려 준다.
 """
 import ast
@@ -23,6 +26,7 @@ _spec.loader.exec_module(hub)
 
 OUT = os.path.join(hub.DOCS, "feedback.html")
 SRC = os.path.join(HERE, "feedback-screens.json")
+UI = os.path.join(HERE, "app-screens.json")
 SHOW = os.path.join(HERE, "showcase-content.json")
 CACHE = os.path.join(HERE, ".appstore-cache.json")
 esc = hub.esc
@@ -151,6 +155,43 @@ CSS = """
   .ph .src{font-size:.78rem;color:var(--muted);word-break:keep-all}
   .end{margin-top:14px;font-size:.95rem;color:var(--muted);word-break:keep-all}
   .end b{color:var(--text)}
+
+  /* 두 갈래 */
+  .kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:34px}
+  .kinds div{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+  .kinds b{font-size:1.05rem}
+  .kinds em{font-style:normal;display:block;font-size:.95rem;font-weight:700;color:var(--accent);margin:2px 0 4px}
+  .kinds p{font-size:.95rem;color:var(--muted);word-break:keep-all}
+  @media(max-width:560px){.kinds{grid-template-columns:1fr}}
+  .pick button em{font-style:normal;font-size:.72rem;font-weight:800;color:var(--ok);margin-left:2px}
+  .pick button.on em{color:#fff}
+  .seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);
+    border:1px solid var(--border);margin-bottom:16px;flex-wrap:wrap}
+  .seg button{font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;color:var(--muted);
+    background:none;border:0;padding:6px 14px;border-radius:999px}
+  .seg button.on{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#fff}
+  .seg button small{font-weight:600;opacity:.8;margin-left:4px}
+  .ui-note{font-size:.95rem;color:var(--muted);margin-bottom:14px;word-break:keep-all;max-width:760px}
+  .ui-note b{color:var(--text)}
+  .ug{margin-bottom:20px}
+  .ug h4{font-size:1rem;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+  .ug h4 span{font-size:.8rem;font-weight:700;color:var(--muted)}
+  .row{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
+  .sc{flex:none;width:228px;scroll-snap-align:start;background:var(--card);border:1px solid var(--border);
+    border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+  .sc .img{width:100%;aspect-ratio:600/1304;border-radius:14px;overflow:hidden;background:var(--bg-soft);
+    border:1px solid var(--border)}
+  .sc .img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .sc .img.none{display:grid;place-items:center;text-align:center;padding:14px;font-size:.82rem;color:var(--muted);
+    border-style:dashed;word-break:keep-all}
+  .sc b{font-size:1rem}
+  .sc .wh{font-size:.8rem;color:var(--accent);font-weight:700;word-break:keep-all;line-height:1.45}
+  .sc p{font-size:.85rem;color:var(--muted);word-break:keep-all;line-height:1.5}
+  .sc .q{display:grid;gap:4px}
+  .sc .q span{font-size:.8rem;font-weight:700;line-height:1.45;word-break:keep-all}
+  .sc .q i{display:block;height:22px;border-radius:7px;border:1px solid var(--border);background:var(--bg-soft)}
+  .ui-none{border:1px dashed var(--border);border-radius:14px;padding:22px;color:var(--muted);font-size:.95rem;word-break:keep-all}
+  .ui-none b{color:var(--text)}
 """
 
 JS = """
@@ -165,6 +206,16 @@ JS = """
     if (scroll) document.getElementById('bp-' + slug).scrollIntoView({behavior: 'smooth', block: 'start'});
     return true;
   }
+  var kind = 'svc';
+  function setKind(k){
+    kind = k;
+    document.querySelectorAll('.seg button').forEach(function(x){ x.classList.toggle('on', x.getAttribute('data-k') === k); });
+    document.querySelectorAll('.pane').forEach(function(x){ x.hidden = x.getAttribute('data-k') !== k; });
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){
+    b.addEventListener('click', function(){ setKind(b.getAttribute('data-k')); });
+  });
+  setKind(kind);
   btns.forEach(function(b){
     b.addEventListener('click', function(){
       var s = b.getAttribute('data-s');
@@ -206,7 +257,30 @@ def phone(i, body):
             '<div class="src">%s · 원본: %s</div></div>' % (n, esc(title), body, esc(does), esc(src)))
 
 
-def blueprint(app, sc, fb, store):
+def ui_pane(slug, ui):
+    """앱 화면 피드백 — 실제 화면을 사는 곳별로 늘어놓고, 화면마다 그림 · 가는 길 · 하는 일 · 질문."""
+    if not ui:
+        return ('<div class="ui-none"><b>아직 화면 지도가 없습니다.</b> 소스를 읽어 화면의 위계를 정리하고, '
+                '지금 빌드를 시뮬레이터로 화면마다 찍어 붙입니다. 클립키보드에서 먼저 만들었습니다.</div>')
+    n = sum(len(g["screens"]) for g in ui["groups"])
+    shot_n = sum(1 for g in ui["groups"] for x in g["screens"] if x.get("shot"))
+    groups = ""
+    for g in ui["groups"]:
+        cards = ""
+        for x in g["screens"]:
+            img = ('<div class="img"><img src="screens/%s/%s.jpg" alt="%s 화면" loading="lazy"></div>'
+                   % (esc(slug), esc(x["shot"]), esc(x["t"])) if x.get("shot")
+                   else '<div class="img none">아직 그림이 없습니다. 이 화면은 손으로 열어 찍어야 합니다.</div>')
+            cards += ('<div class="sc">%s<b>%s</b><div class="wh">%s</div><p>%s</p>%s</div>'
+                      % (img, esc(x["t"]), esc(x["where"]), esc(x["does"]),
+                         "".join('<div class="q"><span>%s</span><i></i></div>' % esc(q) for q in x["ask"])))
+        groups += ('<div class="ug"><h4>%s<span>%d화면</span></h4><div class="row">%s</div></div>'
+                   % (esc(g["t"]), len(g["screens"]), cards))
+    return ('<p class="ui-note"><b>화면 %d개 · 그림 %d장.</b> %s 화면마다 그 화면을 써 본 사람에게 묻는 질문 둘을 붙였습니다. '
+            '원본: %s.</p>%s' % (n, shot_n, esc(ui.get("note", "")), esc(ui.get("source", "")), groups))
+
+
+def blueprint(app, sc, fb, store, ui=None):
     name = app.get("name") or app["_slug"]
     stage = (app.get("lifecycle") or {}).get("stage")
     price = (store.get("price") or "").strip()
@@ -241,12 +315,17 @@ def blueprint(app, sc, fb, store):
         links.append('<a href="%s" target="_blank" rel="noopener">지원 페이지</a>' % esc(app["supportUrl"]))
     return ('<article class="bp" id="bp-%s" hidden><div class="bp-h">%s<div><h3>%s</h3>'
             '<div class="meta">%s · %s · 스크린샷 %d장</div></div><div class="links">%s</div></div>'
-            '<div class="phones">%s</div>'
+            '<div class="seg"><button data-k="svc">서비스 피드백<small>쓸모 있나</small></button>'
+            '<button data-k="ui">앱 화면 피드백<small>%s</small></button></div>'
+            '<div class="pane" data-k="svc"><div class="phones">%s</div>'
             '<p class="end"><b>보낸 뒤</b> 고마워요 화면에서 다른 앱 둘러보기로 피드백 모음에 돌아갑니다. '
-            '의견은 지원 페이지로 모입니다.</p></article>'
+            '의견은 지원 페이지로 모입니다.</p></div>'
+            '<div class="pane" data-k="ui" hidden>%s</div></article>'
             % (esc(app["_slug"]), hub.icon_img(app), esc(name),
                esc(hub.STAGE_SHORT.get(stage, "")), esc(price_label), len(shots), "".join(links),
-               "".join(phone(i, b) for i, b in enumerate([s1, s2, s3, s4, s5]))))
+               ("화면 %d개" % sum(len(g["screens"]) for g in ui["groups"])) if ui else "아직 없음",
+               "".join(phone(i, b) for i, b in enumerate([s1, s2, s3, s4, s5])),
+               ui_pane(app["_slug"], ui)))
 
 
 def hierarchy(n):
@@ -256,7 +335,16 @@ def hierarchy(n):
         % (num, esc(t), esc(does), esc(has), esc(src)) for num, t, does, has, src in SCREENS)
     rules = "".join('<div><b>%s</b><p>%s</p></div>' % (esc(t), esc(d)) for t, d in RULES)
     return (
-        '<h2>화면 위계</h2>'
+        '<h2>두 가지 피드백</h2>'
+        '<div class="kinds">'
+        '<div><b>서비스 피드백</b><em>이 앱이 쓸모 있나</em>'
+        '<p>앱을 처음 보는 사람에게 이런 앱이 있다고 소개하고, 써 본 뒤 쓸모를 묻습니다. '
+        '모든 앱이 같은 다섯 장을 씁니다. 아래 화면 위계가 이 틀입니다.</p></div>'
+        '<div><b>앱 화면 피드백</b><em>이 화면이 쓰기 편한가</em>'
+        '<p>앱의 실제 화면을 처음 실행 · 탭 · 시트 · 확장처럼 사는 곳별로 늘어놓고, 화면마다 그림 · 가는 길 · 질문을 붙입니다. '
+        '앱마다 화면이 달라 소스를 읽고 지금 빌드를 찍어 하나씩 만듭니다.</p></div>'
+        '</div>'
+        '<h2>서비스 피드백 화면 위계</h2>'
         '<p class="sub">모든 앱이 같은 틀을 씁니다. 사람들은 피드백 모음에서 앱을 고르고, '
         '그 앱의 소개 다섯 장을 넘긴 뒤, 의견을 보내고 다른 앱으로 돌아갑니다.</p>'
         '<div class="tree">'
@@ -272,7 +360,8 @@ def hierarchy(n):
         '<h2>설계 원칙</h2><div class="rules">%s</div>' % (n, flow, rules))
 
 
-def render(apps, show, fbdata, cache):
+def render(apps, show, fbdata, cache, uidata=None):
+    uidata = uidata or {}
     sc_apps, groups = show.get("apps", {}), show.get("groups", [])
     ls = {a["_slug"]: a for a in hub.live(apps)}
     missing = [s for s in ls if s not in fbdata or s not in sc_apps]
@@ -290,26 +379,27 @@ def render(apps, show, fbdata, cache):
 
     pick = "".join(
         '<div class="g"><span class="gl">%s</span>%s</div>'
-        % (esc(t), "".join('<button data-s="%s">%s%s</button>'
-                           % (esc(s), hub.icon_img(ready[s]), esc(ready[s].get("name") or s)) for s in slugs))
+        % (esc(t), "".join('<button data-s="%s">%s%s%s</button>'
+                           % (esc(s), hub.icon_img(ready[s]), esc(ready[s].get("name") or s),
+                              '<em>화면</em>' if s in uidata else "") for s in slugs))
         for t, slugs in order)
     bps = "".join(
         blueprint(ready[s], sc_apps[s], fbdata[s],
-                  cache.get(str(ready[s].get("appStoreId") or "")) or {})
+                  cache.get(str(ready[s].get("appStoreId") or "")) or {}, uidata.get(s))
         for _, slugs in order for s in slugs)
 
     n = len(ready)
     head = ('<div class="eyebrow">Feedback Screens</div><h1>피드백 화면 설계</h1>'
             '<p>앱 %d개를 사람들에게 보여 주고 의견을 받기 위한 화면의 위계와 앱별 설계도입니다. '
-            '모든 앱이 같은 다섯 장을 쓰고, 그 안의 글과 질문만 앱마다 다릅니다.</p>' % n)
+            '이 앱이 쓸모 있는지 묻는 서비스 피드백과, 화면이 쓰기 편한지 묻는 앱 화면 피드백 두 갈래로 나눴습니다.</p>' % n)
     main = (
         '<p class="note"><b>설계도이지 완성된 화면이 아닙니다.</b> 휴대폰 틀 안의 글은 실제로 들어갈 문구이고, '
         '버튼과 입력칸은 자리만 그렸습니다. 앱 소개 글은 쇼케이스에서, 그림과 가격은 App Store에서 가져오고, '
         '장면 · 1분 과제 · 질문만 따로 썼습니다.</p>'
         '%s'
         '<h2>앱별 설계도</h2>'
-        '<p class="sub">앱을 고르면 그 앱의 다섯 장이 나옵니다. 옆으로 밀어 넘겨 보세요. '
-        '주소 끝에 #앱이름을 붙이면 그 앱으로 바로 열립니다.</p>'
+        '<p class="sub">앱을 고르면 그 앱의 서비스 피드백 다섯 장과 앱 화면 피드백이 나옵니다. 옆으로 밀어 넘겨 보세요. '
+        '<b>화면</b> 표시가 붙은 앱은 화면 지도가 있습니다. 주소 끝에 #앱이름을 붙이면 그 앱으로 바로 열립니다.</p>'
         '<div class="pick">%s</div>%s'
         % (hierarchy(n), pick, bps))
     html = hub.page("피드백 화면 설계 — 리이오의 앱 포트폴리오",
@@ -322,7 +412,8 @@ def main():
     apps = hub.load_apps()
     show = json.load(open(SHOW, encoding="utf-8"))
     fbdata = json.load(open(SRC, encoding="utf-8")).get("apps", {})
-    html, missing, n = render(apps, show, fbdata, load_cache())
+    uidata = json.load(open(UI, encoding="utf-8")).get("apps", {}) if os.path.exists(UI) else {}
+    html, missing, n = render(apps, show, fbdata, load_cache(), uidata)
     with open(OUT, "w", encoding="utf-8") as fh:
         fh.write(html)
     print("  [공개] %s — %d개" % (os.path.relpath(OUT, hub.ROOT), n))

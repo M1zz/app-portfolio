@@ -14,6 +14,8 @@ on:
       - 'scripts/buyers.json'
       - 'scripts/build-feedback.py'
       - 'scripts/feedback-screens.json'
+      - 'scripts/app-screens.json'
+      - 'docs/screens/**'
       - 'scripts/paywall-plans.json'
       - 'scripts/showcase-content.json'
       - 'scripts/hub-links.json'
