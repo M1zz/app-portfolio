@@ -2390,6 +2390,17 @@ def business_page(apps):
 # 공개 페이지라 내부 판정(가격이 맞나·고칠 곳)은 넣지 않는다 — 사실(가격·기간·무료 몫)만.
 PERIODS = [("주", "주간"), ("월", "월간"), ("연", "연간"), ("평생", "평생"), ("1회", "1회")]
 PW_CSS = BIZ_CSS + """
+  .gl{border-collapse:collapse;width:100%;font-size:.82rem;background:var(--card)}
+  .gl th,.gl td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+  .gl thead th{font-size:.7rem;color:var(--muted);font-weight:800;background:var(--bg-soft);text-align:center}
+  .gl thead th.tg{border-left:1px solid var(--border)}
+  .gl tbody th{text-align:left;position:sticky;left:0;background:var(--card);font-weight:700}
+  .gl tbody th .ic{width:26px;height:26px;border-radius:7px;vertical-align:middle;margin-right:8px}
+  .gl td.ap{color:var(--muted)}
+  .gl td:nth-child(3),.gl td:nth-child(6){border-left:1px solid var(--border)}
+  .gl td small{display:block;font-size:.68rem;color:var(--muted)}
+  .gl td.nt{text-align:center;color:var(--muted);border-left:1px solid var(--border)}
+  .gl .na{color:var(--muted)}
   .pt{border-collapse:collapse;width:100%;font-size:.8rem;background:var(--card)}
   .pt th,.pt td{border-bottom:1px solid var(--border);padding:9px 10px;text-align:right;white-space:nowrap;
     font-variant-numeric:tabular-nums}
@@ -2985,6 +2996,38 @@ document.addEventListener('click', function (e) {
 """
 
 
+def price_glance(apps, pws):
+    """페이월 탭 맨 위 — 앱마다 로고 · 앱 가격 · Plus / Pro 의 월 · 연 · 평생을 한 줄로."""
+    dons = load_donations().get("apps") or {}
+    cols = [(k, per) for k in ("Plus", "Pro") for per in ("월", "연", "평생")]
+    body = ""
+    for a in sorted(live(apps), key=maturity_rank(apps)):
+        pw = pws.get(a["_slug"]) or {}
+        trims = _now_trims(pw)
+        weekly = {k: r["주"] for k, r in trims.items() if r.get("주")}
+        p = a.get("price") or {}
+        ap = "￦{:,}".format(p["priceKRW"]) if p.get("priceKRW") else "무료"
+        if trims:
+            cells = "".join(
+                '<td>%s%s</td>' % (esc(trims.get(k, {}).get(per) or "") or '<span class="na">–</span>',
+                                   '<small>주 %s</small>' % esc(weekly[k]) if per == "월" and k in weekly else "")
+                for k, per in cols)
+        else:
+            if pw.get("kind") not in (None, "none", "tip-jar") and (pw.get("tiers") or []):
+                why = "결제 화면 꺼짐" if pw.get("hidden") else "유료 칸 준비 중"
+            else:
+                why = "유료 칸 없음"
+            if (dons.get(a["_slug"]) or {}).get("status") == "live":
+                why += " · 후원만"
+            cells = '<td class="nt" colspan="6">%s</td>' % esc(why)
+        body += '<tr><th>%s<span>%s</span></th><td class="ap">%s</td>%s</tr>' % (icon_img(a), esc(a["name"]), esc(ap), cells)
+    head = ('<tr><th rowspan="2">앱</th><th rowspan="2">앱 가격</th><th colspan="3" class="tg">Plus</th>'
+            '<th colspan="3" class="tg">Pro</th></tr><tr>%s</tr>' % "".join("<th>%s</th>" % per for _, per in cols))
+    return ('<section><h2>한눈에 보는 가격</h2><p class="lead">앱마다 지금 App Store 에서 파는 값입니다(한국 스토어 원화). '
+            '올리기 · 졸업 · 선물 상품은 뺐습니다.</p><div class="tw"><table class="gl"><thead>%s</thead><tbody>%s</tbody>'
+            '</table></div></section>' % (head, body))
+
+
 def paywalls_page(apps):
     ls = [a for a in live(apps) if (a.get("price") or {}).get("evaluatedAt")]
     pws = load_paywalls()
@@ -3027,7 +3070,7 @@ def paywalls_page(apps):
     table = '<div class="tw"><table class="pt"><thead>%s</thead><tbody>%s</tbody></table></div>' % (thead, body)
 
     main = (
-        '<section>%s</section>%s%s%s'
+        '<section>%s</section>%s%s%s%s'
         '<section><h2>가격 비교표</h2><p class="lead">기간별로 무엇을 얼마에 파는지 나란히 놓았습니다. '
         '한 기간에 상품이 여럿이면 대표 하나와 나머지 개수를 적었습니다. 오른쪽 칸은 같은 앱 안에서 '
         '긴 기간 상품이 짧은 기간의 몇 배인지 보여 줍니다. 괄호 안은 미국 App Store 가격입니다.</p>%s'
@@ -3036,7 +3079,7 @@ def paywalls_page(apps):
         '<section><h2>판매 중인 페이월<span class="hc">%d</span></h2><p class="lead">문구와 혜택, 무료로 주는 몫, '
         '화면이 뜨는 시점을 앱 소스에서 그대로 옮겼습니다.</p><div class="pws">%s</div></section>'
         '%s'
-        % (kp, paywall_features_section(apps), donations_section(apps), paywall_plans_section(apps), table, len(live_pw), "".join(paywall_card(a, pws[a["_slug"]]) for a in live_pw),
+        % (kp, price_glance(apps, pws), paywall_features_section(apps), donations_section(apps), paywall_plans_section(apps), table, len(live_pw), "".join(paywall_card(a, pws[a["_slug"]]) for a in live_pw),
            ('<section><h2>준비 중인 페이월<span class="hc">%d</span></h2><p class="lead">결제 화면은 만들어 두었지만 '
             '아직 판매를 열지 않은 앱입니다.</p><div class="pws">%s</div></section>'
             % (len(prep_pw), "".join(paywall_card(a, pws[a["_slug"]]) for a in prep_pw))) if prep_pw else ""))
