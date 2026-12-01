@@ -181,6 +181,7 @@ def page(title, desc, body, active, extra_css="", extra_js=""):
                         ("shop", "shop.html", "생활도구점"),
                         ("persona", "personas.html", "앱이 사람이라면"),
                         ("buyers", "buyers.html", "누가 왜 돈을 낼까"),
+                        ("feedback", "feedback.html", "피드백 화면"),
                         ("hub", "hub.html", "페이지 모음")]
     )
     return (
@@ -1807,6 +1808,8 @@ def hub_page(apps):
         '<p>앱들이 앱이 아니라 사람이나 도구였다면 누구였을지 한 사람 · 한 물건씩 소개합니다.</p></a>'
         '<a class="ov" href="buyers.html"><b>누가 왜 돈을 낼까</b>'
         '<p>앱과 아이디어마다 돈을 낼 사람, 지갑을 여는 순간, 내는 이유와 안 낼 이유를 예상합니다.</p></a>'
+        '<a class="ov" href="feedback.html"><b>피드백 화면</b>'
+        '<p>앱마다 사람들에게 이런 앱이 있다고 보여 주고 의견을 받는 화면 다섯 장의 위계와 설계도입니다.</p></a>'
         '<a class="ov" href="business.html"><b>비즈니스 모델</b>'
         '<p>앱마다 누구에게, 언제, 무엇에 돈을 받는지 — 결제 시점 × 방식 프레임워크와 페이월, '
         'Lean Canvas로 정리했습니다.</p></a>'
