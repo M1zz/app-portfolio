@@ -98,7 +98,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.bookmarkshot.tip.small",
@@ -106,7 +106,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "burning-my-life": [
@@ -172,7 +172,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.burningparchment.app.tip.small",
@@ -180,7 +180,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "clip-keyboard": [
@@ -318,7 +318,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.Ysoup.TokenMemo.tip.small",
@@ -326,7 +326,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    },
    {
     "id": "com.Ysoup.TokenMemo.twodevice",
@@ -424,7 +424,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.Ysoup.CoolTime.tip.small",
@@ -432,7 +432,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    },
    {
     "id": "com.cooltime.pro.lifetime",
@@ -498,7 +498,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.JuJob.tip.small",
@@ -506,7 +506,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "donkko-mart": [
@@ -524,7 +524,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "6600"
+    "krw": "12000"
    },
    {
     "id": "com.dontgomart.tip.coffee",
@@ -532,7 +532,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    },
    {
     "id": "com.dontgomart.tip.meal",
@@ -726,7 +726,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "3300"
+    "krw": "12000"
    },
    {
     "id": "com.xa.toki.tip.small",
@@ -734,7 +734,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "family-bank": [
@@ -832,7 +832,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.family.FamilyBank.tip.small",
@@ -840,7 +840,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "family-court": [
@@ -898,7 +898,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.family.familycourt.tip.small",
@@ -906,7 +906,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "fire-tracker": [
@@ -1012,7 +1012,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.FireTracker.tip.small",
@@ -1020,7 +1020,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "flip-book": [
@@ -1054,7 +1054,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.RotoscopeiPad.tip.small",
@@ -1062,7 +1062,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "footprint-diary": [
@@ -1160,7 +1160,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.FootprintDiary.tip.small",
@@ -1168,7 +1168,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "geusaie": [
@@ -1276,7 +1276,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.HandsFreeMetronome.tip.small",
@@ -1284,7 +1284,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "hig-gym": [
@@ -1326,7 +1326,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.higgym.tip.small",
@@ -1334,7 +1334,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "junior-mistakes": [
@@ -1376,7 +1376,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.JuniorDevMistakes.tip.small",
@@ -1384,7 +1384,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "kid-calendar": [
@@ -1482,7 +1482,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.CalendarSnap.tip.small",
@@ -1490,7 +1490,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "korea-navi": [
@@ -1524,7 +1524,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.kora.leeo.tip.small",
@@ -1532,7 +1532,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "lecture-q": [
@@ -1630,7 +1630,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.lectureq.LectureQ.tip.small",
@@ -1638,7 +1638,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "leeocon": [],
@@ -1737,7 +1737,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.Ysoup.restaurantmap.tip.small",
@@ -1745,7 +1745,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "moonlit-arcade": [
@@ -1803,7 +1803,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.example.MoonlitOrder.tip.small",
@@ -1811,7 +1811,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "pixel-mimi": [
@@ -1933,7 +1933,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.pixelme.tip.small",
@@ -1941,7 +1941,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "punching": [
@@ -2039,7 +2039,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.StampCamera.tip.small",
@@ -2047,7 +2047,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "rainbow-of-desire": [
@@ -2137,7 +2137,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.example.ScheduleDensityApp.tip.small",
@@ -2145,7 +2145,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "rainbow-workshop": [
@@ -2277,7 +2277,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.ReboundJournal.tip.small",
@@ -2285,7 +2285,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "relax-on": [
@@ -2319,7 +2319,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.LullabyRecipe.tip.small",
@@ -2327,7 +2327,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    },
    {
     "id": "month",
@@ -2433,7 +2433,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.IndonesianSmallTalk.tip.small",
@@ -2441,7 +2441,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "shared-day-designer": [
@@ -2563,7 +2563,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.Ysoup.LeaveWise.tip.small",
@@ -2571,7 +2571,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "sight-singer": [
@@ -2629,7 +2629,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.StaffSinger.tip.small",
@@ -2637,7 +2637,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "sky-dex": [
@@ -2735,7 +2735,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.SkyDex.tip.small",
@@ -2743,7 +2743,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "slide-snap": [
@@ -2857,7 +2857,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.slidesnap.tip.small",
@@ -2865,7 +2865,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "sticky-presenter-remote": [
@@ -3095,7 +3095,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.sunflower.tip.small",
@@ -3103,7 +3103,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "tap-clip-keyboard": [
@@ -3307,7 +3307,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.TetraTint.tip.small",
@@ -3315,7 +3315,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "think-flow": [
@@ -3373,7 +3373,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.thinkflow.tip.small",
@@ -3381,7 +3381,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "three-meals": [
@@ -3455,7 +3455,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "7700"
+    "krw": "12000"
    },
    {
     "id": "com.ysoup.routinecamera.tip.small",
@@ -3463,7 +3463,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "3300"
+    "krw": "4400"
    }
   ],
   "wifi-snap": [
@@ -3561,7 +3561,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.wifisnap.tip.small",
@@ -3569,7 +3569,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "worry-parking": [
@@ -3627,7 +3627,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.devkoan.worryparking.tip.small",
@@ -3635,7 +3635,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ],
   "yeoul": [
@@ -3733,7 +3733,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "4400"
+    "krw": "12000"
    },
    {
     "id": "com.leeo.yeoul.tip.small",
@@ -3741,7 +3741,7 @@
     "type": "CONSUMABLE",
     "state": "APPROVED",
     "period": "1회",
-    "krw": "1100"
+    "krw": "4400"
    }
   ]
  },
