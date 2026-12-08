@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6779659029",
   "bundleId": "com.devkoan.StampCamera",
   "categories": [],
-  "currentVersion": "1.0.4",
+  "currentVersion": "2026.49.1",
   "folderId": "punching",
   "githubRepo": "",
   "localProjectPath": "",
@@ -22,8 +22,50 @@
   "notes": "[2026-07-05 스토어 동기화로 자동 등록] 내가 찍은 사진을 바로 스티커로 만들어 주는 카메라 입니다 (스토어명: 펀칭, 2026-06-15 최신 버전 출시)",
   "price": {
     "isFree": true,
-    "pricingModel": "free",
-    "hasInAppPurchases": false,
+    "pricingModel": "freemium-subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "펀칭 Plus 주간",
+        "price": "￦1,100"
+      },
+      {
+        "name": "펀칭 Plus 월간",
+        "price": "￦3,300"
+      },
+      {
+        "name": "펀칭 Plus 연간",
+        "price": "￦8,800"
+      },
+      {
+        "name": "펀칭 Pro 주간",
+        "price": "￦2,200"
+      },
+      {
+        "name": "펀칭 Pro 월간",
+        "price": "￦4,400"
+      },
+      {
+        "name": "펀칭 Pro 연간",
+        "price": "￦13,000"
+      },
+      {
+        "name": "펀칭 Pro 평생 (구독 졸업)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "Plus 평생에서 Pro 평생으로",
+        "price": "￦17,000"
+      },
+      {
+        "name": "펀칭 Pro 평생",
+        "price": "￦39,000"
+      },
+      {
+        "name": "펀칭 Plus 평생",
+        "price": "￦26,000"
+      }
+    ],
     "code": {
       "storeKit": true,
       "subscriptionUI": false,
@@ -90,9 +132,8 @@
         }
       ]
     },
-    "gap": "코드에 결제가 있지만 스토어에 인앱결제 상품이 없음",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "low",
   "recentlyCompleted": [
@@ -112,14 +153,14 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 136일 · 외부 평점 0개 · 최종 업데이트 23일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 172일 · 외부 평점 0개 · 최종 업데이트 4일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 23,
+    "daysSinceUpdate": 4,
     "refineDays": 0,
-    "polishDays": 136,
+    "polishDays": 172,
     "releasedAt": "2026-06-15",
-    "updatedAt": "2026-10-29"
+    "updatedAt": "2026-12-04"
   },
   "globalReach": {
     "level": 3,
@@ -153,7 +194,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -308,9 +349,50 @@
   "usStore": {
     "available": true,
     "price": 0.0,
-    "iap": [],
+    "iap": [
+      {
+        "name": "Punching Plus Weekly",
+        "price": "$0.99"
+      },
+      {
+        "name": "Punching Plus Monthly",
+        "price": "$1.99"
+      },
+      {
+        "name": "Punching Plus Yearly",
+        "price": "$5.99"
+      },
+      {
+        "name": "Punching Pro Weekly",
+        "price": "$1.49"
+      },
+      {
+        "name": "Punching Pro Monthly",
+        "price": "$2.99"
+      },
+      {
+        "name": "Punching Pro Yearly",
+        "price": "$8.99"
+      },
+      {
+        "name": "Punching Pro Lifetime for Subs",
+        "price": "$17.99"
+      },
+      {
+        "name": "Plus to Pro Lifetime",
+        "price": "$11.99"
+      },
+      {
+        "name": "Punching Pro Lifetime",
+        "price": "$26.99"
+      },
+      {
+        "name": "Punching Plus Lifetime",
+        "price": "$17.99"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/StampCamera/",
@@ -327,6 +409,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/StampCamera/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

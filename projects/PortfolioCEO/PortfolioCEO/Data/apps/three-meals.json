@@ -14,7 +14,7 @@
   "sharedModules": [],
   "priority": "high",
   "status": "active",
-  "currentVersion": "1.2.5",
+  "currentVersion": "2026.49.3",
   "nameEn": "Sekki",
   "minimumOS": "16.0",
   "appStoreId": "6755164924",
@@ -284,7 +284,7 @@
       },
       {
         "name": "중간 팁",
-        "price": "￦7,700"
+        "price": "￦12,000"
       },
       {
         "name": "세끼 프로 선물",
@@ -292,7 +292,7 @@
       },
       {
         "name": "작은 팁",
-        "price": "￦3,300"
+        "price": "￦4,400"
       },
       {
         "name": "세끼 프로 연간",
@@ -356,25 +356,26 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/RoutineCamera/",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 371일 · 외부 평점 2개 · 최종 업데이트 1일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
-    "ratingCount": 2,
-    "daysSinceUpdate": 1,
-    "polishDays": 371,
+    "basis": "출시 후 다듬은 기간 384일 · 외부 평점 4개 · 최종 업데이트 5일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
+    "ratingCount": 4,
+    "daysSinceUpdate": 5,
+    "polishDays": 384,
     "releasedAt": "2025-11-14",
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-12-03"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -398,12 +399,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -583,7 +584,7 @@
       },
       {
         "name": "Medium Tip",
-        "price": "$4.99"
+        "price": "$7.99"
       },
       {
         "name": "Gift Sekki Pro",
@@ -591,7 +592,7 @@
       },
       {
         "name": "Small Tip",
-        "price": "$1.99"
+        "price": "$2.99"
       },
       {
         "name": "Sekki Pro Yearly",
@@ -603,7 +604,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/RoutineCamera/",
@@ -620,6 +621,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/RoutineCamera/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

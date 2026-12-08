@@ -6,7 +6,7 @@
   "categories": [
     "라이프스타일"
   ],
-  "currentVersion": "1.0.10",
+  "currentVersion": "2026.49.1",
   "folderId": "footprint-diary",
   "githubRepo": "",
   "localProjectPath": "",
@@ -46,7 +46,7 @@
       },
       {
         "name": "Plus 평생에서 Pro 평생으로",
-        "price": "￦17,000"
+        "price": "￦22,000"
       },
       {
         "name": "벅뚜벅뚜 Pro 평생 (구독 졸업)",
@@ -128,7 +128,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -146,14 +146,14 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 121일 · 외부 평점 0개 · 최종 업데이트 8일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 141일 · 외부 평점 0개 · 최종 업데이트 5일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 8,
+    "daysSinceUpdate": 5,
     "refineDays": 42,
-    "polishDays": 121,
+    "polishDays": 141,
     "releasedAt": "2026-07-15",
-    "updatedAt": "2026-11-13"
+    "updatedAt": "2026-12-03"
   },
   "globalReach": {
     "level": 3,
@@ -187,7 +187,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -369,7 +369,7 @@
       },
       {
         "name": "Plus to Pro Lifetime",
-        "price": "$11.99"
+        "price": "$14.99"
       },
       {
         "name": "Buktu Buktu Pro Lifetime for S",
@@ -385,7 +385,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/FootprintDiary/",
@@ -402,6 +402,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/FootprintDiary/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

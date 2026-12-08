@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6758995390",
   "bundleId": "com.burningparchment.app",
   "categories": [],
-  "currentVersion": "1.2.4",
+  "currentVersion": "2026.49.1",
   "folderId": "burning-my-life",
   "githubRepo": "",
   "localProjectPath": "",
@@ -51,11 +51,11 @@
       },
       {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       },
       {
         "name": "큰 응원",
@@ -109,7 +109,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [
@@ -129,18 +129,19 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 192일 · 외부 평점 2개 · 최종 업데이트 0일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 208일 · 외부 평점 2개 · 최종 업데이트 1일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 2,
-    "daysSinceUpdate": 0,
-    "polishDays": 192,
+    "daysSinceUpdate": 1,
+    "polishDays": 208,
     "releasedAt": "2026-05-13",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-07"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -164,12 +165,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -353,11 +354,11 @@
       },
       {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "Large Tip",
@@ -365,7 +366,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/BurningParchment/",
@@ -382,6 +383,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/BurningParchment/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

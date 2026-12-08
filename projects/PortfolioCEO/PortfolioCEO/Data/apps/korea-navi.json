@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6775176578",
   "bundleId": "com.kora.leeo",
   "categories": [],
-  "currentVersion": "1.1.1",
+  "currentVersion": "2026.49.1",
   "folderId": "korea-navi",
   "githubRepo": "",
   "localProjectPath": "",
@@ -26,8 +26,16 @@
     "hasInAppPurchases": true,
     "iapItems": [
       {
+        "name": "kora pro",
+        "price": "￦17,000"
+      },
+      {
+        "name": "한국길찾기 Pro 선물",
+        "price": "￦17,000"
+      },
+      {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "큰 응원",
@@ -35,11 +43,7 @@
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
-      },
-      {
-        "name": "kora pro",
-        "price": "￦17,000"
+        "price": "￦12,000"
       }
     ],
     "code": {
@@ -71,7 +75,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [
@@ -91,19 +95,20 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 169일 · 외부 평점 0개 · 최종 업데이트 1일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
-    "ratingCount": 0,
+    "basis": "출시 후 다듬은 기간 186일 · 외부 평점 1개 · 최종 업데이트 1일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
+    "ratingCount": 1,
     "daysSinceUpdate": 1,
     "refineDays": 39,
-    "polishDays": 169,
+    "polishDays": 186,
     "releasedAt": "2026-06-04",
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-12-07"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -127,12 +132,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -289,8 +294,12 @@
     "price": 0.0,
     "iap": [
       {
+        "name": "Gift Korea Navi Pro",
+        "price": "$9.99"
+      },
+      {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Large Tip",
@@ -298,7 +307,7 @@
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "kora pro",
@@ -306,7 +315,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/KORA/ko/",
@@ -323,6 +332,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/KORA/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

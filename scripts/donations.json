@@ -1,6 +1,6 @@
 {
   "_comment": "앱별 후원(팁) 정보 — 앱 소스(.storekit · StoreManager · 팁 부탁 카드)를 읽어 손으로 정리한다. 여기 없는 앱은 후원 상품이 없다. 가격은 스토어 실데이터(앱 JSON price.iapItems)가 있으면 그것을, 없으면 .storekit 값을 적는다. build-portfolio-hub.py 가 페이월 탭에 내보낸다. productId 는 공개 페이지에 내보내지 않는다.",
-  "checkedAt": "2026-11-21",
+  "checkedAt": "2026-12-08",
   "rewardPlan": {
     "status": "LeeoKit 3.29 구현 — 앱마다 3.29 로 올리면 들어감 (돈꼬마트 먼저)",
     "rules": [
@@ -466,6 +466,39 @@
       "gives": "기능은 열지 않음 — 순수 응원",
       "thanksButton": false
     },
+    "japan-transit": {
+      "status": "live",
+      "products": [
+        {
+          "productId": "com.leeo.japantransit.tip.small",
+          "label": "커피 한 잔",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        },
+        {
+          "productId": "com.leeo.japantransit.tip.medium",
+          "label": "간식 한 번",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        },
+        {
+          "productId": "com.leeo.japantransit.tip.large",
+          "label": "든든한 한 끼",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        }
+      ],
+      "where": [
+        "설정 ▸ 개발자 응원하기"
+      ],
+      "ask": "앱으로 얻은 것이 숫자로 보이는 순간에 드물게 (LeeoKit 부탁 규칙)",
+      "cadence": "물으면 60일 쉬고, 낸 사람은 180일, '다음에' 세 번이면 다시 묻지 않음",
+      "gives": "기능은 열지 않음 — 순수 응원",
+      "thanksButton": false
+    },
     "junior-mistakes": {
       "status": "live",
       "products": [
@@ -617,6 +650,39 @@
         },
         {
           "productId": "com.Ysoup.restaurantmap.tip.large",
+          "label": "든든한 한 끼",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        }
+      ],
+      "where": [
+        "설정 ▸ 개발자 응원하기"
+      ],
+      "ask": "앱으로 얻은 것이 숫자로 보이는 순간에 드물게 (LeeoKit 부탁 규칙)",
+      "cadence": "물으면 60일 쉬고, 낸 사람은 180일, '다음에' 세 번이면 다시 묻지 않음",
+      "gives": "기능은 열지 않음 — 순수 응원",
+      "thanksButton": false
+    },
+    "moa": {
+      "status": "live",
+      "products": [
+        {
+          "productId": "com.leeo.moa.tip.small",
+          "label": "커피 한 잔",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        },
+        {
+          "productId": "com.leeo.moa.tip.medium",
+          "label": "간식 한 번",
+          "price": null,
+          "usd": null,
+          "inStore": false
+        },
+        {
+          "productId": "com.leeo.moa.tip.large",
           "label": "든든한 한 끼",
           "price": null,
           "usd": null,

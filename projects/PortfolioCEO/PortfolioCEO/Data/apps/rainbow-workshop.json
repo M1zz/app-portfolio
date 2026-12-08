@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6777737322",
   "bundleId": "com.devkoan.ScheduleDensityApp",
   "categories": [],
-  "currentVersion": "1.1.16",
+  "currentVersion": "2026.49.1",
   "folderId": "rainbow-workshop",
   "githubRepo": "",
   "localProjectPath": "",
@@ -106,7 +106,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [
@@ -127,14 +127,14 @@
     "label": "scaling",
     "tier": null,
     "basis": "수동 판정(사용자 확인, 2026-10-18) — PMF 탐색에서 넓히는 단계로. 4단계 관문 중 외부 평점 10개만 남았던 앱(클립키보드는 관문 모두 통과) — 평점은 넓혀 가며 쌓는다. 외부 평점 0개",
-    "evaluatedAt": "2026-11-21",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 1,
+    "daysSinceUpdate": 5,
     "manual": true,
     "refineDays": 72,
-    "polishDays": 160,
+    "polishDays": 173,
     "releasedAt": "2026-06-13",
-    "updatedAt": "2026-11-20"
+    "updatedAt": "2026-12-03"
   },
   "globalReach": {
     "level": 3,
@@ -168,7 +168,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -354,7 +354,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "marketing": {
     "reddit": {
@@ -386,6 +386,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/WeekBlocks/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

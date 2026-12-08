@@ -22,12 +22,16 @@
     "hasInAppPurchases": true,
     "iapItems": [
       {
+        "name": "앱 디자인 실습 Pro",
+        "price": "￦66,000"
+      },
+      {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       },
       {
         "name": "큰 응원",
@@ -40,10 +44,6 @@
       {
         "name": "Pro 주간 구독",
         "price": "￦2,900"
-      },
-      {
-        "name": "앱 디자인 실습 Pro",
-        "price": "￦66,000"
       }
     ],
     "code": {
@@ -85,7 +85,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -103,14 +103,14 @@
     "stage": 1,
     "label": "pre-mvp",
     "ratingCount": 0,
-    "daysSinceUpdate": 2,
+    "daysSinceUpdate": 19,
     "polishDays": 67,
     "releasedAt": "2026-09-13",
     "updatedAt": "2026-11-19",
-    "evaluatedAt": "2026-11-21",
+    "evaluatedAt": "2026-12-08",
     "tier": null,
     "manual": true,
-    "basis": "출시 후 다듬은 기간 67일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0.8 · 최종 업데이트 2일 경과"
+    "basis": "출시 후 다듬은 기간 67일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0.8 · 최종 업데이트 19일 경과"
   },
   "globalReach": {
     "level": 3,
@@ -144,7 +144,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -306,11 +306,11 @@
       },
       {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "Large Tip",
@@ -326,7 +326,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/HigGym/app/",
@@ -343,6 +343,6 @@
     "ogImage": false,
     "english": true,
     "urlEn": "https://m1zz.github.io/HigGym/en/app/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

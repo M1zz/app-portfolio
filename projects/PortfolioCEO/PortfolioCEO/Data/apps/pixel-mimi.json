@@ -266,7 +266,7 @@
     "다국어지원",
     "최근관심"
   ],
-  "currentVersion": "2.1.3",
+  "currentVersion": "2026.49.1",
   "folderId": "pixel-mimi",
   "githubRepo": "https://github.com/M1zz/PixelMe",
   "localProjectPath": "../../../../../../Auto/한땀",
@@ -281,7 +281,6 @@
   "notes": "[2026-10-21] 2.1.0(2026-10-19 출시)부터 '픽셀 미미 / Pixel MeMe'를 '한땀 (Hantam): 비즈·십자수 도안 메이커'로 리브랜딩·용도 전환. 번들 ID com.leeo.PixelMe · 앱스토어 id · 상품 ID 일부(com.pixelme.pro.lifetime) · FeedbackHub appName 'PixelMe' · GitHub 레포/Pages(PixelMe)는 기존 사용자와의 계약이라 그대로. 스토어는 다운로드 ₩6,600 유료 + 한땀 Pro(월 ₩6,600 · 연 ₩44,000 · 평생 ₩77,000, 미국 $3.99/$24.99/$44.99). 레포 문서도 이 가격으로 맞춤(한땀 49c9e3a). 언어 ko·en·ja.",
   "price": {
     "isFree": true,
-    "priceKRW": 0,
     "pricingModel": "freemium-subscription",
     "hasInAppPurchases": true,
     "iapItems": [
@@ -303,7 +302,7 @@
       },
       {
         "name": "한땀 Pro로 올리기",
-        "price": "￦22,000"
+        "price": "￦29,000"
       },
       {
         "name": "한땀 Plus (평생)",
@@ -315,11 +314,11 @@
       },
       {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       },
       {
         "name": "큰 응원",
@@ -381,7 +380,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [
@@ -456,18 +455,19 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 1258일 · 외부 평점 0개 · 최종 업데이트 10일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 1281일 · 외부 평점 0개 · 최종 업데이트 4일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 10,
-    "polishDays": 1258,
+    "daysSinceUpdate": 4,
+    "polishDays": 1281,
     "releasedAt": "2023-06-02",
-    "updatedAt": "2026-11-11"
+    "updatedAt": "2026-12-04"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -491,12 +491,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -650,7 +650,7 @@
   },
   "usStore": {
     "available": true,
-    "price": 3.99,
+    "price": 0.0,
     "iap": [
       {
         "name": "Hantam Plus Yearly",
@@ -670,7 +670,7 @@
       },
       {
         "name": "Upgrade to Hantam Pro",
-        "price": "$14.99"
+        "price": "$19.99"
       },
       {
         "name": "Hantam Plus (Lifetime)",
@@ -682,11 +682,11 @@
       },
       {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "Large Tip",
@@ -694,7 +694,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/PixelMe/ko/",
@@ -711,6 +711,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/PixelMe/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

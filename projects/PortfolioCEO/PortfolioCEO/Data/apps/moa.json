@@ -1,0 +1,294 @@
+{
+  "allTasks": [],
+  "appStoreId": "6815054026",
+  "appStoreUrl": "https://apps.apple.com/kr/app/id6815054026",
+  "bundleId": "com.leeo.moa",
+  "categories": [
+    "라이프스타일",
+    "사진 및 비디오"
+  ],
+  "currentVersion": "2026.49.3",
+  "folderId": "moa",
+  "githubRepo": "https://github.com/M1zz/Moa",
+  "localProjectPath": "",
+  "minimumOS": "17.0",
+  "name": "보내죠",
+  "nameEn": "SendMe",
+  "nextTasks": [],
+  "notes": "[2026-12-08 Auto 폴더 목록과 맞추며 추가] 스토어명: 보내죠 - 단체 사진 공유 (2026-11-30 출시)",
+  "priority": "medium",
+  "recentlyCompleted": [],
+  "sharedModules": [],
+  "stats": {
+    "done": 0,
+    "inProgress": 0,
+    "todo": 0,
+    "notStarted": 0,
+    "totalTasks": 0
+  },
+  "status": "active",
+  "supportUrl": "https://m1zz.github.io/moa/",
+  "lifecycle": {
+    "ratingCount": 0,
+    "daysSinceUpdate": 1,
+    "polishDays": 7,
+    "releasedAt": "2026-11-30",
+    "updatedAt": "2026-12-07",
+    "evaluatedAt": "2026-12-08",
+    "stage": 1,
+    "label": "pre-mvp",
+    "tier": null,
+    "manual": true,
+    "basis": "출시 후 다듬은 기간 7일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v2026.49.3 · 최종 업데이트 1일 경과"
+  },
+  "price": {
+    "isFree": true,
+    "pricingModel": "freemium",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "작은 응원",
+        "price": "￦4,400"
+      },
+      {
+        "name": "든든한 응원",
+        "price": "￦12,000"
+      },
+      {
+        "name": "큰 응원",
+        "price": "￦17,000"
+      }
+    ],
+    "code": {
+      "storeKit": false,
+      "subscriptionUI": false,
+      "storeUI": false,
+      "ads": false,
+      "products": []
+    },
+    "gap": "스토어에 인앱결제가 있지만 소스에서 결제 코드를 찾지 못함",
+    "store": "kr",
+    "evaluatedAt": "2026-12-08"
+  },
+  "globalReach": {
+    "level": 3,
+    "label": "multilingual",
+    "languages": [
+      "CS",
+      "DA",
+      "DE",
+      "EL",
+      "EN",
+      "ES",
+      "FI",
+      "FR",
+      "ID",
+      "IT",
+      "JA",
+      "KO",
+      "NB",
+      "NL",
+      "PL",
+      "PT",
+      "RU",
+      "SV",
+      "TH",
+      "TR",
+      "VI",
+      "ZH"
+    ],
+    "languageCount": 22,
+    "englishPage": true,
+    "storefronts": 17,
+    "storefrontsChecked": 18,
+    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 17곳 판매",
+    "evaluatedAt": "2026-12-08"
+  },
+  "usStore": {
+    "available": true,
+    "price": 0.0,
+    "iap": [
+      {
+        "name": "Small Tip",
+        "price": "$2.99"
+      },
+      {
+        "name": "Medium Tip",
+        "price": "$7.99"
+      },
+      {
+        "name": "Large Tip",
+        "price": "$9.99"
+      }
+    ],
+    "iapEnglish": true,
+    "evaluatedAt": "2026-12-08"
+  },
+  "introPage": {
+    "url": "https://m1zz.github.io/moa/",
+    "set": true,
+    "reachable": true,
+    "intro": true,
+    "screens": false,
+    "video": false,
+    "tryIt": false,
+    "scenario": false,
+    "steps": false,
+    "proof": false,
+    "storeLink": false,
+    "ogImage": false,
+    "english": true,
+    "urlEn": "https://m1zz.github.io/moa/en/",
+    "evaluatedAt": "2026-12-08"
+  },
+  "serviceMaturity": {
+    "source": true,
+    "feedback": {
+      "inAppFeedback": true,
+      "mailContact": false,
+      "instagram": false,
+      "reviewPrompt": false,
+      "writeReview": true
+    },
+    "ops": {
+      "analytics": true,
+      "crash": true,
+      "killSwitch": false,
+      "leeoKit": true,
+      "crashLoop": false,
+      "tests": false,
+      "privacyManifest": true
+    },
+    "ux": {
+      "widgets": false,
+      "shortcuts": true,
+      "cloudSync": false,
+      "tips": false,
+      "onboarding": true,
+      "backup": false
+    },
+    "a11y": {
+      "voiceOver": true,
+      "voiceControl": false,
+      "dynamicType": false,
+      "darkMode": true,
+      "differentiate": false,
+      "contrast": true,
+      "reduceMotion": false,
+      "captions": false,
+      "structure": true,
+      "actions": false,
+      "announcements": false,
+      "largeLayout": false,
+      "reduceTransparency": false,
+      "boldText": false,
+      "invertColors": false,
+      "keyboard": false,
+      "a11yAudit": false,
+      "_video": true,
+      "_forcedLight": false
+    },
+    "craft": {
+      "moments": false,
+      "sheets": false,
+      "liveNumbers": false,
+      "localeFormat": false,
+      "textOverflow": false,
+      "inputFlow": true,
+      "textCopy": false,
+      "purchaseTest": false,
+      "releaseTags": true,
+      "steadyUpdates": true
+    },
+    "money": {
+      "paywall": false,
+      "tiers": false,
+      "freeGate": false,
+      "restore": false,
+      "discount": false,
+      "tipJar": true,
+      "tipAsk": true,
+      "gift": false,
+      "subscription": false,
+      "trial": false,
+      "graduation": false,
+      "foreverPass": false
+    },
+    "comms": {
+      "whatsNew": false,
+      "roadmap": true,
+      "feedbackReply": true
+    },
+    "guide": {
+      "progressive": false,
+      "contextualLesson": false,
+      "practice": false,
+      "promptArbiter": false,
+      "lessonLedger": false
+    },
+    "more": {
+      "schemaMigration": false,
+      "emptyStates": true,
+      "biometricLock": false,
+      "notifications": true,
+      "performance": false,
+      "logging": false,
+      "funnel": false,
+      "abTesting": false,
+      "haptics": false,
+      "preflight": false,
+      "appSpec": true,
+      "family": false,
+      "fold": false,
+      "uiTests": false,
+      "swiftlint": false,
+      "ci": false
+    },
+    "marketing": {
+      "demoMode": false,
+      "deepLink": true,
+      "offerCode": false,
+      "invite": false,
+      "installNudge": true,
+      "shareApp": false,
+      "shareImage": false,
+      "shareVideo": false,
+      "storeCopy": true,
+      "screenshotCapture": true,
+      "marketingScreens": true,
+      "videoAsset": false,
+      "promoKit": false,
+      "localizedScreens": true,
+      "videoTool": false
+    },
+    "devices": {
+      "iphone": true,
+      "ipad": true,
+      "mac": false,
+      "watch": false,
+      "vision": false,
+      "_macViaDesignedForIPad": false
+    },
+    "counts": {
+      "accessibilityLabels": 18,
+      "testFiles": 0
+    },
+    "data": {
+      "storeOpenSafe": "na",
+      "keepsOriginal": "na",
+      "deviceBackup": "na",
+      "migration": "na",
+      "autoBackup": "na"
+    },
+    "support": {
+      "registered": true,
+      "reachable": true,
+      "privacy": true,
+      "english": true,
+      "contact": true,
+      "host": "m1zz.github.io",
+      "status": 200
+    },
+    "evaluatedAt": "2026-12-08"
+  }
+}

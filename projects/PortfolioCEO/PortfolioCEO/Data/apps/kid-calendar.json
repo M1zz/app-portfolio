@@ -6,7 +6,7 @@
   "categories": [
     "라이프스타일"
   ],
-  "currentVersion": "1.0.6",
+  "currentVersion": "2026.49.1",
   "folderId": "kid-calendar",
   "githubRepo": "",
   "localProjectPath": "",
@@ -17,8 +17,50 @@
   "notes": "[2026-07-15 스토어 동기화로 추가] 아이의 일정이 종이로 온다면 이제 찍어서 관리하세요 (스토어명: 아이일정)",
   "price": {
     "isFree": true,
-    "pricingModel": "free",
-    "hasInAppPurchases": false,
+    "pricingModel": "freemium-subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "아이일정 Plus 주 구독",
+        "price": "￦1,100"
+      },
+      {
+        "name": "아이일정 Plus 월 구독",
+        "price": "￦3,300"
+      },
+      {
+        "name": "아이일정 Plus 연 구독",
+        "price": "￦12,000"
+      },
+      {
+        "name": "아이일정 Pro 주 구독",
+        "price": "￦2,200"
+      },
+      {
+        "name": "아이일정 Pro 월 구독",
+        "price": "￦5,500"
+      },
+      {
+        "name": "아이일정 Pro 연 구독",
+        "price": "￦17,000"
+      },
+      {
+        "name": "아이일정 Pro 평생 (구독 졸업)",
+        "price": "￦35,000"
+      },
+      {
+        "name": "Pro 평생으로 올리기",
+        "price": "￦22,000"
+      },
+      {
+        "name": "아이일정 Pro 평생",
+        "price": "￦52,000"
+      },
+      {
+        "name": "아이일정 Plus 평생",
+        "price": "￦35,000"
+      }
+    ],
     "code": {
       "storeKit": false,
       "subscriptionUI": false,
@@ -26,8 +68,9 @@
       "ads": false,
       "products": []
     },
+    "gap": "스토어에 인앱결제가 있지만 소스에서 결제 코드를 찾지 못함",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -45,19 +88,20 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 109일 · 외부 평점 0개 · 최종 업데이트 23일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 142일 · 외부 평점 0개 · 최종 업데이트 7일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 23,
+    "daysSinceUpdate": 7,
     "refineDays": 39,
-    "polishDays": 109,
+    "polishDays": 142,
     "releasedAt": "2026-07-12",
-    "updatedAt": "2026-10-29"
+    "updatedAt": "2026-12-01"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -81,12 +125,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -241,9 +285,50 @@
   "usStore": {
     "available": true,
     "price": 0.0,
-    "iap": [],
+    "iap": [
+      {
+        "name": "Kids Schedule Plus Weekly",
+        "price": "$0.99"
+      },
+      {
+        "name": "Kids Schedule Plus Monthly",
+        "price": "$2.49"
+      },
+      {
+        "name": "Kids Schedule Plus Yearly",
+        "price": "$7.99"
+      },
+      {
+        "name": "Kids Schedule Pro Weekly",
+        "price": "$1.49"
+      },
+      {
+        "name": "Kids Schedule Pro Monthly",
+        "price": "$3.99"
+      },
+      {
+        "name": "Kids Schedule Pro Yearly",
+        "price": "$11.99"
+      },
+      {
+        "name": "Kids Schedule Pro Lifetime (Su",
+        "price": "$23.99"
+      },
+      {
+        "name": "Upgrade to Pro Lifetime",
+        "price": "$14.99"
+      },
+      {
+        "name": "Kids Schedule Pro Lifetime",
+        "price": "$35.99"
+      },
+      {
+        "name": "Kids Schedule Plus Lifetime",
+        "price": "$23.99"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/CalendarSnap/",
@@ -260,6 +345,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/CalendarSnap/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

@@ -235,7 +235,7 @@
   "categories": [
     "다국어지원예정"
   ],
-  "currentVersion": "1.0.3",
+  "currentVersion": "2026.49.1",
   "githubRepo": "https://github.com/M1zz/Cooltime",
   "localProjectPath": "../Cooltime",
   "minimumOS": "16.0",
@@ -313,12 +313,48 @@
   },
   "price": {
     "isFree": true,
-    "pricingModel": "freemium",
+    "pricingModel": "freemium-subscription",
     "hasInAppPurchases": true,
     "iapItems": [
       {
-        "name": "평생구매",
-        "price": "￦9,900"
+        "name": "쿨타임 Plus 주간",
+        "price": "￦1,100"
+      },
+      {
+        "name": "쿨타임 Plus 월간",
+        "price": "￦3,300"
+      },
+      {
+        "name": "쿨타임 Plus 연간",
+        "price": "￦8,800"
+      },
+      {
+        "name": "쿨타임 Pro 주간",
+        "price": "￦2,200"
+      },
+      {
+        "name": "쿨타임 Pro 월간",
+        "price": "￦4,400"
+      },
+      {
+        "name": "쿨타임 Pro 연간",
+        "price": "￦13,000"
+      },
+      {
+        "name": "쿨타임 Pro 평생 (구독 졸업)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "Plus 평생에서 Pro 평생으로",
+        "price": "￦17,000"
+      },
+      {
+        "name": "쿨타임 Plus 평생",
+        "price": "￦26,000"
+      },
+      {
+        "name": "작은 응원",
+        "price": "￦4,400"
       }
     ],
     "code": {
@@ -388,25 +424,26 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/CoolTime/",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 325일 · 외부 평점 0개 · 최종 업데이트 29일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 370일 · 외부 평점 0개 · 최종 업데이트 1일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 29,
-    "polishDays": 325,
+    "daysSinceUpdate": 1,
+    "polishDays": 370,
     "releasedAt": "2025-12-02",
-    "updatedAt": "2026-10-23"
+    "updatedAt": "2026-12-07"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -430,12 +467,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -592,12 +629,48 @@
     "price": 0.0,
     "iap": [
       {
-        "name": "평생구매",
+        "name": "CoolTime Plus Weekly",
+        "price": "$0.99"
+      },
+      {
+        "name": "CoolTime Plus Monthly",
+        "price": "$1.99"
+      },
+      {
+        "name": "CoolTime Plus Yearly",
         "price": "$5.99"
+      },
+      {
+        "name": "CoolTime Pro Weekly",
+        "price": "$1.49"
+      },
+      {
+        "name": "CoolTime Pro Monthly",
+        "price": "$2.99"
+      },
+      {
+        "name": "CoolTime Pro Yearly",
+        "price": "$8.99"
+      },
+      {
+        "name": "CoolTime Pro Lifetime for Subs",
+        "price": "$17.99"
+      },
+      {
+        "name": "Plus to Pro Lifetime",
+        "price": "$11.99"
+      },
+      {
+        "name": "CoolTime Plus Lifetime",
+        "price": "$17.99"
+      },
+      {
+        "name": "Small Tip",
+        "price": "$2.99"
       }
     ],
-    "iapEnglish": false,
-    "evaluatedAt": "2026-11-21"
+    "iapEnglish": true,
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/CoolTime/",
@@ -614,6 +687,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/CoolTime/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

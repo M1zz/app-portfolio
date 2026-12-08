@@ -7,7 +7,7 @@
     "라이프스타일",
     "생산성"
   ],
-  "currentVersion": "1.0.3",
+  "currentVersion": "2026.49.1",
   "folderId": "wifi-snap",
   "githubRepo": "https://github.com/M1zz/WifiSnap",
   "localProjectPath": "",
@@ -18,8 +18,50 @@
   "notes": "[2026-08-29 스토어 동기화로 추가] 저장해둔 Wi-Fi 정보를 QR·공유시트로 손쉽게 전달하는 앱 (스토어명: 마이파이, 2026-08-18 출시)",
   "price": {
     "isFree": true,
-    "pricingModel": "free",
-    "hasInAppPurchases": false,
+    "pricingModel": "freemium-subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "마이파이 Plus 주간",
+        "price": "￦1,100"
+      },
+      {
+        "name": "마이파이 Plus 월간",
+        "price": "￦3,300"
+      },
+      {
+        "name": "마이파이 Plus 연간",
+        "price": "￦8,800"
+      },
+      {
+        "name": "마이파이 Pro 주간",
+        "price": "￦2,200"
+      },
+      {
+        "name": "마이파이 Pro 월간",
+        "price": "￦4,400"
+      },
+      {
+        "name": "마이파이 Pro 연간",
+        "price": "￦13,000"
+      },
+      {
+        "name": "Pro 평생 (구독 졸업)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "Pro 평생으로 올리기",
+        "price": "￦17,000"
+      },
+      {
+        "name": "마이파이 Pro 평생",
+        "price": "￦39,000"
+      },
+      {
+        "name": "마이파이 Plus 평생",
+        "price": "￦5,200"
+      }
+    ],
     "code": {
       "storeKit": true,
       "subscriptionUI": false,
@@ -86,9 +128,8 @@
         }
       ]
     },
-    "gap": "코드에 결제가 있지만 스토어에 인앱결제 상품이 없음",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -103,23 +144,23 @@
   "status": "active",
   "supportUrl": "https://m1zz.github.io/WifiSnap/",
   "lifecycle": {
-    "stage": 1,
-    "label": "pre-mvp",
-    "tier": null,
-    "basis": "출시 후 다듬은 기간 78일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0.3 · 최종 업데이트 17일 경과",
-    "evaluatedAt": "2026-11-21",
+    "stage": 2,
+    "label": "problem-solution-fit",
+    "tier": "A",
+    "basis": "출시 후 다듬은 기간 109일 · 외부 평점 0개 · 최종 업데이트 3일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 17,
-    "manual": true,
+    "daysSinceUpdate": 3,
     "refineDays": 0,
-    "polishDays": 78,
+    "polishDays": 109,
     "releasedAt": "2026-08-18",
-    "updatedAt": "2026-11-04"
+    "updatedAt": "2026-12-05"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -143,12 +184,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -303,9 +344,50 @@
   "usStore": {
     "available": true,
     "price": 0.0,
-    "iap": [],
+    "iap": [
+      {
+        "name": "MyFi Plus Weekly",
+        "price": "$0.99"
+      },
+      {
+        "name": "MyFi Plus Monthly",
+        "price": "$1.99"
+      },
+      {
+        "name": "MyFi Plus Yearly",
+        "price": "$5.99"
+      },
+      {
+        "name": "MyFi Pro Weekly",
+        "price": "$1.49"
+      },
+      {
+        "name": "MyFi Pro Monthly",
+        "price": "$2.99"
+      },
+      {
+        "name": "MyFi Pro Yearly",
+        "price": "$8.99"
+      },
+      {
+        "name": "Pro Lifetime for Subscribers",
+        "price": "$17.99"
+      },
+      {
+        "name": "Upgrade to Pro Lifetime",
+        "price": "$11.99"
+      },
+      {
+        "name": "MyFi Pro Lifetime",
+        "price": "$26.99"
+      },
+      {
+        "name": "MyFi Plus Lifetime",
+        "price": "$3.59"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/WifiSnap/",
@@ -322,6 +404,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/WifiSnap/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

@@ -27,7 +27,7 @@
     "방문 횟수"
   ],
   "appStoreUrl": "https://apps.apple.com/kr/app/id6755934548",
-  "currentVersion": "1.0.1",
+  "currentVersion": "2026.49.3",
   "sharedModules": [],
   "allTasks": [
     {
@@ -265,10 +265,51 @@
     }
   },
   "price": {
-    "isFree": false,
-    "priceKRW": 4400,
-    "pricingModel": "paid",
-    "hasInAppPurchases": false,
+    "isFree": true,
+    "pricingModel": "freemium-subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "인생 맛집 Pro 평생",
+        "price": "￦39,000"
+      },
+      {
+        "name": "인생 맛집 Pro 연간",
+        "price": "￦13,000"
+      },
+      {
+        "name": "인생 맛집 Pro 월간",
+        "price": "￦4,400"
+      },
+      {
+        "name": "인생 맛집 Pro 주간",
+        "price": "￦2,200"
+      },
+      {
+        "name": "인생 맛집 Plus 연간",
+        "price": "￦8,800"
+      },
+      {
+        "name": "인생 맛집 Plus 월간",
+        "price": "￦3,300"
+      },
+      {
+        "name": "인생 맛집 Plus 주간",
+        "price": "￦1,100"
+      },
+      {
+        "name": "인생 맛집 Pro 평생 (구독 졸업)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "인생 맛집 Plus 평생",
+        "price": "￦26,000"
+      },
+      {
+        "name": "Plus 평생에서 Pro 평생으로",
+        "price": "￦17,000"
+      }
+    ],
     "code": {
       "storeKit": false,
       "subscriptionUI": false,
@@ -276,22 +317,23 @@
       "ads": false,
       "products": []
     },
+    "gap": "스토어에 인앱결제가 있지만 소스에서 결제 코드를 찾지 못함",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/RestaurantMap/",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 310일 · 외부 평점 0개 · 최종 업데이트 29일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 355일 · 외부 평점 0개 · 최종 업데이트 1일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 29,
+    "daysSinceUpdate": 1,
     "refineDays": 0,
-    "polishDays": 310,
+    "polishDays": 355,
     "releasedAt": "2025-12-17",
-    "updatedAt": "2026-10-23"
+    "updatedAt": "2026-12-07"
   },
   "globalReach": {
     "level": 3,
@@ -325,7 +367,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -479,10 +521,53 @@
   },
   "usStore": {
     "available": true,
-    "price": 2.99,
-    "iap": [],
+    "price": 0.0,
+    "rating": 5.0,
+    "ratingCount": 1,
+    "iap": [
+      {
+        "name": "Insaeng Matjip Pro Lifetime",
+        "price": "$26.99"
+      },
+      {
+        "name": "Insaeng Matjip Pro Yearly",
+        "price": "$8.99"
+      },
+      {
+        "name": "Insaeng Matjip Pro Monthly",
+        "price": "$2.99"
+      },
+      {
+        "name": "Insaeng Matjip Pro Weekly",
+        "price": "$1.49"
+      },
+      {
+        "name": "Insaeng Matjip Plus Yearly",
+        "price": "$5.99"
+      },
+      {
+        "name": "Insaeng Matjip Plus Monthly",
+        "price": "$1.99"
+      },
+      {
+        "name": "Insaeng Matjip Plus Weekly",
+        "price": "$0.99"
+      },
+      {
+        "name": "Insaeng Matjip Pro Lifetime",
+        "price": "$17.99"
+      },
+      {
+        "name": "Insaeng Matjip Plus Lifetime",
+        "price": "$17.99"
+      },
+      {
+        "name": "Plus to Pro Lifetime",
+        "price": "$11.99"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/RestaurantMap/",
@@ -499,6 +584,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/RestaurantMap/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

@@ -7,7 +7,7 @@
     "개발자 도구",
     "macOS"
   ],
-  "currentVersion": "1.0.3",
+  "currentVersion": "2026.50.1",
   "folderId": "tetra-tint",
   "githubRepo": "",
   "localProjectPath": "",
@@ -47,7 +47,7 @@
       },
       {
         "name": "TetraTint Pro로 올리기",
-        "price": "￦17,000"
+        "price": "￦22,000"
       },
       {
         "name": "TetraTint Pro 평생 (구독자)",
@@ -129,7 +129,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -147,19 +147,20 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 132일 · 외부 평점 0개 · 최종 업데이트 3일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 151일 · 외부 평점 0개 · 최종 업데이트 1일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 3,
+    "daysSinceUpdate": 1,
     "refineDays": 1,
-    "polishDays": 132,
+    "polishDays": 151,
     "releasedAt": "2026-07-09",
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-07"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -183,12 +184,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -370,7 +371,7 @@
       },
       {
         "name": "Upgrade to TetraTint Pro",
-        "price": "$11.99"
+        "price": "$14.99"
       },
       {
         "name": "TetraTint Pro Lifetime (Subscr",
@@ -386,7 +387,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/tetratint/ko/",
@@ -403,6 +404,6 @@
     "ogImage": true,
     "english": false,
     "urlEn": "https://m1zz.github.io/tetratint/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

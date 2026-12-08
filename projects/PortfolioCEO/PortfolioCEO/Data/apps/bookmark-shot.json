@@ -7,7 +7,7 @@
     "라이프스타일",
     "도서"
   ],
-  "currentVersion": "1.0.3",
+  "currentVersion": "2026.49.1",
   "folderId": "bookmark-shot",
   "githubRepo": "",
   "localProjectPath": "",
@@ -18,8 +18,50 @@
   "notes": "[2026-07-22 스토어 동기화로 추가] 종이책의 밑줄 문장을 사진 한 장으로 스크랩·소장하는 앱. 책 표지 촬영 시 제목·저자 자동 인식, 문장 형광펜 스캔, 페이지 자동 인식, 위젯·감성 카드 지원 (스토어명: 밑줄, 2026-07-21 출시)",
   "price": {
     "isFree": true,
-    "pricingModel": "free",
-    "hasInAppPurchases": false,
+    "pricingModel": "freemium-subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "밑줄 Plus (연간)",
+        "price": "￦8,800"
+      },
+      {
+        "name": "밑줄 Plus (월간)",
+        "price": "￦3,300"
+      },
+      {
+        "name": "밑줄 Plus (주간)",
+        "price": "￦1,100"
+      },
+      {
+        "name": "밑줄 Pro (연간)",
+        "price": "￦13,000"
+      },
+      {
+        "name": "밑줄 Pro (월간)",
+        "price": "￦4,400"
+      },
+      {
+        "name": "밑줄 Pro (주간)",
+        "price": "￦2,200"
+      },
+      {
+        "name": "밑줄 Pro (평생)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "밑줄 Pro (평생)",
+        "price": "￦39,000"
+      },
+      {
+        "name": "Plus에서 Pro로 (평생)",
+        "price": "￦17,000"
+      },
+      {
+        "name": "밑줄 Plus (평생)",
+        "price": "￦5,200"
+      }
+    ],
     "code": {
       "storeKit": false,
       "subscriptionUI": false,
@@ -27,8 +69,9 @@
       "ads": false,
       "products": []
     },
+    "gap": "스토어에 인앱결제가 있지만 소스에서 결제 코드를 찾지 못함",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -46,19 +89,20 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 100일 · 외부 평점 0개 · 최종 업데이트 23일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 136일 · 외부 평점 0개 · 최종 업데이트 4일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 23,
+    "daysSinceUpdate": 4,
     "refineDays": 1,
-    "polishDays": 100,
+    "polishDays": 136,
     "releasedAt": "2026-07-21",
-    "updatedAt": "2026-10-29"
+    "updatedAt": "2026-12-04"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -82,12 +126,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -242,9 +286,50 @@
   "usStore": {
     "available": true,
     "price": 0.0,
-    "iap": [],
+    "iap": [
+      {
+        "name": "Bookmark Shot Plus (Yearly)",
+        "price": "$5.99"
+      },
+      {
+        "name": "Bookmark Shot Plus (Monthly)",
+        "price": "$1.99"
+      },
+      {
+        "name": "Bookmark Shot Plus (Weekly)",
+        "price": "$0.99"
+      },
+      {
+        "name": "Bookmark Shot Pro (Yearly)",
+        "price": "$8.99"
+      },
+      {
+        "name": "Bookmark Shot Pro (Monthly)",
+        "price": "$2.99"
+      },
+      {
+        "name": "Bookmark Shot Pro (Weekly)",
+        "price": "$1.49"
+      },
+      {
+        "name": "Bookmark Shot Pro (Lifetime)",
+        "price": "$17.99"
+      },
+      {
+        "name": "Bookmark Shot Pro (Lifetime)",
+        "price": "$26.99"
+      },
+      {
+        "name": "Plus to Pro (Lifetime)",
+        "price": "$11.99"
+      },
+      {
+        "name": "Bookmark Shot Plus (Lifetime)",
+        "price": "$3.59"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/BookmarkShot/",
@@ -261,6 +346,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/BookmarkShot/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

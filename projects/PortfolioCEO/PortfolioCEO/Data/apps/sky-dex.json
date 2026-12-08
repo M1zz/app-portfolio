@@ -7,7 +7,7 @@
     "라이프스타일",
     "날씨"
   ],
-  "currentVersion": "1.0.4",
+  "currentVersion": "1.0.6",
   "folderId": "sky-dex",
   "githubRepo": "https://github.com/M1zz/SkyDex",
   "localProjectPath": "",
@@ -51,7 +51,7 @@
       },
       {
         "name": "하늘색 Pro (평생 올리기)",
-        "price": "￦13,000"
+        "price": "￦17,000"
       },
       {
         "name": "하늘색 Pro (평생)",
@@ -129,7 +129,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -144,23 +144,23 @@
   "status": "active",
   "supportUrl": "https://m1zz.github.io/SkyDex/",
   "lifecycle": {
-    "stage": 1,
-    "label": "pre-mvp",
-    "tier": null,
-    "basis": "출시 후 다듬은 기간 88일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0.4 · 최종 업데이트 2일 경과",
-    "evaluatedAt": "2026-11-21",
+    "stage": 2,
+    "label": "problem-solution-fit",
+    "tier": "A",
+    "basis": "출시 후 다듬은 기간 94일 · 외부 평점 0개 · 최종 업데이트 13일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 2,
-    "manual": true,
+    "daysSinceUpdate": 13,
     "refineDays": 1,
-    "polishDays": 88,
+    "polishDays": 94,
     "releasedAt": "2026-08-23",
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-11-25"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -184,12 +184,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -375,7 +375,7 @@
       },
       {
         "name": "SkyDex Pro (Lifetime Upgrade)",
-        "price": "$8.99"
+        "price": "$11.99"
       },
       {
         "name": "SkyDex Pro (Lifetime)",
@@ -387,7 +387,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/SkyDex/",
@@ -404,6 +404,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/SkyDex/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

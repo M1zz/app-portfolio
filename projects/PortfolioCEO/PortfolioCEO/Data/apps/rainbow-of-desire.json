@@ -169,7 +169,7 @@
   "categories": [
     "다국어지원예정"
   ],
-  "currentVersion": "1.2.0",
+  "currentVersion": "2026.49.2",
   "githubRepo": "https://github.com/M1zz/ScheduleDensity",
   "localProjectPath": "../ScheduleDensity",
   "minimumOS": "16.0",
@@ -219,7 +219,7 @@
     "iapItems": [
       {
         "name": "pro",
-        "price": "￦66,000"
+        "price": "￦25,000"
       },
       {
         "name": "Pro 평생 선물",
@@ -231,7 +231,7 @@
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       },
       {
         "name": "큰 응원",
@@ -239,7 +239,7 @@
       },
       {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "무지개 Pro 평생 (구독 졸업)",
@@ -318,7 +318,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/ScheduleDensity/",
   "lifecycle": {
@@ -326,18 +326,19 @@
     "label": "scaling",
     "tier": null,
     "basis": "수동 판정(사용자 확인, 2026-10-18) — PMF 탐색에서 넓히는 단계로. 4단계 관문 중 외부 평점 10개만 남았던 앱(클립키보드는 관문 모두 통과) — 평점은 넓혀 가며 쌓는다. 외부 평점 1개",
-    "evaluatedAt": "2026-11-21",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 1,
-    "daysSinceUpdate": 2,
+    "daysSinceUpdate": 5,
     "manual": true,
-    "polishDays": 370,
+    "polishDays": 384,
     "releasedAt": "2025-11-14",
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-12-03"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -361,12 +362,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -524,7 +525,7 @@
     "iap": [
       {
         "name": "pro",
-        "price": "$39.99"
+        "price": "$16.99"
       },
       {
         "name": "Pro for Life Gift",
@@ -536,7 +537,7 @@
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "Large Tip",
@@ -544,7 +545,7 @@
       },
       {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Pro Lifetime for Subscribers",
@@ -564,7 +565,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "marketing": {
     "reddit": {
@@ -596,6 +597,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/ScheduleDensity/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

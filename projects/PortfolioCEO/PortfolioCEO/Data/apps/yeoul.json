@@ -7,7 +7,7 @@
     "라이프스타일",
     "그래픽 및 디자인"
   ],
-  "currentVersion": "1.0.4",
+  "currentVersion": "2026.49.1",
   "folderId": "yeoul",
   "githubRepo": "https://github.com/M1zz/Gyeol",
   "localProjectPath": "",
@@ -22,27 +22,27 @@
     "hasInAppPurchases": true,
     "iapItems": [
       {
-        "name": "작은 응원",
+        "name": "여울 Plus (주)",
         "price": "￦1,100"
       },
       {
-        "name": "큰 응원",
-        "price": "￦17,000"
+        "name": "여울 Plus (월)",
+        "price": "￦3,300"
       },
       {
-        "name": "든든한 응원",
-        "price": "￦4,400"
+        "name": "여울 Plus (연)",
+        "price": "￦12,000"
       },
       {
-        "name": "여울 Plus 평생",
-        "price": "￦35,000"
+        "name": "여울 Pro (월)",
+        "price": "￦5,500"
       },
       {
-        "name": "여울 Pro 평생",
-        "price": "￦52,000"
+        "name": "여울 Pro (주)",
+        "price": "￦2,200"
       },
       {
-        "name": "Plus 평생에서 Pro 평생으로",
+        "name": "여울 Pro (연)",
         "price": "￦17,000"
       },
       {
@@ -50,16 +50,16 @@
         "price": "￦35,000"
       },
       {
-        "name": "여울 Pro (연)",
-        "price": "￦17,000"
+        "name": "Plus 평생에서 Pro 평생으로",
+        "price": "￦22,000"
       },
       {
-        "name": "여울 Pro (주)",
-        "price": "￦2,200"
+        "name": "여울 Pro 평생",
+        "price": "￦52,000"
       },
       {
-        "name": "여울 Pro (월)",
-        "price": "￦5,500"
+        "name": "여울 Plus 평생",
+        "price": "￦35,000"
       }
     ],
     "code": {
@@ -129,7 +129,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "medium",
   "recentlyCompleted": [],
@@ -148,18 +148,19 @@
     "label": "pre-mvp",
     "ratingCount": 1,
     "daysSinceUpdate": 6,
-    "polishDays": 63,
+    "polishDays": 80,
     "releasedAt": "2026-09-13",
-    "updatedAt": "2026-11-15",
-    "evaluatedAt": "2026-11-21",
+    "updatedAt": "2026-12-02",
+    "evaluatedAt": "2026-12-08",
     "tier": null,
     "manual": true,
-    "basis": "출시 후 다듬은 기간 63일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0.4 · 최종 업데이트 6일 경과"
+    "basis": "출시 후 다듬은 기간 80일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v2026.49.1 · 최종 업데이트 6일 경과"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -183,12 +184,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -374,7 +375,7 @@
       },
       {
         "name": "Plus to Pro Lifetime",
-        "price": "$11.99"
+        "price": "$14.99"
       },
       {
         "name": "Yeoul Pro Lifetime",
@@ -386,7 +387,7 @@
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/Gyeol/",
@@ -403,6 +404,6 @@
     "ogImage": true,
     "english": false,
     "urlEn": "https://m1zz.github.io/Gyeol/index-en.html",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

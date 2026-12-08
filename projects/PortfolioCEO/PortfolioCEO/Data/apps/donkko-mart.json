@@ -1,7 +1,7 @@
 {
   "status": "active",
   "folderId": "donkko-mart",
-  "currentVersion": "2.0.11",
+  "currentVersion": "2.0.13",
   "stats": {
     "done": 6,
     "inProgress": 0,
@@ -269,24 +269,36 @@
   "name": "돈꼬마트",
   "price": {
     "isFree": true,
-    "pricingModel": "freemium",
+    "pricingModel": "freemium-subscription",
     "hasInAppPurchases": true,
     "iapItems": [
+      {
+        "name": "구독 졸업 Pro 평생",
+        "price": "￦26,000"
+      },
+      {
+        "name": "돈꼬마트 Plus 평생",
+        "price": "￦26,000"
+      },
+      {
+        "name": "Plus 평생에서 Pro 평생으로",
+        "price": "￦17,000"
+      },
       {
         "name": "든든한 한 끼",
         "price": "￦12,000"
       },
       {
         "name": "케이크 한 조각",
-        "price": "￦6,600"
+        "price": "￦12,000"
       },
       {
         "name": "커피 한 잔",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "클로즈드 Pro",
-        "price": "￦4,400"
+        "price": "￦39,000"
       }
     ],
     "code": {
@@ -356,7 +368,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "nextTasks": [],
   "recentlyCompleted": [
@@ -431,18 +443,19 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 1236일 · 외부 평점 1개 · 최종 업데이트 15일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 1256일 · 외부 평점 1개 · 최종 업데이트 12일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 1,
-    "daysSinceUpdate": 15,
-    "polishDays": 1236,
+    "daysSinceUpdate": 12,
+    "polishDays": 1256,
     "releasedAt": "2023-06-19",
-    "updatedAt": "2026-11-06"
+    "updatedAt": "2026-11-26"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -466,12 +479,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -628,24 +641,36 @@
     "price": 0.0,
     "iap": [
       {
+        "name": "Pro Lifetime for Subscribers",
+        "price": "$17.99"
+      },
+      {
+        "name": "DontGoMart Plus Lifetime",
+        "price": "$17.99"
+      },
+      {
+        "name": "Plus Lifetime to Pro Lifetime",
+        "price": "$11.99"
+      },
+      {
         "name": "buy me a meal",
         "price": "$7.99"
       },
       {
         "name": "buy me a cake",
-        "price": "$3.99"
+        "price": "$7.99"
       },
       {
         "name": "buy me a coffee",
-        "price": "$0.99"
+        "price": "$2.99"
       },
       {
         "name": "Klosed pro",
-        "price": "$2.99"
+        "price": "$26.99"
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/DontGoMart/",
@@ -662,6 +687,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/DontGoMart/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

@@ -13,7 +13,7 @@
   "priority": "medium",
   "notes": "[2026-07-05 스토어 동기화] v1.0.3 (2025-11-24 출시), 평점 5(6개)",
   "name": "오늘의 주접",
-  "currentVersion": "1.0.4",
+  "currentVersion": "2026.49.1",
   "stats": {
     "done": 2,
     "inProgress": 0,
@@ -337,8 +337,42 @@
   "price": {
     "isFree": false,
     "priceKRW": 3300,
-    "pricingModel": "paid",
-    "hasInAppPurchases": false,
+    "pricingModel": "paid+subscription",
+    "hasInAppPurchases": true,
+    "iapItems": [
+      {
+        "name": "오늘의 주접 Pro (주)",
+        "price": "￦1,100"
+      },
+      {
+        "name": "오늘의 주접 Pro (월)",
+        "price": "￦3,300"
+      },
+      {
+        "name": "오늘의 주접 Pro (연)",
+        "price": "￦8,800"
+      },
+      {
+        "name": "오늘의 주접 Pro (구독 졸업)",
+        "price": "￦17,000"
+      },
+      {
+        "name": "오늘의 주접 Pro (평생)",
+        "price": "￦26,000"
+      },
+      {
+        "name": "큰 응원",
+        "price": "￦17,000"
+      },
+      {
+        "name": "작은 응원",
+        "price": "￦4,400"
+      },
+      {
+        "name": "든든한 응원",
+        "price": "￦12,000"
+      }
+    ],
     "code": {
       "storeKit": true,
       "subscriptionUI": false,
@@ -382,9 +416,8 @@
         }
       ]
     },
-    "gap": "코드에 결제가 있지만 스토어에 인앱결제 상품이 없음",
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/Jujob/",
   "lifecycle": {
@@ -392,13 +425,13 @@
     "label": "problem-solution-fit",
     "tier": "C",
     "basis": "수동 판정(사용자 확인) — 외부 평점 6개가 있으나 반응 기반 개선 단계로 보기엔 이르다고 판단해 2단계로 둔다. 최종 업데이트 278일 경과",
-    "evaluatedAt": "2026-11-21",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 6,
-    "daysSinceUpdate": 17,
+    "daysSinceUpdate": 5,
     "manual": true,
-    "polishDays": 1219,
+    "polishDays": 1248,
     "releasedAt": "2023-07-04",
-    "updatedAt": "2026-11-04"
+    "updatedAt": "2026-12-03"
   },
   "globalReach": {
     "level": 3,
@@ -432,7 +465,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -589,9 +622,42 @@
     "price": 1.99,
     "rating": 5.0,
     "ratingCount": 1,
-    "iap": [],
+    "iap": [
+      {
+        "name": "Daily Hype Pro (Weekly)",
+        "price": "$0.99"
+      },
+      {
+        "name": "Daily Hype Pro (Monthly)",
+        "price": "$1.99"
+      },
+      {
+        "name": "Daily Hype Pro (Yearly)",
+        "price": "$5.99"
+      },
+      {
+        "name": "Daily Hype Pro (Graduation)",
+        "price": "$11.99"
+      },
+      {
+        "name": "Daily Hype Pro (Lifetime)",
+        "price": "$17.99"
+      },
+      {
+        "name": "Large Tip",
+        "price": "$9.99"
+      },
+      {
+        "name": "Small Tip",
+        "price": "$2.99"
+      },
+      {
+        "name": "Medium Tip",
+        "price": "$7.99"
+      }
+    ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/Jujob/ko/index.html",
@@ -608,6 +674,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/Jujob/en-GB/index.html",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

@@ -252,7 +252,7 @@
     "개발자 연락 창구 추가 (이메일 leeo@kakao.com · 인스타그램 @lee25_ios DM)",
     "1.0.10 배포"
   ],
-  "currentVersion": "2.1.6",
+  "currentVersion": "2026.49.1",
   "appStoreUrl": "https://apps.apple.com/kr/app/id6450388408",
   "sharedModules": [],
   "stats": {
@@ -317,7 +317,7 @@
   },
   "price": {
     "isFree": true,
-    "pricingModel": "freemium",
+    "pricingModel": "freemium-subscription",
     "hasInAppPurchases": true,
     "iapItems": [
       {
@@ -329,8 +329,16 @@
         "price": "￦17,000"
       },
       {
+        "name": "모찌모 프로 (월간)",
+        "price": "￦1,500"
+      },
+      {
+        "name": "모찌모 프로 (연간)",
+        "price": "￦9,900"
+      },
+      {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       },
       {
         "name": "큰 응원",
@@ -338,7 +346,7 @@
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       }
     ],
     "code": {
@@ -380,25 +388,26 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "supportUrl": "https://m1zz.github.io/Rebound-Journal/",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 1244일 · 외부 평점 1개 · 최종 업데이트 7일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 1265일 · 외부 평점 1개 · 최종 업데이트 3일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 1,
-    "daysSinceUpdate": 7,
-    "polishDays": 1244,
+    "daysSinceUpdate": 3,
+    "polishDays": 1265,
     "releasedAt": "2023-06-19",
-    "updatedAt": "2026-11-14"
+    "updatedAt": "2026-12-05"
   },
   "globalReach": {
     "level": 3,
     "label": "multilingual",
     "languages": [
+      "AR",
       "CS",
       "DA",
       "DE",
@@ -422,12 +431,12 @@
       "VI",
       "ZH"
     ],
-    "languageCount": 22,
+    "languageCount": 23,
     "englishPage": true,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "basis": "앱 언어 AR, CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -592,8 +601,16 @@
         "price": "$9.99"
       },
       {
-        "name": "Small Tip",
+        "name": "Mochimo Pro (Monthly)",
         "price": "$0.99"
+      },
+      {
+        "name": "Mochimo Pro (Yearly)",
+        "price": "$5.99"
+      },
+      {
+        "name": "Small Tip",
+        "price": "$2.99"
       },
       {
         "name": "Large Tip",
@@ -601,11 +618,11 @@
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/Rebound-Journal/",
@@ -622,6 +639,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/Rebound-Journal/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

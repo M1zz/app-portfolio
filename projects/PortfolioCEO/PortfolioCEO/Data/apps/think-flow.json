@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6779270691",
   "bundleId": "com.leeo.thinkflow",
   "categories": [],
-  "currentVersion": "1.0.4",
+  "currentVersion": "2026.49.3",
   "folderId": "think-flow",
   "githubRepo": "",
   "localProjectPath": "",
@@ -47,7 +47,7 @@
       },
       {
         "name": "든든한 응원",
-        "price": "￦4,400"
+        "price": "￦12,000"
       },
       {
         "name": "큰 응원",
@@ -55,7 +55,7 @@
       },
       {
         "name": "작은 응원",
-        "price": "￦1,100"
+        "price": "￦4,400"
       }
     ],
     "code": {
@@ -102,7 +102,7 @@
       ]
     },
     "store": "kr",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "priority": "low",
   "recentlyCompleted": [
@@ -122,14 +122,14 @@
     "stage": 2,
     "label": "problem-solution-fit",
     "tier": "A",
-    "basis": "출시 후 다듬은 기간 159일 · 외부 평점 0개 · 최종 업데이트 2일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "basis": "출시 후 다듬은 기간 172일 · 외부 평점 0개 · 최종 업데이트 6일 경과 → 개선 중",
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 2,
+    "daysSinceUpdate": 6,
     "refineDays": 0,
-    "polishDays": 159,
+    "polishDays": 172,
     "releasedAt": "2026-06-13",
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-12-02"
   },
   "globalReach": {
     "level": 3,
@@ -163,7 +163,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 CS, DA, DE, EL, EN, ES, FI, FR, ID, IT, JA, KO, NB, NL, PL, PT, RU, SV, TH, TR, VI, ZH · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
@@ -341,7 +341,7 @@
       },
       {
         "name": "Medium Tip",
-        "price": "$2.99"
+        "price": "$7.99"
       },
       {
         "name": "Large Tip",
@@ -349,11 +349,11 @@
       },
       {
         "name": "Small Tip",
-        "price": "$0.99"
+        "price": "$2.99"
       }
     ],
     "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": "https://m1zz.github.io/ThinkFlow/",
@@ -370,6 +370,6 @@
     "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/ThinkFlow/en/",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }

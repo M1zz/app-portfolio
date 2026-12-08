@@ -1,0 +1,245 @@
+{
+  "allTasks": [],
+  "appStoreId": "6827173470",
+  "appStoreUrl": "https://apps.apple.com/kr/app/id6827173470",
+  "bundleId": "com.leeo.japantransit",
+  "categories": [
+    "라이프스타일",
+    "쇼핑"
+  ],
+  "currentVersion": "1.0",
+  "folderId": "japan-transit",
+  "githubRepo": "https://github.com/M1zz/JapanTransit",
+  "localProjectPath": "",
+  "minimumOS": "17.0",
+  "name": "일본길찾기",
+  "nameEn": "일본길찾기",
+  "nextTasks": [],
+  "notes": "[2026-12-08 Auto 폴더 목록과 맞추며 추가] 스토어명: 일본길찾기: 일본 지하철 안내 (2026-11-23 출시)",
+  "priority": "medium",
+  "recentlyCompleted": [],
+  "sharedModules": [],
+  "stats": {
+    "done": 0,
+    "inProgress": 0,
+    "todo": 0,
+    "notStarted": 0,
+    "totalTasks": 0
+  },
+  "status": "active",
+  "supportUrl": "https://m1zz.github.io/JapanTransit/support.html",
+  "lifecycle": {
+    "ratingCount": 0,
+    "daysSinceUpdate": 15,
+    "polishDays": 0,
+    "releasedAt": "2026-11-23",
+    "updatedAt": "2026-11-23",
+    "evaluatedAt": "2026-12-08",
+    "stage": 1,
+    "label": "pre-mvp",
+    "tier": null,
+    "manual": true,
+    "basis": "출시 후 다듬은 기간 0일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v1.0 · 최종 업데이트 15일 경과"
+  },
+  "price": {
+    "isFree": true,
+    "pricingModel": "free",
+    "hasInAppPurchases": false,
+    "code": {
+      "storeKit": false,
+      "subscriptionUI": false,
+      "storeUI": false,
+      "ads": false,
+      "products": []
+    },
+    "store": "kr",
+    "evaluatedAt": "2026-12-08"
+  },
+  "globalReach": {
+    "level": 2,
+    "label": "bilingual",
+    "languages": [
+      "EN",
+      "KO"
+    ],
+    "languageCount": 2,
+    "englishPage": false,
+    "storefronts": 18,
+    "storefrontsChecked": 18,
+    "basis": "앱 언어 EN, KO · 미국 스토어 소개 한국어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
+  },
+  "usStore": {
+    "available": true,
+    "price": 0.0,
+    "iap": [],
+    "iapEnglish": true,
+    "evaluatedAt": "2026-12-08"
+  },
+  "introPage": {
+    "url": "https://m1zz.github.io/JapanTransit/",
+    "set": true,
+    "reachable": true,
+    "intro": true,
+    "screens": true,
+    "video": false,
+    "tryIt": true,
+    "scenario": false,
+    "steps": false,
+    "proof": false,
+    "storeLink": true,
+    "ogImage": true,
+    "english": false,
+    "evaluatedAt": "2026-12-08"
+  },
+  "serviceMaturity": {
+    "source": true,
+    "feedback": {
+      "inAppFeedback": false,
+      "mailContact": false,
+      "instagram": false,
+      "reviewPrompt": false,
+      "writeReview": false
+    },
+    "ops": {
+      "analytics": false,
+      "crash": false,
+      "killSwitch": false,
+      "leeoKit": true,
+      "crashLoop": false,
+      "tests": true,
+      "privacyManifest": false
+    },
+    "ux": {
+      "widgets": true,
+      "shortcuts": true,
+      "cloudSync": false,
+      "tips": false,
+      "onboarding": true,
+      "backup": true
+    },
+    "a11y": {
+      "voiceOver": true,
+      "voiceControl": false,
+      "dynamicType": true,
+      "darkMode": true,
+      "differentiate": false,
+      "contrast": true,
+      "reduceMotion": true,
+      "captions": false,
+      "structure": true,
+      "actions": true,
+      "announcements": true,
+      "largeLayout": true,
+      "reduceTransparency": false,
+      "boldText": false,
+      "invertColors": false,
+      "keyboard": false,
+      "a11yAudit": false,
+      "_video": false,
+      "_forcedLight": false
+    },
+    "craft": {
+      "moments": false,
+      "sheets": true,
+      "liveNumbers": true,
+      "localeFormat": false,
+      "textOverflow": false,
+      "inputFlow": false,
+      "textCopy": true,
+      "purchaseTest": false,
+      "releaseTags": true,
+      "steadyUpdates": true
+    },
+    "money": {
+      "paywall": false,
+      "tiers": false,
+      "freeGate": false,
+      "restore": false,
+      "discount": false,
+      "tipJar": true,
+      "tipAsk": true,
+      "gift": false,
+      "subscription": false,
+      "trial": false,
+      "graduation": false,
+      "foreverPass": false
+    },
+    "comms": {
+      "whatsNew": false,
+      "roadmap": true,
+      "feedbackReply": false
+    },
+    "guide": {
+      "progressive": false,
+      "contextualLesson": false,
+      "practice": false,
+      "promptArbiter": false,
+      "lessonLedger": false
+    },
+    "more": {
+      "schemaMigration": false,
+      "emptyStates": false,
+      "biometricLock": false,
+      "notifications": true,
+      "performance": false,
+      "logging": false,
+      "funnel": false,
+      "abTesting": false,
+      "haptics": true,
+      "preflight": false,
+      "appSpec": true,
+      "family": false,
+      "fold": false,
+      "uiTests": false,
+      "swiftlint": false,
+      "ci": false
+    },
+    "marketing": {
+      "demoMode": false,
+      "deepLink": false,
+      "offerCode": false,
+      "invite": false,
+      "installNudge": false,
+      "shareApp": false,
+      "shareImage": false,
+      "shareVideo": false,
+      "storeCopy": true,
+      "screenshotCapture": false,
+      "marketingScreens": true,
+      "videoAsset": false,
+      "promoKit": false,
+      "localizedScreens": false,
+      "videoTool": false
+    },
+    "devices": {
+      "iphone": true,
+      "ipad": true,
+      "mac": false,
+      "watch": true,
+      "vision": false,
+      "_macViaDesignedForIPad": false
+    },
+    "counts": {
+      "accessibilityLabels": 62,
+      "testFiles": 2
+    },
+    "data": {
+      "storeOpenSafe": true,
+      "keepsOriginal": false,
+      "deviceBackup": true,
+      "autoBackup": true,
+      "migration": "na"
+    },
+    "support": {
+      "registered": true,
+      "reachable": true,
+      "privacy": true,
+      "english": false,
+      "contact": true,
+      "host": "m1zz.github.io",
+      "status": 200
+    },
+    "evaluatedAt": "2026-12-08"
+  }
+}

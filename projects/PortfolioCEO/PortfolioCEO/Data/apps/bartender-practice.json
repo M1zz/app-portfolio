@@ -1,0 +1,244 @@
+{
+  "allTasks": [],
+  "appStoreId": "6827375122",
+  "appStoreUrl": "https://apps.apple.com/kr/app/id6827375122",
+  "bundleId": "com.leeo.BartenderPractice",
+  "categories": [
+    "교육",
+    "음식 및 음료"
+  ],
+  "currentVersion": "2026.49.1",
+  "folderId": "bartender-practice",
+  "githubRepo": "https://github.com/M1zz/BartenderPractice",
+  "localProjectPath": "",
+  "minimumOS": "17.0",
+  "name": "조주 연습",
+  "nameEn": "조주 연습",
+  "nextTasks": [],
+  "notes": "[2026-12-08 Auto 폴더 목록과 맞추며 추가] 스토어명: 조주 연습: 조주기능사 실기 (2026-11-28 출시)",
+  "priority": "medium",
+  "recentlyCompleted": [],
+  "sharedModules": [],
+  "stats": {
+    "done": 0,
+    "inProgress": 0,
+    "todo": 0,
+    "notStarted": 0,
+    "totalTasks": 0
+  },
+  "status": "active",
+  "supportUrl": "https://m1zz.github.io/BartenderPractice/support.html",
+  "lifecycle": {
+    "ratingCount": 0,
+    "daysSinceUpdate": 1,
+    "polishDays": 9,
+    "releasedAt": "2026-11-28",
+    "updatedAt": "2026-12-07",
+    "evaluatedAt": "2026-12-08",
+    "stage": 1,
+    "label": "pre-mvp",
+    "tier": null,
+    "manual": true,
+    "basis": "출시 후 다듬은 기간 9일 — 출시만으로는 MVP 완성으로 보지 않는다는 기준(90일 이하 → 1단계, 사용자 확인)에 따라 Pre-MVP. v2026.49.1 · 최종 업데이트 1일 경과"
+  },
+  "price": {
+    "isFree": true,
+    "pricingModel": "free",
+    "hasInAppPurchases": false,
+    "code": {
+      "storeKit": false,
+      "subscriptionUI": false,
+      "storeUI": false,
+      "ads": false,
+      "products": []
+    },
+    "store": "kr",
+    "evaluatedAt": "2026-12-08"
+  },
+  "globalReach": {
+    "level": 0,
+    "label": "korea-first",
+    "languages": [
+      "KO"
+    ],
+    "languageCount": 1,
+    "englishPage": false,
+    "storefronts": 17,
+    "storefrontsChecked": 18,
+    "basis": "앱 언어 KO · 미국 스토어 소개 한국어 · 주요 18개국 중 17곳 판매",
+    "evaluatedAt": "2026-12-08"
+  },
+  "usStore": {
+    "available": true,
+    "price": 0.0,
+    "iap": [],
+    "iapEnglish": true,
+    "evaluatedAt": "2026-12-08"
+  },
+  "introPage": {
+    "url": "https://m1zz.github.io/BartenderPractice/",
+    "set": true,
+    "reachable": true,
+    "intro": true,
+    "screens": false,
+    "video": false,
+    "tryIt": false,
+    "scenario": false,
+    "steps": false,
+    "proof": false,
+    "storeLink": false,
+    "ogImage": false,
+    "english": false,
+    "evaluatedAt": "2026-12-08"
+  },
+  "serviceMaturity": {
+    "source": true,
+    "feedback": {
+      "inAppFeedback": true,
+      "mailContact": false,
+      "instagram": false,
+      "reviewPrompt": false,
+      "writeReview": true
+    },
+    "ops": {
+      "analytics": true,
+      "crash": true,
+      "killSwitch": false,
+      "leeoKit": true,
+      "crashLoop": false,
+      "tests": false,
+      "privacyManifest": false
+    },
+    "ux": {
+      "widgets": false,
+      "shortcuts": true,
+      "cloudSync": false,
+      "tips": false,
+      "onboarding": true,
+      "backup": true
+    },
+    "a11y": {
+      "voiceOver": true,
+      "voiceControl": false,
+      "dynamicType": true,
+      "darkMode": true,
+      "differentiate": false,
+      "contrast": true,
+      "reduceMotion": true,
+      "captions": false,
+      "structure": true,
+      "actions": false,
+      "announcements": false,
+      "largeLayout": true,
+      "reduceTransparency": false,
+      "boldText": false,
+      "invertColors": false,
+      "keyboard": false,
+      "a11yAudit": false,
+      "_video": false,
+      "_forcedLight": false
+    },
+    "craft": {
+      "moments": false,
+      "sheets": true,
+      "liveNumbers": false,
+      "localeFormat": false,
+      "textOverflow": false,
+      "inputFlow": true,
+      "textCopy": false,
+      "purchaseTest": false,
+      "releaseTags": true,
+      "steadyUpdates": true
+    },
+    "money": {
+      "paywall": false,
+      "tiers": false,
+      "freeGate": false,
+      "restore": false,
+      "discount": false,
+      "tipJar": false,
+      "tipAsk": false,
+      "gift": false,
+      "subscription": false,
+      "trial": false,
+      "graduation": false,
+      "foreverPass": false
+    },
+    "comms": {
+      "whatsNew": false,
+      "roadmap": true,
+      "feedbackReply": true
+    },
+    "guide": {
+      "progressive": false,
+      "contextualLesson": false,
+      "practice": false,
+      "promptArbiter": false,
+      "lessonLedger": false
+    },
+    "more": {
+      "schemaMigration": false,
+      "emptyStates": false,
+      "biometricLock": false,
+      "notifications": false,
+      "performance": false,
+      "logging": false,
+      "funnel": false,
+      "abTesting": false,
+      "haptics": false,
+      "preflight": false,
+      "appSpec": true,
+      "family": false,
+      "fold": false,
+      "uiTests": false,
+      "swiftlint": false,
+      "ci": false
+    },
+    "marketing": {
+      "demoMode": false,
+      "deepLink": false,
+      "offerCode": false,
+      "invite": false,
+      "installNudge": false,
+      "shareApp": false,
+      "shareImage": false,
+      "shareVideo": false,
+      "storeCopy": true,
+      "screenshotCapture": false,
+      "marketingScreens": true,
+      "videoAsset": true,
+      "promoKit": false,
+      "localizedScreens": false,
+      "videoTool": false
+    },
+    "devices": {
+      "iphone": true,
+      "ipad": true,
+      "mac": false,
+      "watch": false,
+      "vision": false,
+      "_macViaDesignedForIPad": false
+    },
+    "counts": {
+      "accessibilityLabels": 27,
+      "testFiles": 0
+    },
+    "data": {
+      "storeOpenSafe": true,
+      "keepsOriginal": false,
+      "deviceBackup": true,
+      "autoBackup": true,
+      "migration": "na"
+    },
+    "support": {
+      "registered": true,
+      "reachable": true,
+      "privacy": true,
+      "english": false,
+      "contact": true,
+      "host": "m1zz.github.io",
+      "status": 200
+    },
+    "evaluatedAt": "2026-12-08"
+  }
+}

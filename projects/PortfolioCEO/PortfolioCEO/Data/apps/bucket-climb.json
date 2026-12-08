@@ -517,27 +517,23 @@
     "evaluatedAt": "2026-12-08"
   },
   "usStore": {
-    "available": true,
-    "price": 2.99,
-    "iap": [],
-    "iapEnglish": true,
-    "evaluatedAt": "2026-11-21"
+    "available": false,
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
-    "url": "https://m1zz.github.io/BucketClimb/ko/index.html",
-    "set": true,
-    "reachable": true,
-    "intro": true,
-    "screens": true,
+    "url": null,
+    "set": false,
+    "reachable": null,
+    "intro": false,
+    "screens": false,
     "video": false,
     "tryIt": false,
     "scenario": false,
     "steps": false,
     "proof": false,
-    "storeLink": true,
-    "ogImage": true,
+    "storeLink": false,
+    "ogImage": false,
     "english": false,
-    "urlEn": "https://m1zz.github.io/BucketClimb/en/index.html",
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   }
 }
