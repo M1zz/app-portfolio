@@ -137,6 +137,7 @@ SRC = {
     },
     # 소통 — 업데이트·계획·답장을 쓰는 사람에게 돌려주는 장치
     "comms": {
+        # LeeoKit 의 새 버전 안내도 센다 — 아래 LEEO_WHATS_NEW 를 본다.
         "whatsNew": r"WhatsNew|whatsNew",
         "roadmap": r"LeeoRoadmap|(?:struct|class) \w*Roadmap\w*\s*:\s*View",
         # LeeoSupportSection 은 v3.15 부터 보낸 의견·답장 행(LeeoSentFeedbackRow)을 품는다
@@ -224,6 +225,10 @@ FORCED_LIGHT = re.compile(r"\.preferredColorScheme\(\s*\.light\s*\)")
 PLIST_LIGHT = re.compile(r"UIUserInterfaceStyle\s*=\s*\"?Light|<key>UIUserInterfaceStyle</key>\s*<string>Light")
 ACCESSIBILITY_MIN = 5  # VoiceOver 설명이 이 수 이상이면 '갖췄다'로 본다 (한두 개는 우연)
 BOOTSTRAP = re.compile(r"LeeoKit\.bootstrap\(([^)]*)\)")
+# 새 기능 알림 — LeeoKit 의 새 버전 안내(LeeoUpdate)는 `.leeoCelebrations` 가 붙이고, v3.69 부터
+# 업데이트하고 처음 열 때도 "버전 X에서 좋아진 점" 을 보여 준다. 그 아래 버전은 업데이트 전에만 떠서 세지 않는다.
+LEEO_WHATS_NEW = re.compile(r"\.leeoCelebrations\(|\.leeoUpdateBanner\(")
+LEEO_WHATS_NEW_SINCE = (3, 69)
 
 
 def find_projects():
@@ -267,6 +272,7 @@ def scan_source(root, exclude_roots):
     a11y = 0
     tests = 0
     crash_by_bootstrap = False
+    leeo_update = False
     for path in swift_files(root, exclude_roots):
         try:
             text = open(path, errors="ignore").read()
@@ -298,6 +304,7 @@ def scan_source(root, exclude_roots):
             mk["shareApp"] = mk["shareApp"] or SHARE_APP.search(code) is not None
             mk["shareImage"] = mk["shareImage"] or SHARE_IMAGE.search(code) is not None
         mk["shareVideo"] = mk["shareVideo"] or SHARE_VIDEO.search(code) is not None
+        leeo_update = leeo_update or LEEO_WHATS_NEW.search(code) is not None
         for args in BOOTSTRAP.findall(text):
             if "diagnostics: false" not in args:
                 crash_by_bootstrap = True
@@ -308,6 +315,8 @@ def scan_source(root, exclude_roots):
     found["ops"]["crash"] = found["ops"]["crash"] or crash_by_bootstrap
     found["ops"]["tests"] = tests > 0
     top = os.popen("git -C '%s' rev-parse --show-toplevel 2>/dev/null" % root).read().strip() or root
+    if leeo_update and (leeokit_version(top) or (0,)) >= LEEO_WHATS_NEW_SINCE:
+        found["comms"]["whatsNew"] = True
     locales = set()
     for dp, ds, fs in os.walk(top):
         ds[:] = [d for d in ds if d not in SKIP_DIRS and d != ".build"]
@@ -343,6 +352,23 @@ def scan_source(root, exclude_roots):
 
 
 COMMENT_LINE = re.compile(r"^[ \t]*//.*$", re.M)
+
+
+def leeokit_version(top):
+    """레포의 Package.resolved 에 묶인 LeeoKit 버전 (3, 69, 0). 여럿이면 가장 낮은 것, 없으면 None."""
+    found = []
+    for path in glob.glob(os.path.join(top, "**", "Package.resolved"), recursive=True):
+        if any(x in path.split(os.sep) for x in ("build", ".build", "DerivedData", "checkouts", "SourcePackages")):
+            continue
+        try:
+            pins = json.load(open(path, encoding="utf-8")).get("pins", [])
+        except (OSError, ValueError):
+            continue
+        for pin in pins:
+            version = (pin.get("state") or {}).get("version")
+            if pin.get("identity", "").lower() == "leeokit" and version:
+                found.append(tuple(int(x) for x in re.findall(r"\d+", version)[:3]))
+    return min(found) if found else None
 
 # 데이터 안전 — data-safety-audit.py 의 판정을 그대로 쓴다 (잣대는 거기 한 곳에만)
 _spec = importlib.util.spec_from_file_location("data_safety", os.path.join(os.path.dirname(__file__), "data-safety-audit.py"))
