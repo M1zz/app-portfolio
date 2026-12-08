@@ -170,7 +170,7 @@
     "a11y": {
       "voiceOver": true,
       "voiceControl": false,
-      "dynamicType": false,
+      "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
       "contrast": true,
@@ -251,7 +251,7 @@
       "invite": false,
       "installNudge": true,
       "shareApp": false,
-      "shareImage": false,
+      "shareImage": true,
       "shareVideo": false,
       "storeCopy": true,
       "screenshotCapture": true,
@@ -270,7 +270,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 18,
+      "accessibilityLabels": 17,
       "testFiles": 0
     },
     "data": {
@@ -289,6 +289,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   }
 }

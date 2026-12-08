@@ -574,9 +574,9 @@
       "discount": true,
       "tipJar": true,
       "tipAsk": true,
-      "gift": false,
+      "gift": true,
       "subscription": true,
-      "trial": false,
+      "trial": true,
       "graduation": true,
       "foreverPass": true
     },
@@ -636,12 +636,12 @@
       "_macViaDesignedForIPad": true
     },
     "counts": {
-      "accessibilityLabels": 404,
-      "testFiles": 134
+      "accessibilityLabels": 454,
+      "testFiles": 151
     },
     "data": {
       "storeOpenSafe": true,
-      "keepsOriginal": true,
+      "keepsOriginal": false,
       "deviceBackup": true,
       "autoBackup": true,
       "migration": "na"
@@ -655,7 +655,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

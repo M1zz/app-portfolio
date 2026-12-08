@@ -126,7 +126,7 @@
       "darkMode": false,
       "differentiate": false,
       "contrast": false,
-      "reduceMotion": false,
+      "reduceMotion": true,
       "captions": false,
       "structure": true,
       "actions": true,
@@ -241,6 +241,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   }
 }

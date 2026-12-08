@@ -155,16 +155,16 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
       "voiceOver": true,
       "voiceControl": false,
       "dynamicType": true,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -185,24 +185,24 @@
       "liveNumbers": false,
       "localeFormat": true,
       "textOverflow": false,
-      "inputFlow": false,
+      "inputFlow": true,
       "textCopy": false,
-      "purchaseTest": false,
+      "purchaseTest": true,
       "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
-      "paywall": false,
-      "tiers": false,
-      "freeGate": false,
-      "restore": false,
-      "discount": false,
+      "paywall": true,
+      "tiers": true,
+      "freeGate": true,
+      "restore": true,
+      "discount": true,
       "tipJar": true,
       "tipAsk": true,
       "gift": false,
-      "subscription": false,
+      "subscription": true,
       "trial": false,
-      "graduation": false,
+      "graduation": true,
       "foreverPass": false
     },
     "comms": {
@@ -219,7 +219,7 @@
     },
     "more": {
       "schemaMigration": false,
-      "emptyStates": true,
+      "emptyStates": false,
       "biometricLock": false,
       "notifications": true,
       "performance": false,
@@ -238,14 +238,14 @@
     "marketing": {
       "demoMode": false,
       "deepLink": true,
-      "offerCode": false,
+      "offerCode": true,
       "invite": false,
       "installNudge": false,
       "shareApp": false,
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
       "videoAsset": false,
       "promoKit": false,
@@ -261,7 +261,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 29,
+      "accessibilityLabels": 61,
       "testFiles": 0
     },
     "data": {
@@ -280,7 +280,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

@@ -461,8 +461,8 @@
     "source": true,
     "feedback": {
       "inAppFeedback": true,
-      "mailContact": true,
-      "instagram": true,
+      "mailContact": false,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": true
     },
@@ -586,12 +586,12 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 171,
-      "testFiles": 7
+      "accessibilityLabels": 153,
+      "testFiles": 8
     },
     "data": {
       "storeOpenSafe": true,
-      "keepsOriginal": true,
+      "keepsOriginal": false,
       "deviceBackup": true,
       "autoBackup": true,
       "migration": true
@@ -605,7 +605,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

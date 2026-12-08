@@ -138,15 +138,15 @@
       "mailContact": false,
       "instagram": false,
       "reviewPrompt": false,
-      "writeReview": false
+      "writeReview": true
     },
     "ops": {
       "analytics": true,
-      "crash": false,
+      "crash": true,
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": false
     },
     "ux": {
@@ -154,16 +154,16 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
       "voiceOver": true,
       "voiceControl": false,
       "dynamicType": true,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -173,35 +173,35 @@
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
-      "keyboard": false,
+      "keyboard": true,
       "a11yAudit": false,
       "_video": false,
       "_forcedLight": false
     },
     "craft": {
       "moments": true,
-      "sheets": false,
+      "sheets": true,
       "liveNumbers": false,
       "localeFormat": true,
       "textOverflow": false,
-      "inputFlow": false,
+      "inputFlow": true,
       "textCopy": true,
-      "purchaseTest": false,
+      "purchaseTest": true,
       "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
-      "paywall": false,
-      "tiers": false,
-      "freeGate": false,
-      "restore": false,
-      "discount": false,
+      "paywall": true,
+      "tiers": true,
+      "freeGate": true,
+      "restore": true,
+      "discount": true,
       "tipJar": true,
       "tipAsk": true,
-      "gift": false,
-      "subscription": false,
+      "gift": true,
+      "subscription": true,
       "trial": false,
-      "graduation": false,
+      "graduation": true,
       "foreverPass": false
     },
     "comms": {
@@ -237,7 +237,7 @@
     "marketing": {
       "demoMode": true,
       "deepLink": true,
-      "offerCode": false,
+      "offerCode": true,
       "invite": false,
       "installNudge": false,
       "shareApp": false,
@@ -246,10 +246,10 @@
       "storeCopy": true,
       "screenshotCapture": true,
       "marketingScreens": true,
-      "videoAsset": false,
-      "promoKit": false,
+      "videoAsset": true,
+      "promoKit": true,
       "localizedScreens": true,
-      "videoTool": false
+      "videoTool": true
     },
     "devices": {
       "iphone": true,
@@ -260,8 +260,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 40,
-      "testFiles": 0
+      "accessibilityLabels": 78,
+      "testFiles": 6
     },
     "data": {
       "storeOpenSafe": true,
@@ -279,7 +279,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

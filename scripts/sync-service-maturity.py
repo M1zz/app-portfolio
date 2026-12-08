@@ -39,6 +39,7 @@ import json
 import os
 import re
 import ssl
+import unicodedata
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -250,6 +251,17 @@ def find_projects():
             for b in set(re.findall(r'PRODUCT_BUNDLE_IDENTIFIER = "?([^";]+)"?;', text)):
                 out.setdefault(b.lower(), []).append((dirpath, text))
     return out
+
+
+def pick_root(roots):
+    """같은 앱의 복제본이 여럿이면 가장 최근에 커밋한 것 — 낡은 실험 복제본으로 재지 않는다.
+    같으면 짧은 경로(한글은 NFC 로 맞춰 센다 — 맥 폴더 이름은 NFD 일 수 있어 글자 수가 달라진다)."""
+    if not roots:
+        return None
+    def key(r):
+        t = os.popen("git -C '%s' log -1 --format=%%ct 2>/dev/null" % r).read().strip()
+        return (-(int(t) if t.isdigit() else 0), len(unicodedata.normalize("NFC", r)))
+    return min(roots, key=key)
 
 
 def swift_files(root, exclude_roots):
@@ -513,7 +525,7 @@ def main():
         if (app.get("lifecycle") or {}).get("stage") == 0 or not app.get("appStoreId"):
             continue
         hits = projects.get((app.get("bundleId") or "").lower(), [])
-        root = min((h[0] for h in hits), key=len) if hits else None
+        root = pick_root([h[0] for h in hits])
         apps.append((path, app, root, [h[1] for h in hits]))
     roots = {r for _, _, r, _ in apps if r}
 

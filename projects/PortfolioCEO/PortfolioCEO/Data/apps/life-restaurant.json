@@ -374,17 +374,17 @@
     "feedback": {
       "inAppFeedback": true,
       "mailContact": true,
-      "instagram": true,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": true
     },
     "ops": {
       "analytics": true,
       "crash": true,
-      "killSwitch": false,
+      "killSwitch": true,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": false
     },
     "ux": {
@@ -399,9 +399,9 @@
       "voiceOver": true,
       "voiceControl": true,
       "dynamicType": true,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": true,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -411,7 +411,7 @@
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
-      "keyboard": false,
+      "keyboard": true,
       "a11yAudit": false,
       "_video": false,
       "_forcedLight": false
@@ -419,27 +419,27 @@
     "craft": {
       "moments": false,
       "sheets": true,
-      "liveNumbers": false,
+      "liveNumbers": true,
       "localeFormat": true,
       "textOverflow": false,
       "inputFlow": true,
-      "textCopy": false,
-      "purchaseTest": false,
+      "textCopy": true,
+      "purchaseTest": true,
       "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
-      "paywall": false,
-      "tiers": false,
-      "freeGate": false,
-      "restore": false,
-      "discount": false,
+      "paywall": true,
+      "tiers": true,
+      "freeGate": true,
+      "restore": true,
+      "discount": true,
       "tipJar": true,
       "tipAsk": true,
       "gift": false,
-      "subscription": false,
-      "trial": false,
-      "graduation": false,
+      "subscription": true,
+      "trial": true,
+      "graduation": true,
       "foreverPass": false
     },
     "comms": {
@@ -450,7 +450,7 @@
     "guide": {
       "progressive": false,
       "contextualLesson": false,
-      "practice": false,
+      "practice": true,
       "promptArbiter": false,
       "lessonLedger": false
     },
@@ -463,7 +463,7 @@
       "logging": true,
       "funnel": false,
       "abTesting": false,
-      "haptics": false,
+      "haptics": true,
       "preflight": false,
       "appSpec": true,
       "family": false,
@@ -474,20 +474,20 @@
     },
     "marketing": {
       "demoMode": false,
-      "deepLink": false,
-      "offerCode": false,
+      "deepLink": true,
+      "offerCode": true,
       "invite": false,
       "installNudge": false,
       "shareApp": false,
-      "shareImage": false,
+      "shareImage": true,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
-      "videoAsset": false,
-      "promoKit": false,
+      "videoAsset": true,
+      "promoKit": true,
       "localizedScreens": true,
-      "videoTool": false
+      "videoTool": true
     },
     "devices": {
       "iphone": true,
@@ -498,12 +498,12 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 45,
-      "testFiles": 0
+      "accessibilityLabels": 96,
+      "testFiles": 4
     },
     "data": {
       "storeOpenSafe": true,
-      "keepsOriginal": true,
+      "keepsOriginal": false,
       "deviceBackup": true,
       "autoBackup": true,
       "migration": false
@@ -517,7 +517,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

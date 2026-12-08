@@ -156,7 +156,7 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -170,12 +170,12 @@
       "captions": false,
       "structure": true,
       "actions": true,
-      "announcements": false,
+      "announcements": true,
       "largeLayout": true,
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
-      "keyboard": false,
+      "keyboard": true,
       "a11yAudit": false,
       "_video": false,
       "_forcedLight": false
@@ -184,26 +184,26 @@
       "moments": false,
       "sheets": false,
       "liveNumbers": false,
-      "localeFormat": false,
+      "localeFormat": true,
       "textOverflow": false,
-      "inputFlow": false,
-      "textCopy": false,
-      "purchaseTest": false,
+      "inputFlow": true,
+      "textCopy": true,
+      "purchaseTest": true,
       "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
-      "paywall": false,
-      "tiers": false,
-      "freeGate": false,
-      "restore": false,
-      "discount": false,
+      "paywall": true,
+      "tiers": true,
+      "freeGate": true,
+      "restore": true,
+      "discount": true,
       "tipJar": true,
       "tipAsk": true,
       "gift": false,
-      "subscription": false,
-      "trial": false,
-      "graduation": false,
+      "subscription": true,
+      "trial": true,
+      "graduation": true,
       "foreverPass": false
     },
     "comms": {
@@ -222,12 +222,12 @@
       "schemaMigration": false,
       "emptyStates": true,
       "biometricLock": false,
-      "notifications": false,
+      "notifications": true,
       "performance": false,
       "logging": false,
       "funnel": false,
       "abTesting": false,
-      "haptics": false,
+      "haptics": true,
       "preflight": false,
       "appSpec": true,
       "family": false,
@@ -239,11 +239,11 @@
     "marketing": {
       "demoMode": true,
       "deepLink": false,
-      "offerCode": false,
+      "offerCode": true,
       "invite": false,
       "installNudge": false,
-      "shareApp": false,
-      "shareImage": false,
+      "shareApp": true,
+      "shareImage": true,
       "shareVideo": false,
       "storeCopy": true,
       "screenshotCapture": true,
@@ -262,7 +262,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 12,
+      "accessibilityLabels": 26,
       "testFiles": 0
     },
     "data": {
@@ -281,7 +281,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,

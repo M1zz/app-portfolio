@@ -111,7 +111,7 @@
       "captions": false,
       "structure": true,
       "actions": false,
-      "announcements": false,
+      "announcements": true,
       "largeLayout": false,
       "reduceTransparency": false,
       "boldText": false,
@@ -187,8 +187,8 @@
       "shareImage": true,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
-      "marketingScreens": false,
+      "screenshotCapture": true,
+      "marketingScreens": true,
       "videoAsset": false,
       "promoKit": false,
       "localizedScreens": false,
@@ -203,7 +203,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 9,
+      "accessibilityLabels": 11,
       "testFiles": 0
     },
     "data": {
@@ -222,7 +222,7 @@
       "host": "leeo75.notion.site",
       "status": 200
     },
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-09"
   },
   "usStore": {
     "available": true,
