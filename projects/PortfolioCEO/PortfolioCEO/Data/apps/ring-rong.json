@@ -11,7 +11,7 @@
   "appStoreUrl": "https://apps.apple.com/kr/app/id6758373947",
   "bundleId": "com.leeo.FindMe",
   "categories": [],
-  "currentVersion": "1.0.2",
+  "currentVersion": "2026.49.4",
   "folderId": "ring-rong",
   "githubRepo": "",
   "localProjectPath": "",
@@ -19,7 +19,7 @@
   "name": "링롱",
   "nameEn": "Ring Rong",
   "nextTasks": [],
-  "notes": "[2026-07-05 스토어 동기화로 자동 등록] 멘토의 위치를 찾을 수 있습니다 (스토어명: 링롱, 2026-02-09 최신 버전 출시)",
+  "notes": "[2026-07-05 스토어 동기화로 자동 등록] 멘토의 위치를 찾을 수 있습니다 (스토어명: 링롱, 2026-02-09 최신 버전 출시) | [2026-12-08 다시 살림 (사용자 결정)] 지금은 QR 초인종 — 문 앞 QR 을 찍으면 주인 아이폰에 띵똥이 울리고 답장을 보낸다 (v2026.49.4, 2026-12-04)",
   "price": {
     "isFree": true,
     "pricingModel": "free",
@@ -32,9 +32,9 @@
       "products": []
     },
     "store": "kr",
-    "evaluatedAt": "2026-10-25"
+    "evaluatedAt": "2026-12-08"
   },
-  "priority": "low",
+  "priority": "medium",
   "recentlyCompleted": [
     "개발자 연락 창구 추가 (이메일 leeo@kakao.com · 인스타그램 @lee25_ios DM)"
   ],
@@ -46,37 +46,40 @@
     "notStarted": 0,
     "totalTasks": 1
   },
-  "status": "abandoned",
+  "status": "active",
   "supportUrl": "https://leeo75.notion.site/2f7e264a0fdc80a092c4e745402af1ff",
   "lifecycle": {
-    "stage": 0,
-    "label": "abandoned",
-    "tier": null,
-    "evaluatedAt": "2026-10-28",
-    "basis": "버린 앱 (사용자 결정)",
+    "stage": 2,
+    "evaluatedAt": "2026-12-08",
     "ratingCount": 0,
-    "daysSinceUpdate": 258,
-    "manual": true
+    "daysSinceUpdate": 4,
+    "polishDays": 301,
+    "releasedAt": "2026-02-06",
+    "updatedAt": "2026-12-04",
+    "label": "problem-solution-fit",
+    "tier": "A",
+    "basis": "출시 후 다듬은 기간 301일 · 외부 평점 0개 · 최종 업데이트 4일 경과 → 개선 중"
   },
   "globalReach": {
-    "level": 0,
-    "label": "korea-first",
+    "level": 2,
+    "label": "bilingual",
     "languages": [
-      "EN"
+      "EN",
+      "KO"
     ],
-    "languageCount": 1,
+    "languageCount": 2,
     "englishPage": false,
     "storefronts": 18,
     "storefrontsChecked": 18,
-    "basis": "앱 언어 EN · 미국 스토어 소개 한국어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-10-25"
+    "basis": "앱 언어 EN, KO · 미국 스토어 소개 한국어 · 주요 18개국 중 18곳 판매",
+    "evaluatedAt": "2026-12-08"
   },
   "serviceMaturity": {
     "source": true,
     "feedback": {
       "inAppFeedback": false,
-      "mailContact": true,
-      "instagram": true,
+      "mailContact": false,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": false
     },
@@ -91,22 +94,22 @@
     },
     "ux": {
       "widgets": false,
-      "shortcuts": false,
+      "shortcuts": true,
       "cloudSync": false,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": false
     },
     "a11y": {
-      "voiceOver": false,
+      "voiceOver": true,
       "voiceControl": false,
       "dynamicType": false,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": false,
-      "contrast": false,
-      "reduceMotion": false,
+      "contrast": true,
+      "reduceMotion": true,
       "captions": false,
-      "structure": false,
+      "structure": true,
       "actions": false,
       "announcements": false,
       "largeLayout": false,
@@ -122,13 +125,13 @@
       "moments": false,
       "sheets": false,
       "liveNumbers": false,
-      "localeFormat": false,
-      "textOverflow": true,
-      "inputFlow": false,
+      "localeFormat": true,
+      "textOverflow": false,
+      "inputFlow": true,
       "textCopy": false,
       "purchaseTest": false,
-      "releaseTags": false,
-      "steadyUpdates": false
+      "releaseTags": true,
+      "steadyUpdates": true
     },
     "money": {
       "paywall": false,
@@ -138,7 +141,11 @@
       "discount": false,
       "tipJar": false,
       "tipAsk": false,
-      "gift": false
+      "gift": false,
+      "subscription": false,
+      "trial": false,
+      "graduation": false,
+      "foreverPass": false
     },
     "comms": {
       "whatsNew": false,
@@ -175,11 +182,11 @@
       "deepLink": true,
       "offerCode": false,
       "invite": false,
-      "installNudge": false,
+      "installNudge": true,
       "shareApp": false,
-      "shareImage": false,
+      "shareImage": true,
       "shareVideo": false,
-      "storeCopy": false,
+      "storeCopy": true,
       "screenshotCapture": false,
       "marketingScreens": false,
       "videoAsset": false,
@@ -196,8 +203,15 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 0,
+      "accessibilityLabels": 9,
       "testFiles": 0
+    },
+    "data": {
+      "storeOpenSafe": true,
+      "keepsOriginal": false,
+      "deviceBackup": true,
+      "autoBackup": false,
+      "migration": "na"
     },
     "support": {
       "registered": true,
@@ -208,14 +222,14 @@
       "host": "leeo75.notion.site",
       "status": 200
     },
-    "evaluatedAt": "2026-10-25"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,
     "price": 0.0,
     "iap": [],
     "iapEnglish": true,
-    "evaluatedAt": "2026-10-25"
+    "evaluatedAt": "2026-12-08"
   },
   "introPage": {
     "url": null,
@@ -231,6 +245,6 @@
     "storeLink": false,
     "ogImage": false,
     "english": false,
-    "evaluatedAt": "2026-10-25"
+    "evaluatedAt": "2026-12-08"
   }
 }

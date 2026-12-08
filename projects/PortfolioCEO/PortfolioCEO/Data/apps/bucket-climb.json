@@ -205,9 +205,9 @@
   "localProjectPath": "../BucketClimb",
   "appStoreId": "6755934506",
   "currentVersion": "1.0.1",
-  "status": "active",
+  "status": "abandoned",
   "nameEn": "Bucket Climb",
-  "priority": "high",
+  "priority": "low",
   "recentlyCompleted": [
     "개발자 연락 창구 추가 (이메일 leeo@kakao.com · 인스타그램 @lee25_ios DM)",
     "기본 버킷리스트 CRUD",
@@ -320,17 +320,14 @@
   },
   "supportUrl": "https://m1zz.github.io/BucketClimb/",
   "lifecycle": {
-    "stage": 2,
-    "label": "problem-solution-fit",
-    "tier": "A",
-    "basis": "출시 후 다듬은 기간 331일 · 외부 평점 0개 · 최종 업데이트 24일 경과 → 개선 중",
-    "evaluatedAt": "2026-11-21",
+    "stage": 0,
+    "label": "abandoned",
+    "tier": null,
+    "evaluatedAt": "2026-12-08",
+    "basis": "버린 앱 (사용자 결정)",
     "ratingCount": 0,
     "daysSinceUpdate": 24,
-    "refineDays": 1,
-    "polishDays": 331,
-    "releasedAt": "2025-12-01",
-    "updatedAt": "2026-10-28"
+    "manual": true
   },
   "globalReach": {
     "level": 3,

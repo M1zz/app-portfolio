@@ -26,7 +26,7 @@
     "pricingModel": "paid",
     "hasInAppPurchases": false
   },
-  "priority": "medium",
+  "priority": "low",
   "recentlyCompleted": [
     "개발자 연락 창구 추가 (이메일 leeo@kakao.com · 인스타그램 @lee25_ios DM)"
   ],
@@ -38,16 +38,17 @@
     "notStarted": 0,
     "totalTasks": 1
   },
-  "status": "active",
+  "status": "abandoned",
   "supportUrl": "https://leeo75.notion.site/2f1e264a0fdc802ea2d0ea71ee60f41a",
   "lifecycle": {
-    "stage": 2,
-    "label": "problem-solution-fit",
-    "tier": "B",
-    "basis": "외부 평점 0개(유저 반응 신호 없음) · 최종 업데이트 74일 경과 → 소강",
-    "evaluatedAt": "2026-08-29",
+    "stage": 0,
+    "label": "abandoned",
+    "tier": null,
+    "evaluatedAt": "2026-12-08",
+    "basis": "버린 앱 (사용자 결정)",
     "ratingCount": 0,
-    "daysSinceUpdate": 74
+    "daysSinceUpdate": 74,
+    "manual": true
   },
   "serviceMaturity": {
     "source": false,
