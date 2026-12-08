@@ -419,7 +419,7 @@
     "store": "kr",
     "evaluatedAt": "2026-12-08"
   },
-  "supportUrl": "https://m1zz.github.io/Jujob/",
+  "supportUrl": "https://m1zz.github.io/Jujob/ko/support.html",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
@@ -609,9 +609,9 @@
     "support": {
       "registered": true,
       "reachable": true,
-      "privacy": false,
+      "privacy": true,
       "english": true,
-      "contact": false,
+      "contact": true,
       "host": "m1zz.github.io",
       "status": 200
     },

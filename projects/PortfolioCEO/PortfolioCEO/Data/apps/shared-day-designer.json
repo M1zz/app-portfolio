@@ -408,7 +408,7 @@
       "회사 휴가 내역 화면 사진으로 기록을 한 번에 불러오기"
     ]
   },
-  "supportUrl": "https://m1zz.github.io/Goldweek/",
+  "supportUrl": "https://m1zz.github.io/Goldweek/ko/support.html",
   "lifecycle": {
     "stage": 3,
     "label": "pmf-search",
@@ -599,9 +599,9 @@
     "support": {
       "registered": true,
       "reachable": true,
-      "privacy": false,
+      "privacy": true,
       "english": true,
-      "contact": false,
+      "contact": true,
       "host": "m1zz.github.io",
       "status": 200
     },

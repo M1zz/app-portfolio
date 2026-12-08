@@ -97,7 +97,7 @@
     "totalTasks": 0
   },
   "status": "active",
-  "supportUrl": "https://m1zz.github.io/JuniorDevMistakes/",
+  "supportUrl": "https://m1zz.github.io/JuniorDevMistakes/ko/support.html",
   "lifecycle": {
     "stage": 2,
     "label": "problem-solution-fit",
@@ -287,9 +287,9 @@
     "support": {
       "registered": true,
       "reachable": true,
-      "privacy": false,
+      "privacy": true,
       "english": true,
-      "contact": false,
+      "contact": true,
       "host": "m1zz.github.io",
       "status": 200
     },

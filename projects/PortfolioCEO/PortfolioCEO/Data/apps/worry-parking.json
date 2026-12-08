@@ -111,7 +111,7 @@
     "totalTasks": 0
   },
   "status": "active",
-  "supportUrl": "https://m1zz.github.io/WorryParking/",
+  "supportUrl": "https://m1zz.github.io/WorryParking/ko/support.html",
   "lifecycle": {
     "stage": 1,
     "label": "pre-mvp",
@@ -302,9 +302,9 @@
     "support": {
       "registered": true,
       "reachable": true,
-      "privacy": false,
+      "privacy": true,
       "english": true,
-      "contact": false,
+      "contact": true,
       "host": "m1zz.github.io",
       "status": 200
     },
