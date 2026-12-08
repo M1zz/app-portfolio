@@ -108,7 +108,7 @@
     "store": "kr",
     "evaluatedAt": "2026-12-08"
   },
-  "priority": "medium",
+  "priority": "low",
   "recentlyCompleted": [
     "개발자 연락 창구 추가 (이메일 leeo@kakao.com · 인스타그램 @lee25_ios DM)"
   ],
@@ -120,21 +120,17 @@
     "notStarted": 0,
     "totalTasks": 1
   },
-  "status": "active",
+  "status": "abandoned",
   "supportUrl": "https://m1zz.github.io/WeekBlocks/",
   "lifecycle": {
-    "stage": 4,
-    "label": "scaling",
+    "stage": 0,
+    "label": "abandoned",
     "tier": null,
-    "basis": "수동 판정(사용자 확인, 2026-10-18) — PMF 탐색에서 넓히는 단계로. 4단계 관문 중 외부 평점 10개만 남았던 앱(클립키보드는 관문 모두 통과) — 평점은 넓혀 가며 쌓는다. 외부 평점 0개",
     "evaluatedAt": "2026-12-08",
+    "basis": "버린 앱 (사용자 결정)",
     "ratingCount": 0,
     "daysSinceUpdate": 5,
-    "manual": true,
-    "refineDays": 72,
-    "polishDays": 173,
-    "releasedAt": "2026-06-13",
-    "updatedAt": "2026-12-03"
+    "manual": true
   },
   "globalReach": {
     "level": 3,
