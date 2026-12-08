@@ -457,7 +457,7 @@
       "shortcuts": true,
       "cloudSync": false,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -466,13 +466,13 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
-      "reduceMotion": false,
+      "contrast": true,
+      "reduceMotion": true,
       "captions": false,
       "structure": true,
       "actions": false,
       "announcements": false,
-      "largeLayout": false,
+      "largeLayout": true,
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
@@ -490,7 +490,7 @@
       "inputFlow": false,
       "textCopy": false,
       "purchaseTest": true,
-      "releaseTags": false,
+      "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
@@ -509,7 +509,7 @@
     },
     "comms": {
       "whatsNew": false,
-      "roadmap": false,
+      "roadmap": true,
       "feedbackReply": false
     },
     "guide": {
@@ -547,7 +547,7 @@
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
       "videoAsset": false,
       "promoKit": false,
@@ -563,7 +563,7 @@
       "_macViaDesignedForIPad": true
     },
     "counts": {
-      "accessibilityLabels": 32,
+      "accessibilityLabels": 48,
       "testFiles": 0
     },
     "data": {
@@ -582,7 +582,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

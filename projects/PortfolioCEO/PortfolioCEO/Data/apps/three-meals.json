@@ -409,8 +409,8 @@
     "source": true,
     "feedback": {
       "inAppFeedback": true,
-      "mailContact": true,
-      "instagram": true,
+      "mailContact": false,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": true
     },
@@ -428,7 +428,7 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -437,7 +437,7 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -447,7 +447,7 @@
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
-      "keyboard": false,
+      "keyboard": true,
       "a11yAudit": false,
       "_video": false,
       "_forcedLight": false
@@ -518,28 +518,28 @@
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
-      "videoAsset": false,
+      "videoAsset": true,
       "promoKit": true,
       "localizedScreens": true,
-      "videoTool": false
+      "videoTool": true
     },
     "devices": {
       "iphone": true,
       "ipad": false,
-      "mac": false,
+      "mac": true,
       "watch": false,
       "vision": false,
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 162,
-      "testFiles": 18
+      "accessibilityLabels": 179,
+      "testFiles": 22
     },
     "data": {
       "storeOpenSafe": true,
-      "keepsOriginal": true,
+      "keepsOriginal": false,
       "deviceBackup": true,
       "autoBackup": true,
       "migration": "na"
@@ -553,7 +553,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

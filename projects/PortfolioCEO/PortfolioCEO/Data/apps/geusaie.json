@@ -130,8 +130,8 @@
     "source": true,
     "feedback": {
       "inAppFeedback": true,
-      "mailContact": true,
-      "instagram": true,
+      "mailContact": false,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": true
     },
@@ -274,7 +274,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

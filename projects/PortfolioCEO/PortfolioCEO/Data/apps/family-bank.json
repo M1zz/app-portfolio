@@ -163,7 +163,7 @@
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": false
     },
     "ux": {
@@ -180,7 +180,7 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -277,8 +277,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 43,
-      "testFiles": 0
+      "accessibilityLabels": 40,
+      "testFiles": 2
     },
     "data": {
       "storeOpenSafe": true,
@@ -296,7 +296,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

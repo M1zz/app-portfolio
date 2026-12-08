@@ -474,7 +474,7 @@
       "reduceTransparency": true,
       "boldText": false,
       "invertColors": false,
-      "keyboard": false,
+      "keyboard": true,
       "a11yAudit": true,
       "_video": false,
       "_forcedLight": false
@@ -537,7 +537,7 @@
     },
     "marketing": {
       "demoMode": false,
-      "deepLink": false,
+      "deepLink": true,
       "offerCode": true,
       "invite": false,
       "installNudge": false,
@@ -545,23 +545,23 @@
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
       "videoAsset": false,
-      "promoKit": false,
+      "promoKit": true,
       "localizedScreens": true,
       "videoTool": false
     },
     "devices": {
       "iphone": true,
       "ipad": true,
-      "mac": false,
+      "mac": true,
       "watch": false,
       "vision": false,
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 90,
+      "accessibilityLabels": 109,
       "testFiles": 6
     },
     "data": {
@@ -580,7 +580,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

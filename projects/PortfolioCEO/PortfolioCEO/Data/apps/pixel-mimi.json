@@ -530,7 +530,7 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -585,7 +585,7 @@
     },
     "more": {
       "schemaMigration": false,
-      "emptyStates": false,
+      "emptyStates": true,
       "biometricLock": false,
       "notifications": false,
       "performance": false,
@@ -632,7 +632,7 @@
     },
     "data": {
       "storeOpenSafe": true,
-      "keepsOriginal": false,
+      "keepsOriginal": true,
       "deviceBackup": true,
       "autoBackup": true,
       "migration": "na"
@@ -646,7 +646,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

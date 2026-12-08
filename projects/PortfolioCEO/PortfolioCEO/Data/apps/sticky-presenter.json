@@ -169,7 +169,7 @@
       "crash": true,
       "killSwitch": true,
       "leeoKit": true,
-      "crashLoop": false,
+      "crashLoop": true,
       "tests": true,
       "privacyManifest": false
     },
@@ -204,7 +204,7 @@
     },
     "craft": {
       "moments": true,
-      "sheets": false,
+      "sheets": true,
       "liveNumbers": true,
       "localeFormat": false,
       "textOverflow": true,
@@ -254,7 +254,7 @@
       "appSpec": true,
       "family": false,
       "fold": false,
-      "uiTests": false,
+      "uiTests": true,
       "swiftlint": false,
       "ci": false
     },
@@ -266,11 +266,11 @@
       "installNudge": false,
       "shareApp": false,
       "shareImage": false,
-      "shareVideo": false,
+      "shareVideo": true,
       "storeCopy": true,
       "screenshotCapture": true,
       "marketingScreens": true,
-      "videoAsset": false,
+      "videoAsset": true,
       "promoKit": false,
       "localizedScreens": true,
       "videoTool": false
@@ -284,8 +284,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 78,
-      "testFiles": 5
+      "accessibilityLabels": 85,
+      "testFiles": 6
     },
     "data": {
       "storeOpenSafe": true,
@@ -303,7 +303,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

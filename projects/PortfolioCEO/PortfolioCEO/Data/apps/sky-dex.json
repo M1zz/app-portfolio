@@ -206,7 +206,7 @@
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": false
     },
     "ux": {
@@ -214,7 +214,7 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -223,12 +223,12 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
       "actions": true,
-      "announcements": false,
+      "announcements": true,
       "largeLayout": true,
       "reduceTransparency": false,
       "boldText": false,
@@ -320,8 +320,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 32,
-      "testFiles": 0
+      "accessibilityLabels": 38,
+      "testFiles": 4
     },
     "data": {
       "storeOpenSafe": true,
@@ -339,7 +339,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

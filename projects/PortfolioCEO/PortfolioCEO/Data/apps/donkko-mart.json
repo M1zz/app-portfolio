@@ -496,7 +496,7 @@
       "shortcuts": true,
       "cloudSync": true,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -602,8 +602,8 @@
       "_macViaDesignedForIPad": true
     },
     "counts": {
-      "accessibilityLabels": 56,
-      "testFiles": 3
+      "accessibilityLabels": 66,
+      "testFiles": 4
     },
     "data": {
       "storeOpenSafe": true,
@@ -621,7 +621,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

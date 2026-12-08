@@ -241,7 +241,7 @@
       "moments": true,
       "sheets": false,
       "liveNumbers": false,
-      "localeFormat": false,
+      "localeFormat": true,
       "textOverflow": true,
       "inputFlow": false,
       "textCopy": true,
@@ -294,7 +294,7 @@
       "ci": false
     },
     "marketing": {
-      "demoMode": false,
+      "demoMode": true,
       "deepLink": false,
       "offerCode": false,
       "invite": false,
@@ -319,7 +319,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 31,
+      "accessibilityLabels": 34,
       "testFiles": 2
     },
     "data": {
@@ -338,7 +338,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

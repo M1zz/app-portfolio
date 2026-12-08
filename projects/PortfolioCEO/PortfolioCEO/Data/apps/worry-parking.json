@@ -142,11 +142,11 @@
   "serviceMaturity": {
     "source": true,
     "feedback": {
-      "inAppFeedback": false,
+      "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
       "reviewPrompt": false,
-      "writeReview": false
+      "writeReview": true
     },
     "ops": {
       "analytics": false,
@@ -171,7 +171,7 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -214,8 +214,8 @@
     },
     "comms": {
       "whatsNew": false,
-      "roadmap": false,
-      "feedbackReply": false
+      "roadmap": true,
+      "feedbackReply": true
     },
     "guide": {
       "progressive": false,
@@ -268,7 +268,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 22,
+      "accessibilityLabels": 23,
       "testFiles": 0
     },
     "data": {
@@ -287,7 +287,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

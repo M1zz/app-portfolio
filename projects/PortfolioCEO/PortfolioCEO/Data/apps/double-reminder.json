@@ -626,8 +626,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 136,
-      "testFiles": 50
+      "accessibilityLabels": 144,
+      "testFiles": 57
     },
     "data": {
       "storeOpenSafe": true,
@@ -645,7 +645,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

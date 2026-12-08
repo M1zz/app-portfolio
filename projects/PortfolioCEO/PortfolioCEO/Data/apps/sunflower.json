@@ -181,7 +181,7 @@
       "shortcuts": true,
       "cloudSync": false,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -190,7 +190,7 @@
       "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -225,7 +225,7 @@
       "discount": false,
       "tipJar": true,
       "tipAsk": true,
-      "gift": false,
+      "gift": true,
       "subscription": true,
       "trial": false,
       "graduation": true,
@@ -271,7 +271,7 @@
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
-      "screenshotCapture": false,
+      "screenshotCapture": true,
       "marketingScreens": true,
       "videoAsset": false,
       "promoKit": false,
@@ -287,7 +287,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 53,
+      "accessibilityLabels": 47,
       "testFiles": 0
     },
     "data": {
@@ -306,7 +306,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,

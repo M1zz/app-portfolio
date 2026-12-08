@@ -169,8 +169,8 @@
     "source": true,
     "feedback": {
       "inAppFeedback": true,
-      "mailContact": true,
-      "instagram": true,
+      "mailContact": false,
+      "instagram": false,
       "reviewPrompt": true,
       "writeReview": true
     },
@@ -188,16 +188,16 @@
       "shortcuts": true,
       "cloudSync": false,
       "tips": false,
-      "onboarding": false,
+      "onboarding": true,
       "backup": false
     },
     "a11y": {
       "voiceOver": true,
       "voiceControl": false,
-      "dynamicType": false,
-      "darkMode": false,
+      "dynamicType": true,
+      "darkMode": true,
       "differentiate": true,
-      "contrast": false,
+      "contrast": true,
       "reduceMotion": true,
       "captions": false,
       "structure": true,
@@ -294,8 +294,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 72,
-      "testFiles": 5
+      "accessibilityLabels": 85,
+      "testFiles": 6
     },
     "data": {
       "storeOpenSafe": "na",
@@ -313,7 +313,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-11-21"
+    "evaluatedAt": "2026-12-08"
   },
   "usStore": {
     "available": true,
