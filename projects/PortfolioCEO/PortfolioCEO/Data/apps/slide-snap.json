@@ -137,7 +137,7 @@
       "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
+      "reviewPrompt": true,
       "writeReview": true
     },
     "ops": {
@@ -147,7 +147,7 @@
       "leeoKit": true,
       "crashLoop": false,
       "tests": true,
-      "privacyManifest": false
+      "privacyManifest": true
     },
     "ux": {
       "widgets": true,

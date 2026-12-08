@@ -166,17 +166,17 @@
       "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
+      "reviewPrompt": true,
       "writeReview": true
     },
     "ops": {
-      "analytics": false,
-      "crash": false,
+      "analytics": true,
+      "crash": true,
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
       "tests": false,
-      "privacyManifest": false
+      "privacyManifest": true
     },
     "ux": {
       "widgets": true,
@@ -208,7 +208,7 @@
       "_forcedLight": false
     },
     "craft": {
-      "moments": false,
+      "moments": true,
       "sheets": true,
       "liveNumbers": false,
       "localeFormat": true,

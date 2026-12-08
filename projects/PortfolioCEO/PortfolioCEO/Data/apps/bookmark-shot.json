@@ -149,7 +149,7 @@
       "leeoKit": true,
       "crashLoop": false,
       "tests": false,
-      "privacyManifest": false
+      "privacyManifest": true
     },
     "ux": {
       "widgets": true,

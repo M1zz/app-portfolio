@@ -207,7 +207,7 @@
       "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
+      "reviewPrompt": true,
       "writeReview": true
     },
     "ops": {
@@ -249,7 +249,7 @@
       "_forcedLight": false
     },
     "craft": {
-      "moments": false,
+      "moments": true,
       "sheets": true,
       "liveNumbers": true,
       "localeFormat": true,

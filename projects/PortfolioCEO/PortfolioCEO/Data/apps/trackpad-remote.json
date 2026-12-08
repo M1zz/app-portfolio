@@ -107,7 +107,7 @@
       "leeoKit": false,
       "crashLoop": false,
       "tests": true,
-      "privacyManifest": false
+      "privacyManifest": true
     },
     "ux": {
       "widgets": false,

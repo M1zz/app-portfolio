@@ -95,15 +95,15 @@
   "serviceMaturity": {
     "source": true,
     "feedback": {
-      "inAppFeedback": false,
+      "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
-      "writeReview": false
+      "reviewPrompt": true,
+      "writeReview": true
     },
     "ops": {
-      "analytics": false,
-      "crash": false,
+      "analytics": true,
+      "crash": true,
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
@@ -140,7 +140,7 @@
       "_forcedLight": false
     },
     "craft": {
-      "moments": false,
+      "moments": true,
       "sheets": true,
       "liveNumbers": true,
       "localeFormat": false,
@@ -168,7 +168,7 @@
     "comms": {
       "whatsNew": false,
       "roadmap": true,
-      "feedbackReply": false
+      "feedbackReply": true
     },
     "guide": {
       "progressive": false,
