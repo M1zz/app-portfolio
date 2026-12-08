@@ -85,7 +85,8 @@ SRC = {
         "voiceOver": r"\.accessibilityLabel|\.accessibilityHint|\.accessibilityValue|"
                      r"accessibilityElement",
         "voiceControl": r"accessibilityInputLabels|accessibilityUserInputLabels",
-        "dynamicType": r"@ScaledMetric|\.dynamicTypeSize|UIFontMetrics|relativeTo:|"
+        # .leeoFont(size:) — LeeoKit v3.69 의 고정 크기 글자를 @ScaledMetric 으로 키우는 도우미
+        "dynamicType": r"@ScaledMetric|\.dynamicTypeSize|UIFontMetrics|relativeTo:|\.leeoFont\(|"
                        r"adjustsFontForContentSizeCategory|preferredFont\(forTextStyle",
         "darkMode": r"@Environment\(\\\.colorScheme\)|colorScheme\s*==|userInterfaceStyle\s*==|"
                     r"preferredColorScheme\(\s*\.dark|\.preferredColorScheme\(\s*[a-z]",
