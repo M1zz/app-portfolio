@@ -275,7 +275,7 @@
       "foreverPass": true
     },
     "comms": {
-      "whatsNew": false,
+      "whatsNew": true,
       "roadmap": true,
       "feedbackReply": true
     },

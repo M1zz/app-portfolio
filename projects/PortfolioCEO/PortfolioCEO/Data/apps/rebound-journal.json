@@ -467,7 +467,7 @@
     "a11y": {
       "voiceOver": true,
       "voiceControl": true,
-      "dynamicType": false,
+      "dynamicType": true,
       "darkMode": true,
       "differentiate": true,
       "contrast": true,
@@ -512,7 +512,7 @@
       "foreverPass": false
     },
     "comms": {
-      "whatsNew": false,
+      "whatsNew": true,
       "roadmap": true,
       "feedbackReply": true
     },

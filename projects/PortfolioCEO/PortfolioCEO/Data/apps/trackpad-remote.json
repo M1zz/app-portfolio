@@ -120,7 +120,7 @@
     "a11y": {
       "voiceOver": false,
       "voiceControl": false,
-      "dynamicType": false,
+      "dynamicType": true,
       "darkMode": true,
       "differentiate": false,
       "contrast": false,

@@ -225,11 +225,16 @@ A11Y_AUDIT = re.compile(r"performAccessibilityAudit")
 VIDEO = re.compile(r"VideoPlayer\(|\bAVPlayer\b|AVPlayerLayer|AVPlayerViewController")
 FORCED_LIGHT = re.compile(r"\.preferredColorScheme\(\s*\.light\s*\)")
 PLIST_LIGHT = re.compile(r"UIUserInterfaceStyle\s*=\s*\"?Light|<key>UIUserInterfaceStyle</key>\s*<string>Light")
+# 시스템 글꼴 스타일(.body · .headline …)은 그 자체로 큰 글씨를 따라간다. 이만큼 쓰면 앱의 글이 따라간다고 본다
+# (고정 크기는 아이콘 · 장식 숫자에만 남은 앱 — 팔랑북 · 모찌모).
+TEXT_STYLE = re.compile(r"\.font\(\s*\.(?:largeTitle|title|title2|title3|headline|subheadline|body|callout|footnote|caption|caption2)\b")
+TEXT_STYLE_MIN = 10
 ACCESSIBILITY_MIN = 5  # VoiceOver 설명이 이 수 이상이면 '갖췄다'로 본다 (한두 개는 우연)
 BOOTSTRAP = re.compile(r"LeeoKit\.bootstrap\(([^)]*)\)")
 # 새 기능 알림 — LeeoKit 의 새 버전 안내(LeeoUpdate)는 `.leeoCelebrations` 가 붙이고, v3.69 부터
 # 업데이트하고 처음 열 때도 "버전 X에서 좋아진 점" 을 보여 준다. 그 아래 버전은 업데이트 전에만 떠서 세지 않는다.
-LEEO_WHATS_NEW = re.compile(r"\.leeoCelebrations\(|\.leeoUpdateBanner\(")
+# 확장 안에서 self 로 부르면 점 없이 쓴다(모찌모 `leeoCelebrations(appName:)`)
+LEEO_WHATS_NEW = re.compile(r"\bleeoCelebrations\(|\bleeoUpdateBanner\(")
 LEEO_WHATS_NEW_SINCE = (3, 69)
 
 
@@ -283,6 +288,7 @@ def scan_source(root, exclude_roots):
     forced_light = False
     pats = {(k, i): re.compile(p, re.M) for k, items in SRC.items() for i, p in items.items()}
     a11y = 0
+    text_styles = 0
     tests = 0
     crash_by_bootstrap = False
     leeo_update = False
@@ -307,6 +313,7 @@ def scan_source(root, exclude_roots):
         # 줄 전체가 주석인 줄은 기능이 아니다 — 공유 사본에 따라온 주석 속 이름(`DiscountOfferManager`)이
         # 그 앱에 없는 기능을 있는 것으로 잡았다. 줄 끝 주석은 문자열 속 URL(https://)과 갈라낼 수 없어 둔다.
         code = COMMENT_LINE.sub("", text)
+        text_styles += len(TEXT_STYLE.findall(code))
         for (k, i), p in pats.items():
             if i == "voiceOver":
                 a11y += len(p.findall(code))
@@ -324,6 +331,7 @@ def scan_source(root, exclude_roots):
             if "flags:" in args:
                 found["ops"]["killSwitch"] = True
     found["a11y"]["voiceOver"] = a11y >= ACCESSIBILITY_MIN
+    found["a11y"]["dynamicType"] = found["a11y"]["dynamicType"] or text_styles >= TEXT_STYLE_MIN
     scan_appearance(root, exclude_roots, found["a11y"], forced_light)
     found["ops"]["crash"] = found["ops"]["crash"] or crash_by_bootstrap
     found["ops"]["tests"] = tests > 0
