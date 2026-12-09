@@ -33,7 +33,7 @@
     "notStarted": 0,
     "totalTasks": 0
   },
-  "status": "active",
+  "status": "abandoned",
   "supportUrl": "https://m1zz.github.io/StickyPresenter/remote.html",
   "lifecycle": {
     "stage": 1,
