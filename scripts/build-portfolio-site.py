@@ -304,18 +304,17 @@ def render_card(app, copy=None, copy_en=None):
         else ""
     )
 
-    # 스토리: 문제 → 솔루션
-    story_parts = []
-    if copy.get("problem"):
-        story_parts.append(
-            f'<div class="story-item story-problem"><span class="story-tag">{bi("문제", "Problem")}</span>'
-            f'<p>{bi(copy["problem"], copy_en.get("problem"))}</p></div>'
+    # 스토리: 문제 → 의도 → 풀이
+    story_parts = [
+        f'<div class="story-item story-{key}"><span class="story-tag">{bi(ko, en)}</span>'
+        f'<p>{bi(copy[key], copy_en.get(key))}</p></div>'
+        for key, ko, en in (
+            ("problem", "문제", "Problem"),
+            ("intent", "의도", "Intent"),
+            ("solution", "풀이", "How it solves it"),
         )
-    if copy.get("solution"):
-        story_parts.append(
-            f'<div class="story-item story-solution"><span class="story-tag">{bi("솔루션", "Solution")}</span>'
-            f'<p>{bi(copy["solution"], copy_en.get("solution"))}</p></div>'
-        )
+        if copy.get(key)
+    ]
     story_html = f'<div class="story">{"".join(story_parts)}</div>' if story_parts else ""
 
     # 대상 · 맥락 스트립
@@ -933,6 +932,7 @@ try {{
   html[data-theme="light"] .rating-count {{ color: rgba(138,106,0,.75); }}
   html[data-theme="light"] .pg-tip {{ background: rgba(255,255,255,.97); box-shadow: 0 8px 24px rgba(28,32,48,.14); }}
   html[data-theme="light"] .story-problem .story-tag {{ color: #c2483c; }}
+  html[data-theme="light"] .story-intent .story-tag {{ color: #3b63c4; }}
   html[data-theme="light"] .story-solution .story-tag {{ color: #1e8e6a; }}
   html[data-theme="light"] .highlight {{ color: #7c5fd3; }}
   .lang-btn {{
@@ -1076,13 +1076,15 @@ try {{
   .highlight-star {{ color: var(--accent-2); font-size: .85rem; }}
   .desc {{ color: var(--muted); font-size: .88rem; margin-top: 12px; }}
 
-  /* 스토리: 문제 → 솔루션 */
+  /* 스토리: 문제 → 의도 → 풀이 */
   .story {{ margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }}
   .story-item {{ padding: 13px 16px; border-radius: 13px; }}
   .story-item p {{ font-size: .93rem; line-height: 1.55; color: var(--text); margin-top: 5px; }}
   .story-tag {{ display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .06em; padding: 2px 9px; border-radius: 6px; }}
   .story-problem {{ background: rgba(240,119,106,.08); border: 1px solid rgba(240,119,106,.22); }}
   .story-problem .story-tag {{ background: rgba(240,119,106,.16); color: #f0776a; }}
+  .story-intent {{ background: rgba(122,162,247,.08); border: 1px solid rgba(122,162,247,.24); }}
+  .story-intent .story-tag {{ background: rgba(122,162,247,.16); color: #7aa2f7; }}
   .story-solution {{ background: rgba(79,209,165,.08); border: 1px solid rgba(79,209,165,.22); }}
   .story-solution .story-tag {{ background: rgba(79,209,165,.16); color: #4fd1a5; }}
 
