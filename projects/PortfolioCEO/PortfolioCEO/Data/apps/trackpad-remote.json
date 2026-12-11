@@ -94,17 +94,17 @@
   "serviceMaturity": {
     "source": true,
     "feedback": {
-      "inAppFeedback": false,
+      "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
-      "writeReview": false
+      "reviewPrompt": true,
+      "writeReview": true
     },
     "ops": {
-      "analytics": false,
-      "crash": false,
+      "analytics": true,
+      "crash": true,
       "killSwitch": false,
-      "leeoKit": false,
+      "leeoKit": true,
       "crashLoop": false,
       "tests": true,
       "privacyManifest": true
@@ -139,7 +139,7 @@
       "_forcedLight": false
     },
     "craft": {
-      "moments": false,
+      "moments": true,
       "sheets": false,
       "liveNumbers": false,
       "localeFormat": false,
@@ -165,9 +165,9 @@
       "foreverPass": false
     },
     "comms": {
-      "whatsNew": false,
+      "whatsNew": true,
       "roadmap": false,
-      "feedbackReply": false
+      "feedbackReply": true
     },
     "guide": {
       "progressive": false,
@@ -187,7 +187,7 @@
       "abTesting": false,
       "haptics": true,
       "preflight": false,
-      "appSpec": false,
+      "appSpec": true,
       "family": false,
       "fold": false,
       "uiTests": true,
@@ -239,6 +239,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   }
 }

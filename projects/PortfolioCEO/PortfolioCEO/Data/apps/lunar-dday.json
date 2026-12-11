@@ -94,17 +94,17 @@
   "serviceMaturity": {
     "source": true,
     "feedback": {
-      "inAppFeedback": false,
+      "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
-      "reviewPrompt": false,
-      "writeReview": false
+      "reviewPrompt": true,
+      "writeReview": true
     },
     "ops": {
-      "analytics": false,
-      "crash": false,
+      "analytics": true,
+      "crash": true,
       "killSwitch": false,
-      "leeoKit": false,
+      "leeoKit": true,
       "crashLoop": false,
       "tests": false,
       "privacyManifest": true
@@ -115,7 +115,7 @@
       "cloudSync": false,
       "tips": false,
       "onboarding": true,
-      "backup": false
+      "backup": true
     },
     "a11y": {
       "voiceOver": true,
@@ -139,7 +139,7 @@
       "_forcedLight": false
     },
     "craft": {
-      "moments": false,
+      "moments": true,
       "sheets": false,
       "liveNumbers": false,
       "localeFormat": true,
@@ -147,7 +147,7 @@
       "inputFlow": true,
       "textCopy": false,
       "purchaseTest": false,
-      "releaseTags": false,
+      "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
@@ -165,9 +165,9 @@
       "foreverPass": false
     },
     "comms": {
-      "whatsNew": false,
+      "whatsNew": true,
       "roadmap": false,
-      "feedbackReply": false
+      "feedbackReply": true
     },
     "guide": {
       "progressive": false,
@@ -187,7 +187,7 @@
       "abTesting": false,
       "haptics": false,
       "preflight": false,
-      "appSpec": false,
+      "appSpec": true,
       "family": false,
       "fold": false,
       "uiTests": false,
@@ -220,14 +220,14 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 16,
+      "accessibilityLabels": 17,
       "testFiles": 0
     },
     "data": {
       "storeOpenSafe": true,
       "keepsOriginal": false,
       "deviceBackup": true,
-      "autoBackup": false,
+      "autoBackup": true,
       "migration": "na"
     },
     "support": {
@@ -239,6 +239,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   }
 }

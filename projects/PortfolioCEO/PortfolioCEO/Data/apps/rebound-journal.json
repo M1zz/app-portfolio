@@ -461,7 +461,7 @@
       "shortcuts": true,
       "cloudSync": false,
       "tips": true,
-      "onboarding": false,
+      "onboarding": true,
       "backup": true
     },
     "a11y": {
@@ -476,7 +476,7 @@
       "structure": true,
       "actions": true,
       "announcements": true,
-      "largeLayout": false,
+      "largeLayout": true,
       "reduceTransparency": false,
       "boldText": false,
       "invertColors": false,
@@ -567,8 +567,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 48,
-      "testFiles": 2
+      "accessibilityLabels": 56,
+      "testFiles": 3
     },
     "data": {
       "storeOpenSafe": true,
@@ -586,7 +586,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   },
   "usStore": {
     "available": true,

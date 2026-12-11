@@ -106,14 +106,14 @@
       "analytics": false,
       "crash": false,
       "killSwitch": false,
-      "leeoKit": false,
+      "leeoKit": true,
       "crashLoop": false,
       "tests": false,
       "privacyManifest": true
     },
     "ux": {
       "widgets": false,
-      "shortcuts": false,
+      "shortcuts": true,
       "cloudSync": false,
       "tips": false,
       "onboarding": false,
@@ -149,7 +149,7 @@
       "inputFlow": false,
       "textCopy": false,
       "purchaseTest": false,
-      "releaseTags": false,
+      "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
@@ -158,10 +158,10 @@
       "freeGate": false,
       "restore": true,
       "discount": false,
-      "tipJar": false,
+      "tipJar": true,
       "tipAsk": false,
       "gift": false,
-      "subscription": false,
+      "subscription": true,
       "trial": false,
       "graduation": false,
       "foreverPass": false
@@ -189,7 +189,7 @@
       "abTesting": false,
       "haptics": true,
       "preflight": false,
-      "appSpec": false,
+      "appSpec": true,
       "family": false,
       "fold": false,
       "uiTests": false,
@@ -222,7 +222,7 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 61,
+      "accessibilityLabels": 64,
       "testFiles": 0
     },
     "data": {
@@ -241,6 +241,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   }
 }

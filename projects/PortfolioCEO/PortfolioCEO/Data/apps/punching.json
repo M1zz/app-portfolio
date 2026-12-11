@@ -226,7 +226,7 @@
       "voiceOver": true,
       "voiceControl": false,
       "dynamicType": true,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": false,
       "contrast": true,
       "reduceMotion": true,
@@ -241,7 +241,7 @@
       "keyboard": false,
       "a11yAudit": false,
       "_video": false,
-      "_forcedLight": true
+      "_forcedLight": false
     },
     "craft": {
       "moments": false,
@@ -344,7 +344,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   },
   "usStore": {
     "available": true,

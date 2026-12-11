@@ -108,11 +108,11 @@
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": false
     },
     "ux": {
-      "widgets": false,
+      "widgets": true,
       "shortcuts": true,
       "cloudSync": false,
       "tips": false,
@@ -148,26 +148,26 @@
       "textOverflow": false,
       "inputFlow": true,
       "textCopy": true,
-      "purchaseTest": false,
+      "purchaseTest": true,
       "releaseTags": true,
       "steadyUpdates": true
     },
     "money": {
-      "paywall": false,
+      "paywall": true,
       "tiers": false,
-      "freeGate": false,
-      "restore": false,
+      "freeGate": true,
+      "restore": true,
       "discount": false,
-      "tipJar": false,
+      "tipJar": true,
       "tipAsk": false,
-      "gift": false,
-      "subscription": false,
+      "gift": true,
+      "subscription": true,
       "trial": false,
       "graduation": false,
       "foreverPass": false
     },
     "comms": {
-      "whatsNew": false,
+      "whatsNew": true,
       "roadmap": true,
       "feedbackReply": true
     },
@@ -192,19 +192,19 @@
       "appSpec": true,
       "family": false,
       "fold": false,
-      "uiTests": false,
+      "uiTests": true,
       "swiftlint": false,
       "ci": false
     },
     "marketing": {
       "demoMode": false,
-      "deepLink": false,
+      "deepLink": true,
       "offerCode": false,
       "invite": false,
       "installNudge": false,
       "shareApp": false,
-      "shareImage": false,
-      "shareVideo": false,
+      "shareImage": true,
+      "shareVideo": true,
       "storeCopy": true,
       "screenshotCapture": true,
       "marketingScreens": true,
@@ -222,8 +222,8 @@
       "_macViaDesignedForIPad": false
     },
     "counts": {
-      "accessibilityLabels": 6,
-      "testFiles": 0
+      "accessibilityLabels": 17,
+      "testFiles": 9
     },
     "data": {
       "storeOpenSafe": true,
@@ -241,6 +241,6 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   }
 }

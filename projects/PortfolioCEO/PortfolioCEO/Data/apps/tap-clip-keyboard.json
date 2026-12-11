@@ -119,7 +119,7 @@
       "voiceOver": true,
       "voiceControl": true,
       "dynamicType": true,
-      "darkMode": false,
+      "darkMode": true,
       "differentiate": true,
       "contrast": true,
       "reduceMotion": false,
@@ -237,7 +237,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-09"
+    "evaluatedAt": "2026-12-11"
   },
   "usStore": {
     "available": false,
