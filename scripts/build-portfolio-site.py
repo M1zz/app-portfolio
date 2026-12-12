@@ -1238,6 +1238,27 @@ try {{
     }});
   }})();
   </script>
+  <script>
+  // 앱스토어 링크에 캠페인 꼬리표 — 이 페이지로 온 사람이 어느 길로 왔는지 App Store 분석에 남긴다.
+  // ?src=ig 처럼 들어오면 ct=ig-profile, 없으면 온 곳(인스타 · 스레드 · X)으로 짐작하고, 그것도 없으면 portfolio.
+  (function () {{
+    var src = (new URLSearchParams(location.search).get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+    if (!src) {{
+      var r = document.referrer || '';
+      src = /instagram\.com/.test(r) ? 'ig' : /threads\.(net|com)/.test(r) ? 'threads' : /(^|\.)(x|twitter|t)\.com?/.test(r.replace(/^https?:\/\//, '').split('/')[0]) ? 'x' : '';
+    }}
+    var ct = src ? src + '-profile' : 'portfolio';
+    var links = document.querySelectorAll('a[href*="apps.apple.com"]');
+    for (var i = 0; i < links.length; i++) {{
+      try {{
+        var u = new URL(links[i].href);
+        u.searchParams.set('pt', '121139664');
+        u.searchParams.set('ct', ct);
+        links[i].href = u.toString();
+      }} catch (e) {{}}
+    }}
+  }})();
+  </script>
 </body>
 </html>
 """
