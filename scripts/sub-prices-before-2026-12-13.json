@@ -1,0 +1,908 @@
+[
+ {
+  "app": "PairCompass: Long Distance",
+  "product": "com.devkoan.PairCompass.pro.yearly",
+  "sub": "6844973236",
+  "before_usd": 6.99
+ },
+ {
+  "app": "Worry Parking: Anxiety Journal",
+  "product": "com.devkoan.worryparking.pro.monthly",
+  "sub": "6831713861",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Worry Parking: Anxiety Journal",
+  "product": "com.devkoan.worryparking.pro.weekly",
+  "sub": "6831715126",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Worry Parking: Anxiety Journal",
+  "product": "com.devkoan.worryparking.pro.yearly",
+  "sub": "6831712405",
+  "before_usd": 5.99
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.plus.monthly",
+  "sub": "6831730714",
+  "before_usd": 1.99
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.plus.weekly",
+  "sub": "6831693857",
+  "before_usd": 0.99
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.plus.yearly",
+  "sub": "6831732728",
+  "before_usd": 5.99
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.pro.monthly",
+  "sub": "6831735471",
+  "before_usd": 2.99
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.pro.weekly",
+  "sub": "6831734305",
+  "before_usd": 1.49
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "product": "com.Ysoup.restaurantmap.pro.yearly",
+  "sub": "6831736517",
+  "before_usd": 8.99
+ },
+ {
+  "app": "Rainbow of Desire: Time Blocks",
+  "product": "com.example.ScheduleDensityApp.pro.annual",
+  "sub": "6817656463",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Rainbow of Desire: Time Blocks",
+  "product": "com.example.ScheduleDensityApp.pro.monthly",
+  "sub": "6817654791",
+  "before_usd": 2.99
+ },
+ {
+  "app": "Rainbow of Desire: Time Blocks",
+  "product": "com.example.ScheduleDensityApp.plus.annual",
+  "sub": "6828189021",
+  "before_usd": 2.99
+ },
+ {
+  "app": "Mochimo: Mood Journal Pet",
+  "product": "com.leeo.ReboundJournal.pro.monthly",
+  "sub": "6836143331",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Mochimo: Mood Journal Pet",
+  "product": "com.leeo.ReboundJournal.pro.yearly",
+  "sub": "6836143327",
+  "before_usd": 5.99
+ },
+ {
+  "app": "Jomul Jomul: Toy Village",
+  "product": "com.leeo.jomul.yearly",
+  "sub": "6844914273",
+  "before_usd": 39.99
+ },
+ {
+  "app": "Jomul Jomul: Toy Village",
+  "product": "com.leeo.jomul.monthly",
+  "sub": "6844914299",
+  "before_usd": 5.99
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.plus.monthly",
+  "sub": "6831691569",
+  "before_usd": 2.49
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.plus.weekly",
+  "sub": "6831693655",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.plus.yearly",
+  "sub": "6831689797",
+  "before_usd": 7.99
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.pro.monthly",
+  "sub": "6831686483",
+  "before_usd": 3.99
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.pro.weekly",
+  "sub": "6831687798",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "product": "com.leeo.FootprintDiary.pro.yearly",
+  "sub": "6831681495",
+  "before_usd": 11.99
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.plus.monthly",
+  "sub": "6831746903",
+  "before_usd": 2.49
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.plus.weekly",
+  "sub": "6831745403",
+  "before_usd": 0.99
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.plus.yearly",
+  "sub": "6831748090",
+  "before_usd": 7.99
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.pro.monthly",
+  "sub": "6831742030",
+  "before_usd": 3.99
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.pro.weekly",
+  "sub": "6831740677",
+  "before_usd": 1.49
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "product": "com.leeo.StickyPresenter.mac.pro.yearly",
+  "sub": "6831743602",
+  "before_usd": 11.99
+ },
+ {
+  "app": "이어생각 - 글쓰기와 아이디어 정리",
+  "product": "com.leeo.thinkflow.pro.monthly",
+  "sub": "6831709436",
+  "before_usd": 1.99
+ },
+ {
+  "app": "이어생각 - 글쓰기와 아이디어 정리",
+  "product": "com.leeo.thinkflow.pro.weekly",
+  "sub": "6831710941",
+  "before_usd": 0.99
+ },
+ {
+  "app": "이어생각 - 글쓰기와 아이디어 정리",
+  "product": "com.leeo.thinkflow.pro.yearly",
+  "sub": "6831683104",
+  "before_usd": 5.99
+ },
+ {
+  "app": "억울해요 - 우리 집 가정법원 · 가족 놀이",
+  "product": "com.family.familycourt.pro.monthly",
+  "sub": "6831686358",
+  "before_usd": 1.99
+ },
+ {
+  "app": "억울해요 - 우리 집 가정법원 · 가족 놀이",
+  "product": "com.family.familycourt.pro.weekly",
+  "sub": "6831688599",
+  "before_usd": 0.99
+ },
+ {
+  "app": "억울해요 - 우리 집 가정법원 · 가족 놀이",
+  "product": "com.family.familycourt.pro.yearly",
+  "sub": "6831681032",
+  "before_usd": 5.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.plus.monthly",
+  "sub": "6831705974",
+  "before_usd": 1.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.plus.weekly",
+  "sub": "6831704835",
+  "before_usd": 0.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.plus.yearly",
+  "sub": "6831706929",
+  "before_usd": 5.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.pro.monthly",
+  "sub": "6831702483",
+  "before_usd": 2.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.pro.weekly",
+  "sub": "6831682620",
+  "before_usd": 1.49
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "product": "com.leeo.SkyDex.pro.yearly",
+  "sub": "6831703883",
+  "before_usd": 8.99
+ },
+ {
+  "app": "앱 디자인 실습: UI/UX 공부",
+  "product": "com.leeo.higgym.pro.monthly",
+  "sub": "6824953445",
+  "before_usd": 5.99
+ },
+ {
+  "app": "앱 디자인 실습: UI/UX 공부",
+  "product": "com.leeo.higgym.pro.weekly",
+  "sub": "6824953101",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.hantam.pro.monthly",
+  "sub": "6824232818",
+  "before_usd": 3.99
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.hantam.pro.yearly",
+  "sub": "6824233133",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.leeo.PixelMe.plus.monthly",
+  "sub": "6831763844",
+  "before_usd": 3.49
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.leeo.PixelMe.plus.weekly",
+  "sub": "6831763140",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.leeo.PixelMe.plus.yearly",
+  "sub": "6831765164",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "product": "com.leeo.PixelMe.pro.weekly",
+  "sub": "6831762161",
+  "before_usd": 1.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.plus.monthly",
+  "sub": "6831697937",
+  "before_usd": 1.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.plus.weekly",
+  "sub": "6831700523",
+  "before_usd": 0.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.plus.yearly",
+  "sub": "6831697169",
+  "before_usd": 5.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.pro.monthly",
+  "sub": "6831693806",
+  "before_usd": 2.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.pro.weekly",
+  "sub": "6831695193",
+  "before_usd": 1.49
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "product": "com.lectureq.LectureQ.pro.yearly",
+  "sub": "6831682024",
+  "before_usd": 8.99
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.family.yearly",
+  "sub": "6823694516",
+  "before_usd": 29.99
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.plus.annual",
+  "sub": "6823693789",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.pro.yearly",
+  "sub": "6823694096",
+  "before_usd": 19.99
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.plus.monthly",
+  "sub": "6830695710",
+  "before_usd": 3.49
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.plus.weekly",
+  "sub": "6830695892",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.pro.monthly",
+  "sub": "6830697079",
+  "before_usd": 6.49
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "product": "com.Ysoup.LeaveWise.pro.weekly",
+  "sub": "6830697125",
+  "before_usd": 2.49
+ },
+ {
+  "app": "초견 - 시창 청음 · 계이름 연습",
+  "product": "com.devkoan.StaffSinger.pro.monthly",
+  "sub": "6831701754",
+  "before_usd": 1.99
+ },
+ {
+  "app": "초견 - 시창 청음 · 계이름 연습",
+  "product": "com.devkoan.StaffSinger.pro.weekly",
+  "sub": "6831703417",
+  "before_usd": 0.99
+ },
+ {
+  "app": "초견 - 시창 청음 · 계이름 연습",
+  "product": "com.devkoan.StaffSinger.pro.yearly",
+  "sub": "6831682270",
+  "before_usd": 5.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.plus.monthly",
+  "sub": "6831672225",
+  "before_usd": 1.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.plus.weekly",
+  "sub": "6831673294",
+  "before_usd": 0.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.plus.yearly",
+  "sub": "6831670780",
+  "before_usd": 5.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.pro.monthly",
+  "sub": "6831666987",
+  "before_usd": 2.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.pro.weekly",
+  "sub": "6831668913",
+  "before_usd": 1.49
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "product": "com.devkoan.StampCamera.pro.yearly",
+  "sub": "6831664923",
+  "before_usd": 8.99
+ },
+ {
+  "app": "Photosynthesis: Get Your Sun",
+  "product": "com.leeo.sunflower.pro.monthly",
+  "sub": "6831708189",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Photosynthesis: Get Your Sun",
+  "product": "com.leeo.sunflower.pro.weekly",
+  "sub": "6831709222",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Photosynthesis: Get Your Sun",
+  "product": "com.leeo.sunflower.pro.yearly",
+  "sub": "6831683023",
+  "before_usd": 5.99
+ },
+ {
+  "app": "Clip Keyboard: Paste Snippets",
+  "product": "com.Ysoup.TokenMemo.pro.yearly",
+  "sub": "6817599329",
+  "before_usd": 4.99
+ },
+ {
+  "app": "Clip Keyboard: Paste Snippets",
+  "product": "com.Ysoup.TokenMemo.plus.monthly",
+  "sub": "6831592018",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Clip Keyboard: Paste Snippets",
+  "product": "com.Ysoup.TokenMemo.plus.yearly",
+  "sub": "6827526572",
+  "before_usd": 4.99
+ },
+ {
+  "app": "Clip Keyboard: Paste Snippets",
+  "product": "com.Ysoup.TokenMemo.pro.monthly",
+  "sub": "6831592182",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.plus.monthly",
+  "sub": "6831726645",
+  "before_usd": 2.49
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.plus.weekly",
+  "sub": "6831728105",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.plus.yearly",
+  "sub": "6831725815",
+  "before_usd": 7.99
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.pro.monthly",
+  "sub": "6831724147",
+  "before_usd": 3.99
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.pro.weekly",
+  "sub": "6831721898",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "product": "com.leeo.yeoul.pro.yearly",
+  "sub": "6831715696",
+  "before_usd": 11.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.plus.monthly",
+  "sub": "6831720399",
+  "before_usd": 1.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.plus.weekly",
+  "sub": "6831721848",
+  "before_usd": 0.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.plus.yearly",
+  "sub": "6831714822",
+  "before_usd": 5.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.pro.monthly",
+  "sub": "6831712175",
+  "before_usd": 2.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.pro.weekly",
+  "sub": "6831713499",
+  "before_usd": 1.49
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "product": "com.leeo.wifisnap.pro.yearly",
+  "sub": "6831710744",
+  "before_usd": 8.99
+ },
+ {
+  "app": "오늘의 주접 - 칭찬 한마디 위젯",
+  "product": "com.leeo.JuJob.pro.monthly",
+  "sub": "6831689435",
+  "before_usd": 1.99
+ },
+ {
+  "app": "오늘의 주접 - 칭찬 한마디 위젯",
+  "product": "com.leeo.JuJob.pro.weekly",
+  "sub": "6831691469",
+  "before_usd": 0.99
+ },
+ {
+  "app": "오늘의 주접 - 칭찬 한마디 위젯",
+  "product": "com.leeo.JuJob.pro.yearly",
+  "sub": "6831687274",
+  "before_usd": 5.99
+ },
+ {
+  "app": "Road to Senior Dev: Coding",
+  "product": "com.leeo.JuniorDevMistakes.pro.1monthly",
+  "sub": "6784719619",
+  "before_usd": 2.99
+ },
+ {
+  "app": "Road to Senior Dev: Coding",
+  "product": "com.leeo.JuniorDevMistakes.pro.1yearly",
+  "sub": "6784721247",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.plus.monthly",
+  "sub": "6831698849",
+  "before_usd": 2.49
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.plus.weekly",
+  "sub": "6831700271",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.plus.yearly",
+  "sub": "6831695753",
+  "before_usd": 7.99
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.pro.monthly",
+  "sub": "6831692294",
+  "before_usd": 3.99
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.pro.weekly",
+  "sub": "6831694350",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "product": "com.devkoan.CalendarSnap.pro.yearly",
+  "sub": "6831681628",
+  "before_usd": 11.99
+ },
+ {
+  "app": "Rereminder: Presentation Timer",
+  "product": "com.xa.toki.plus.yearly",
+  "sub": "6827518875",
+  "before_usd": 2.99
+ },
+ {
+  "app": "Rereminder: Presentation Timer",
+  "product": "com.xa.toki.pro.yearly",
+  "sub": "6827521693",
+  "before_usd": 5.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.plus.monthly",
+  "sub": "6831677663",
+  "before_usd": 1.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.plus.weekly",
+  "sub": "6831675918",
+  "before_usd": 0.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.plus.yearly",
+  "sub": "6831679424",
+  "before_usd": 5.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.pro.monthly",
+  "sub": "6831673106",
+  "before_usd": 2.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.pro.weekly",
+  "sub": "6831671803",
+  "before_usd": 1.49
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "product": "com.leeo.bookmarkshot.pro.yearly",
+  "sub": "6831674307",
+  "before_usd": 8.99
+ },
+ {
+  "app": "Burning Parchment: Bedtime",
+  "product": "com.burningparchment.app.plus.yearly",
+  "sub": "6832140529",
+  "before_usd": 4.99
+ },
+ {
+  "app": "Burning Parchment: Bedtime",
+  "product": "com.burningparchment.app.pro.yearly",
+  "sub": "6832140231",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Sekki: Photo Food Diary",
+  "product": "com.ysoup.routinecamera.plus.monthly",
+  "sub": "6831641596",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Sekki: Photo Food Diary",
+  "product": "com.ysoup.routinecamera.plus.yearly",
+  "sub": "6831639865",
+  "before_usd": 7.99
+ },
+ {
+  "app": "Sekki: Photo Food Diary",
+  "product": "com.ysoup.routinecamera.pro.monthly",
+  "sub": "6824538243",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Sekki: Photo Food Diary",
+  "product": "com.ysoup.routinecamera.pro.yearly",
+  "sub": "6824549703",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.pro.yearly",
+  "sub": "6824534672",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.plus.monthly",
+  "sub": "6831701744",
+  "before_usd": 3.49
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.plus.weekly",
+  "sub": "6831702894",
+  "before_usd": 1.49
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.plus.yearly",
+  "sub": "6831700246",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.pro.monthly",
+  "sub": "6831696197",
+  "before_usd": 4.99
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "product": "com.devkoan.IndonesianSmallTalk.pro.weekly",
+  "sub": "6831698247",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Not My Tempo: Voice Metronome",
+  "product": "com.leeo.HandsFreeMetronome.pro.yearly",
+  "sub": "6789040931",
+  "before_usd": 2.99
+ },
+ {
+  "app": "Geusaie: Pasta Cooking Timer",
+  "product": "com.leeo.geusaie.pro.monthly",
+  "sub": "6831688211",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Geusaie: Pasta Cooking Timer",
+  "product": "com.leeo.geusaie.pro.weekly",
+  "sub": "6831681521",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Geusaie: Pasta Cooking Timer",
+  "product": "com.leeo.geusaie.pro.yearly",
+  "sub": "6831690122",
+  "before_usd": 5.99
+ },
+ {
+  "app": "Dalbit: Sleep Sounds & Noise",
+  "product": "month",
+  "sub": "6758327574",
+  "before_usd": 0.99
+ },
+ {
+  "app": "Dalbit: Sleep Sounds & Noise",
+  "product": "com.leeo.LullabyRecipe.pro.yearly",
+  "sub": "6837622316",
+  "before_usd": 5.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.plus.monthly",
+  "sub": "6831677552",
+  "before_usd": 1.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.plus.weekly",
+  "sub": "6831679204",
+  "before_usd": 0.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.plus.yearly",
+  "sub": "6831675480",
+  "before_usd": 5.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.pro.monthly",
+  "sub": "6831672936",
+  "before_usd": 2.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.pro.weekly",
+  "sub": "6831674318",
+  "before_usd": 1.49
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "product": "com.Ysoup.CoolTime.pro.yearly",
+  "sub": "6831671582",
+  "before_usd": 8.99
+ },
+ {
+  "app": "Rainbow Craft: Week Planner",
+  "product": "com.devkoan.ScheduleDensityApp.pro.monthly",
+  "sub": "6822331206",
+  "before_usd": 1.99
+ },
+ {
+  "app": "Rainbow Craft: Week Planner",
+  "product": "com.devkoan.ScheduleDensityApp.pro.yearly",
+  "sub": "6822331110",
+  "before_usd": 14.99
+ },
+ {
+  "app": "Rainbow Craft: Week Planner",
+  "product": "com.devkoan.ScheduleDensityApp.plus.yearly",
+  "sub": "6830698410",
+  "before_usd": 2.99
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.plus.monthly",
+  "sub": "6831708556",
+  "before_usd": 2.49
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.plus.weekly",
+  "sub": "6831683213",
+  "before_usd": 0.99
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.plus.yearly",
+  "sub": "6831709974",
+  "before_usd": 7.99
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.pro.monthly",
+  "sub": "6831712529",
+  "before_usd": 3.99
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.pro.weekly",
+  "sub": "6831711182",
+  "before_usd": 1.49
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "product": "com.leeo.TetraTint.pro.yearly",
+  "sub": "6831713913",
+  "before_usd": 11.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.plus.monthly",
+  "sub": "6831678106",
+  "before_usd": 1.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.plus.weekly",
+  "sub": "6831679384",
+  "before_usd": 0.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.plus.yearly",
+  "sub": "6831676018",
+  "before_usd": 5.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.pro.monthly",
+  "sub": "6831673390",
+  "before_usd": 2.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.pro.weekly",
+  "sub": "6831674561",
+  "before_usd": 1.49
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "product": "com.family.FamilyBank.pro.yearly",
+  "sub": "6831671796",
+  "before_usd": 8.99
+ },
+ {
+  "app": "달빛 오락실: 오프라인 파티게임 · 단체게임",
+  "product": "com.example.MoonlitOrder.pro.monthly",
+  "sub": "6831699102",
+  "before_usd": 1.99
+ },
+ {
+  "app": "달빛 오락실: 오프라인 파티게임 · 단체게임",
+  "product": "com.example.MoonlitOrder.pro.weekly",
+  "sub": "6831699862",
+  "before_usd": 0.99
+ },
+ {
+  "app": "달빛 오락실: 오프라인 파티게임 · 단체게임",
+  "product": "com.example.MoonlitOrder.pro.yearly",
+  "sub": "6831682007",
+  "before_usd": 5.99
+ }
+]
