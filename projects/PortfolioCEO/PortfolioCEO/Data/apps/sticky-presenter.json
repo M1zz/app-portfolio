@@ -16,7 +16,7 @@
   "githubRepo": "",
   "localProjectPath": "",
   "minimumOS": "",
-  "name": "StickyPresenter",
+  "name": "발표자 도구",
   "nameEn": "StickyPresenter",
   "nextTasks": [],
   "notes": "[2026-07-05 스토어 동기화로 자동 등록] 키노트와 함께 쓸 수 있는 타이머 입니다. (스토어명: StickyPresenter, 2026-06-11 최신 버전 출시)",
@@ -303,7 +303,7 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-11"
+    "evaluatedAt": "2026-12-12"
   },
   "usStore": {
     "available": true,
