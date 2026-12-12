@@ -1,0 +1,268 @@
+[
+ {
+  "app": "Worry Parking: Anxiety Journal",
+  "bundle": "com.devkoan.worryparking",
+  "product": "com.devkoan.worryparking.pro.lifetime",
+  "iap": "6831683352",
+  "before_usd": 17.99
+ },
+ {
+  "app": "PairCompass: Long Distance",
+  "bundle": "com.devkoan.PairCompass",
+  "product": "com.devkoan.PairCompass.pro",
+  "iap": "6844972360",
+  "before_usd": null
+ },
+ {
+  "app": "인생 맛집 - 맛집 기록 · 식당 리뷰",
+  "bundle": "com.Ysoup.restaurantmap",
+  "product": "com.Ysoup.restaurantmap.pro.lifetime",
+  "iap": "6831693608",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Rainbow of Desire: Time Blocks",
+  "bundle": "com.example.ScheduleDensityApp",
+  "product": "com.example.ScheduleDensityApp.pro",
+  "iap": "6807674874",
+  "before_usd": 16.99
+ },
+ {
+  "app": "Mochimo: Mood Journal Pet",
+  "bundle": "com.leeo.ReboundJournal",
+  "product": "com.leeo.ReboundJournal.pro",
+  "iap": "6816963693",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Buktu Buktu: Walking Map",
+  "bundle": "com.leeo.FootprintDiary",
+  "product": "com.leeo.FootprintDiary.pro",
+  "iap": "6831680998",
+  "before_usd": 35.99
+ },
+ {
+  "app": "StickyPresenter: Speaker Notes",
+  "bundle": "com.leeo.StickyPresenter",
+  "product": "com.leeo.StickyPresenter.mac.pro.lifetime",
+  "iap": "6831740207",
+  "before_usd": 35.99
+ },
+ {
+  "app": "이어생각 - 글쓰기와 아이디어 정리",
+  "bundle": "com.leeo.thinkflow",
+  "product": "com.leeo.thinkflow.pro",
+  "iap": "6831682504",
+  "before_usd": 17.99
+ },
+ {
+  "app": "억울해요 - 우리 집 가정법원 · 가족 놀이",
+  "bundle": "com.family.familycourt",
+  "product": "com.family.familycourt.pro",
+  "iap": "6831680792",
+  "before_usd": 17.99
+ },
+ {
+  "app": "SkyDex: Daily Sky Palette",
+  "bundle": "com.leeo.SkyDex",
+  "product": "com.leeo.SkyDex.pro.lifetime",
+  "iap": "6831682167",
+  "before_usd": 26.99
+ },
+ {
+  "app": "앱 디자인 실습: UI/UX 공부",
+  "bundle": "com.leeo.higgym",
+  "product": "com.leeo.higgym.pro",
+  "iap": "6824943550",
+  "before_usd": 39.99
+ },
+ {
+  "app": "Hantam: Bead & Cross Stitch",
+  "bundle": "com.leeo.PixelMe",
+  "product": "com.pixelme.pro.lifetime",
+  "iap": "6759665103",
+  "before_usd": 44.99
+ },
+ {
+  "app": "LectureQ: Question Notes",
+  "bundle": "com.lectureq.LectureQ",
+  "product": "com.lectureq.LectureQ.pro",
+  "iap": "6831681753",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Goldweek - PTO and Vacation",
+  "bundle": "com.Ysoup.LeaveWise",
+  "product": "com.Ysoup.LeaveWise.pro",
+  "iap": "6759632876",
+  "before_usd": 59.99
+ },
+ {
+  "app": "초견 - 시창 청음 · 계이름 연습",
+  "bundle": "com.devkoan.StaffSinger",
+  "product": "com.devkoan.StaffSinger.pro.lifetime",
+  "iap": "6831681914",
+  "before_usd": 17.99
+ },
+ {
+  "app": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+  "bundle": "com.devkoan.StampCamera",
+  "product": "com.devkoan.StampCamera.pro.lifetime",
+  "iap": "6831664086",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Photosynthesis: Get Your Sun",
+  "bundle": "com.leeo.sunflower",
+  "product": "com.leeo.sunflower.pro.lifetime",
+  "iap": "6831682684",
+  "before_usd": 17.99
+ },
+ {
+  "app": "Clip Keyboard: Paste Snippets",
+  "bundle": "com.Ysoup.TokenMemo",
+  "product": "com.Ysoup.TokenMemo.pro",
+  "iap": "6759489226",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Yeoul: Photo Timeline Journal",
+  "bundle": "com.leeo.yeoul",
+  "product": "com.leeo.yeoul.pro",
+  "iap": "6831715304",
+  "before_usd": 35.99
+ },
+ {
+  "app": "CatchSlide: Lecture Slide Scan",
+  "bundle": "com.leeo.slidesnap",
+  "product": "com.leeo.slidesnap.pro",
+  "iap": "6831702646",
+  "before_usd": 24.99
+ },
+ {
+  "app": "MyFi: Wi-Fi QR",
+  "bundle": "com.leeo.wifisnap",
+  "product": "com.leeo.wifisnap.pro",
+  "iap": "6831683250",
+  "before_usd": 26.99
+ },
+ {
+  "app": "오늘의 주접 - 칭찬 한마디 위젯",
+  "bundle": "com.leeo.JuJob",
+  "product": "com.leeo.JuJob.pro.lifetime",
+  "iap": "6831686997",
+  "before_usd": 17.99
+ },
+ {
+  "app": "Road to Senior Dev: Coding",
+  "bundle": "com.leeo.JuniorDevMistakes",
+  "product": "com.leeo.JuniorDevMistakes.pro.1lifetime",
+  "iap": "6784722220",
+  "before_usd": 19.99
+ },
+ {
+  "app": "Kids Schedule: Daycare Planner",
+  "bundle": "com.devkoan.CalendarSnap",
+  "product": "com.devkoan.CalendarSnap.pro",
+  "iap": "6831681467",
+  "before_usd": 35.99
+ },
+ {
+  "app": "Rereminder: Presentation Timer",
+  "bundle": "com.xa.toki",
+  "product": "com.xa.toki.pro",
+  "iap": "6759591754",
+  "before_usd": 17.99
+ },
+ {
+  "app": "밑줄: 책 속 문장 스크랩 · 독서노트",
+  "bundle": "com.leeo.bookmarkshot",
+  "product": "com.leeo.bookmarkshot.pro.lifetime",
+  "iap": "6831671381",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Burning Parchment: Bedtime",
+  "bundle": "com.burningparchment.app",
+  "product": "com.burningparchment.app.pro",
+  "iap": "6788416973",
+  "before_usd": 29.99
+ },
+ {
+  "app": "Sekki: Photo Food Diary",
+  "bundle": "com.ysoup.RoutineCamera",
+  "product": "com.ysoup.routinecamera.pro.lifetime",
+  "iap": "6824552809",
+  "before_usd": 39.99
+ },
+ {
+  "app": "팔랑북: 키즈 애니메이션 그리기 · 플립북",
+  "bundle": "com.leeo.RotoscopeiPad",
+  "product": "com.leeo.RotoscopeiPad.lifetime",
+  "iap": "6823197434",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Malmun: Speak 6 Languages",
+  "bundle": "com.devkoan.IndonesianSmallTalk",
+  "product": "com.devkoan.IndonesianSmallTalk.pro.lifetime",
+  "iap": "6824535384",
+  "before_usd": 44.99
+ },
+ {
+  "app": "Not My Tempo: Voice Metronome",
+  "bundle": "com.leeo.HandsFreeMetronome",
+  "product": "com.leeo.HandsFreeMetronome.pro.lifetime",
+  "iap": "6788964446",
+  "before_usd": 9.99
+ },
+ {
+  "app": "Geusaie: Pasta Cooking Timer",
+  "bundle": "com.leeo.geusaie",
+  "product": "com.leeo.geusaie.pro.lifetime",
+  "iap": "6831681234",
+  "before_usd": 17.99
+ },
+ {
+  "app": "Dalbit: Sleep Sounds & Noise",
+  "bundle": "com.leeo.LullabyRecipe",
+  "product": "com.leeo.LullabyRecipe.pro.lifetime",
+  "iap": "6837622181",
+  "before_usd": 17.99
+ },
+ {
+  "app": "CoolTime: Spending Cooldown",
+  "bundle": "com.Ysoup.CoolTime",
+  "product": "com.cooltime.pro.lifetime",
+  "iap": "6768549313",
+  "before_usd": 26.99
+ },
+ {
+  "app": "Korea Navi: Subway Routes",
+  "bundle": "com.kora.leeo",
+  "product": "com.kora.leeo.pro",
+  "iap": "6822338515",
+  "before_usd": 9.99
+ },
+ {
+  "app": "TetraTint: Accessible Design",
+  "bundle": "com.leeo.TetraTint",
+  "product": "com.leeo.TetraTint.pro",
+  "iap": "6831682854",
+  "before_usd": 35.99
+ },
+ {
+  "app": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+  "bundle": "com.family.FamilyBank",
+  "product": "com.family.FamilyBank.pro",
+  "iap": "6831671339",
+  "before_usd": 26.99
+ },
+ {
+  "app": "달빛 오락실: 오프라인 파티게임 · 단체게임",
+  "bundle": "com.example.MoonlitOrder",
+  "product": "com.example.MoonlitOrder.pro",
+  "iap": "6831681798",
+  "before_usd": 17.99
+ }
+]
