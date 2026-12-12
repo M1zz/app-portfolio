@@ -1,0 +1,12 @@
+{
+  "source": "../2026-12-09-goldweek-sale-video-en/goldweek-sale-en.mp4",
+  "crop": [194, 352, 690, 1500],
+  "bg": ["#F7B32B", "#E8890C"],
+  "accent": "#E07B00",
+  "cuts": [
+    {"from": 5.2, "to": 8.0, "caption": "*2 PTO days → 5 days off*"},
+    {"from": 9.8, "to": 11.5, "caption": "One tap *adds it to your plan*"},
+    {"from": 13.4, "to": 19.0, "caption": "Looking for you if you want *longer breaks* on *less PTO*"}
+  ],
+  "end": {"source": "../2026-12-09-goldweek-sale-video-en/goldweek-sale-en.mp4", "from": 21.5, "to": 25.1}
+}
