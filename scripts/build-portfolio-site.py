@@ -44,6 +44,16 @@ def load_apps():
     return apps
 
 
+def retired(app):
+    """폐기(lifecycle.stage 0) 또는 은퇴(status abandoned) 앱 — 스토어에 남아 있어도 노출하지 않는다."""
+    return app.get("status") == "abandoned" or (app.get("lifecycle") or {}).get("stage") == 0
+
+
+def is_live(app):
+    """지금 앱스토어에서 팔고 있는 앱."""
+    return bool((app.get("_store") or {}).get("url")) and not retired(app)
+
+
 def extract_appstore_id(app):
     if app.get("appStoreId"):
         return str(app["appStoreId"])
@@ -158,7 +168,9 @@ def enrich(apps, fetch=True):
                     cache[app_id] = fresh
                     print(f"  ✓ {app.get('name')} ({app_id})")
                 else:
-                    print(f"  · {app.get('name')} ({app_id}) — 앱스토어 미발견")
+                    store = None
+                    cache.pop(app_id, None)
+                    print(f"  · {app.get('name')} ({app_id}) — 앱스토어 미발견 (목록에서 뺌)")
             except (urllib.error.URLError, TimeoutError) as e:
                 print(f"  ! {app.get('name')} ({app_id}) — fetch 실패: {e} (캐시 사용)")
         app["_store"] = store
@@ -765,15 +777,10 @@ def render(apps, content=None, content_en=None, problem_map=None):
     groups_en = content_en.get("groups", [])
     by_slug = {a["_slug"]: a for a in apps}
 
-    released = [
-        a for a in apps
-        if (a.get("_store") or {}).get("url")
-        and (a.get("lifecycle") or {}).get("stage") != 0
-    ]
+    released = [a for a in apps if is_live(a)]
 
     def showable(app):
-        # 폐기(lifecycle.stage 0) 앱은 쇼케이스에서 제외 — 스토어에 남아 있어도 노출하지 않는다
-        if (app.get("lifecycle") or {}).get("stage") == 0:
+        if retired(app):
             return False
         # 스토어에 있거나, 큐레이션 카피가 있는 앱(예: 준비 중인 개발자 도구)만 노출
         return bool((app.get("_store") or {}).get("url")) or bool(
@@ -1270,11 +1277,7 @@ APPS_END = "<!-- APPS:END -->"
 
 
 def render_readme_section(apps):
-    released = [
-        a for a in apps
-        if (a.get("_store") or {}).get("url")
-        and (a.get("lifecycle") or {}).get("stage") != 0
-    ]
+    released = [a for a in apps if is_live(a)]
     released.sort(
         key=lambda a: (
             -(((a.get("_store") or {}).get("ratingCount")) or 0),
@@ -1348,10 +1351,7 @@ def main():
     html = render(apps, content, content_en, problem_map)
     OUT_FILE.write_text(html, encoding="utf-8")
     update_readme(apps)
-    released = sum(
-        1 for a in apps
-        if (a.get("_store") or {}).get("url") and (a.get("lifecycle") or {}).get("stage") != 0
-    )
+    released = sum(1 for a in apps if is_live(a))
     print(f"✅ 생성 완료: {OUT_FILE.relative_to(ROOT)} (출시 {released} / 전체 {len(apps)})")
 
 
