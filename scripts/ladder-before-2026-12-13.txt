@@ -1,0 +1,88 @@
+  Worry Parking: Anxiety Journ com.devkoan.worryparking.pro.graduate          $11.99 → $6.99
+  PairCompass: Long Distance   com.devkoan.PairCompass.gift.pro               $None → $9.99
+  인생 맛집 - 맛집 기록 · 식당 리뷰        com.Ysoup.restaurantmap.plus.lifetime          $17.99 → $4.99
+  인생 맛집 - 맛집 기록 · 식당 리뷰        com.Ysoup.restaurantmap.pro.upgrade            $11.99 → $4.99
+  인생 맛집 - 맛집 기록 · 식당 리뷰        com.Ysoup.restaurantmap.pro.graduate           $17.99 → $6.99
+  Rainbow of Desire: Time Bloc com.example.ScheduleDensityApp.plus            $None → $4.99
+  Rainbow of Desire: Time Bloc com.example.ScheduleDensityApp.pro.upgrade     $None → $4.99
+  Rainbow of Desire: Time Bloc com.example.ScheduleDensityApp.gift.plus       $8.99 → $4.99
+  Rainbow of Desire: Time Bloc com.example.ScheduleDensityApp.pro.graduate    $None → $6.99
+  Rainbow of Desire: Time Bloc com.example.ScheduleDensityApp.gift.pro        $39.99 → $9.99
+  DontGoMart: Store Closed Day com.leeo.DontGoMart.plus.lifetime              $17.99 → $4.99
+  DontGoMart: Store Closed Day com.leeo.DontGoMart.pro.graduate               $17.99 → $6.99
+  DontGoMart: Store Closed Day com.leeo.DontGoMart.pro.upgrade                $11.99 → $4.99
+  Buktu Buktu: Walking Map     com.leeo.FootprintDiary.plus                   $23.99 → $4.99
+  Buktu Buktu: Walking Map     com.leeo.FootprintDiary.pro.graduate           $23.99 → $6.99
+  Buktu Buktu: Walking Map     com.leeo.FootprintDiary.pro.upgrade            $14.99 → $4.99
+  StickyPresenter: Speaker Not com.leeo.StickyPresenter.mac.plus.lifetime     $23.99 → $4.99
+  StickyPresenter: Speaker Not com.leeo.StickyPresenter.mac.pro.graduate      $23.99 → $6.99
+  StickyPresenter: Speaker Not com.leeo.StickyPresenter.mac.pro.upgrade       $14.99 → $4.99
+  이어생각 - 글쓰기와 아이디어 정리          com.leeo.thinkflow.pro.graduate                $11.99 → $6.99
+  억울해요 - 우리 집 가정법원 · 가족 놀이     com.family.familycourt.pro.graduate            $11.99 → $6.99
+  SkyDex: Daily Sky Palette    com.leeo.SkyDex.plus.lifetime                  $17.99 → $4.99
+  SkyDex: Daily Sky Palette    com.leeo.SkyDex.pro.graduate                   $17.99 → $6.99
+  SkyDex: Daily Sky Palette    com.leeo.SkyDex.pro.upgrade                    $11.99 → $4.99
+  Hantam: Bead & Cross Stitch  com.leeo.PixelMe.plus.lifetime                 $29.99 → $4.99
+  Hantam: Bead & Cross Stitch  com.leeo.PixelMe.pro.graduate                  $29.99 → $6.99
+  Hantam: Bead & Cross Stitch  com.leeo.PixelMe.pro.upgrade                   $19.99 → $4.99
+  LectureQ: Question Notes     com.lectureq.LectureQ.plus                     $17.99 → $4.99
+  LectureQ: Question Notes     com.lectureq.LectureQ.pro.graduate             $17.99 → $6.99
+  LectureQ: Question Notes     com.lectureq.LectureQ.pro.upgrade              $11.99 → $4.99
+  Goldweek - PTO and Vacation  com.Ysoup.LeaveWise.gift.plus                  $29.99 → $4.99
+  Goldweek - PTO and Vacation  com.Ysoup.LeaveWise.gift.pro                   $59.99 → $9.99
+  Goldweek - PTO and Vacation  com.Ysoup.LeaveWise.plus                       $5.99 → 할인 $5.99 를 2026-12-14 까지, 그 뒤 $4.99
+  Goldweek - PTO and Vacation  com.Ysoup.LeaveWise.pro.graduate               $41.99 → $6.99
+  Goldweek - PTO and Vacation  com.Ysoup.LeaveWise.pro.upgrade                $34.99 → $4.99
+  초견 - 시창 청음 · 계이름 연습          com.devkoan.StaffSinger.pro.graduate           $11.99 → $6.99
+  펀칭: 움직이는 스티커 카메라 · 움짤 만들기    com.devkoan.StampCamera.pro.upgrade            $11.99 → $4.99
+  펀칭: 움직이는 스티커 카메라 · 움짤 만들기    com.devkoan.StampCamera.plus.lifetime          $17.99 → $4.99
+  펀칭: 움직이는 스티커 카메라 · 움짤 만들기    com.devkoan.StampCamera.pro.graduate           $17.99 → $6.99
+  Photosynthesis: Get Your Sun com.leeo.sunflower.gift.pro                    $17.99 → $9.99
+  Photosynthesis: Get Your Sun com.leeo.sunflower.pro.graduate                $11.99 → $6.99
+  Clip Keyboard: Paste Snippet com.Ysoup.TokenMemo.gift.plus                  $14.99 → $4.99
+  Clip Keyboard: Paste Snippet com.Ysoup.TokenMemo.gift.pro                   $26.99 → $9.99
+  Clip Keyboard: Paste Snippet com.Ysoup.TokenMemo.pro.upgrade                $12.99 → $4.99
+  Clip Keyboard: Paste Snippet com.Ysoup.TokenMemo.pro.graduate               $18.99 → $6.99
+  Clip Keyboard: Paste Snippet com.Ysoup.TokenMemo.slots5                     $14.99 → $4.99
+  Yeoul: Photo Timeline Journa com.leeo.yeoul.pro.upgrade                     $14.99 → $4.99
+  Yeoul: Photo Timeline Journa com.leeo.yeoul.plus                            $23.99 → $4.99
+  Yeoul: Photo Timeline Journa com.leeo.yeoul.pro.graduate                    $23.99 → $6.99
+  MyFi: Wi-Fi QR               com.leeo.wifisnap.plus                         $3.59 → 할인 $3.59 를 2026-12-14 까지, 그 뒤 $4.99
+  MyFi: Wi-Fi QR               com.leeo.wifisnap.pro.graduate                 $17.99 → $6.99
+  MyFi: Wi-Fi QR               com.leeo.wifisnap.pro.upgrade                  $11.99 → $4.99
+  오늘의 주접 - 칭찬 한마디 위젯           com.leeo.JuJob.pro.graduate                    $11.99 → $6.99
+  Kids Schedule: Daycare Plann com.devkoan.CalendarSnap.plus                  $23.99 → $4.99
+  Kids Schedule: Daycare Plann com.devkoan.CalendarSnap.pro.graduate          $23.99 → $6.99
+  Kids Schedule: Daycare Plann com.devkoan.CalendarSnap.pro.upgrade           $14.99 → $4.99
+  Rereminder: Presentation Tim com.xa.toki.pro.upgrade                        $8.99 → $4.99
+  Rereminder: Presentation Tim com.xa.toki.gift.pro                           $17.99 → $9.99
+  Rereminder: Presentation Tim com.xa.toki.gift.plus                          $8.99 → $4.99
+  Rereminder: Presentation Tim com.xa.toki.pro.graduate                       $12.99 → $6.99
+  밑줄: 책 속 문장 스크랩 · 독서노트        com.leeo.bookmarkshot.plus.lifetime            $3.59 → 할인 $3.59 를 2026-12-14 까지, 그 뒤 $4.99
+  밑줄: 책 속 문장 스크랩 · 독서노트        com.leeo.bookmarkshot.pro.graduate             $17.99 → $6.99
+  밑줄: 책 속 문장 스크랩 · 독서노트        com.leeo.bookmarkshot.pro.upgrade              $11.99 → $4.99
+  Burning Parchment: Bedtime   com.burningparchment.app.gift.plus             $12.99 → $4.99
+  Burning Parchment: Bedtime   com.burningparchment.app.gift.pro              $29.99 → $9.99
+  Burning Parchment: Bedtime   com.burningparchment.app.plus                  $12.99 → $4.99
+  Sekki: Photo Food Diary      com.ysoup.routinecamera.gift.pro               $39.99 → $9.99
+  Sekki: Photo Food Diary      com.ysoup.routinecamera.plus.lifetime          $19.99 → $4.99
+  Malmun: Speak 6 Languages    com.devkoan.IndonesianSmallTalk.plus.lifetime  $29.99 → $4.99
+  Malmun: Speak 6 Languages    com.devkoan.IndonesianSmallTalk.pro.upgrade    $19.99 → $4.99
+  Malmun: Speak 6 Languages    com.devkoan.IndonesianSmallTalk.pro.graduate   $29.99 → $6.99
+  Geusaie: Pasta Cooking Timer com.leeo.geusaie.pro.graduate                  $11.99 → $6.99
+  CoolTime: Spending Cooldown  com.Ysoup.CoolTime.plus.lifetime               $17.99 → $4.99
+  CoolTime: Spending Cooldown  com.Ysoup.CoolTime.pro.graduate                $17.99 → $6.99
+  CoolTime: Spending Cooldown  com.Ysoup.CoolTime.pro.upgrade                 $11.99 → $4.99
+  Rainbow Craft: Week Planner  com.devkoan.ScheduleDensityApp.plus            $8.99 → $4.99
+  Rainbow Craft: Week Planner  com.devkoan.ScheduleDensityApp.pro.graduate    $12.99 → $6.99
+  Rainbow Craft: Week Planner  com.devkoan.ScheduleDensityApp.pro.upgrade     $8.99 → $4.99
+  TetraTint: Accessible Design com.leeo.TetraTint.plus                        $23.99 → $4.99
+  TetraTint: Accessible Design com.leeo.TetraTint.pro.graduate                $23.99 → $6.99
+  TetraTint: Accessible Design com.leeo.TetraTint.pro.upgrade                 $14.99 → $4.99
+  쑥쑥용돈: 어린이 용돈 관리 · 경제 교육      com.family.FamilyBank.pro.upgrade              $11.99 → $4.99
+  쑥쑥용돈: 어린이 용돈 관리 · 경제 교육      com.family.FamilyBank.plus                     $3.59 → 할인 $3.59 를 2026-12-14 까지, 그 뒤 $4.99
+  쑥쑥용돈: 어린이 용돈 관리 · 경제 교육      com.family.FamilyBank.pro.graduate             $17.99 → $6.99
+  달빛 오락실: 오프라인 파티게임 · 단체게임     com.example.MoonlitOrder.pro.graduate          $11.99 → $6.99
+보기만 했다. 바꾸려면 --apply
+
+[exited with code 0]

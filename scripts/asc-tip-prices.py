@@ -5,7 +5,7 @@
   python3 scripts/asc-tip-prices.py --apply    # 바꾸기
 
 미국을 기준 나라로 두고 달러 가격 하나만 정한다 — 한국 등 다른 나라는 Apple 환산값을 따른다.
-'큰 응원'(tip.large)은 사용자 결정(2026-12-02)으로 그대로 둔다.
+팁은 팁답게 작게: $0.99 · $2.99 · $5.99 (사용자 결정 2026-12-13, 평생 Pro 가 $9.99 가 된 뒤).
 """
 import importlib.util
 import json
@@ -17,8 +17,8 @@ _s = importlib.util.spec_from_file_location("ascp", os.path.join(ROOT, "scripts"
 ascp = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(ascp)
 
-NEW = {"tip.small": 2.99, "tip.medium": 7.99,
-       "tip.coffee": 2.99, "tip.cake": 7.99}  # 돈꼬마트는 커피 · 케이크 · 식사 이름을 쓴다
+NEW = {"tip.small": 0.99, "tip.medium": 2.99, "tip.large": 5.99,
+       "tip.coffee": 0.99, "tip.cake": 2.99, "tip.meal": 5.99}  # 돈꼬마트는 커피 · 케이크 · 식사 이름을 쓴다
 
 
 def main():
