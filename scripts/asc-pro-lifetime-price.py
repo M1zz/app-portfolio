@@ -7,6 +7,9 @@ ROOT = os.path.expanduser("~/Documents/workspace/Web/app-portfolio")
 _s = importlib.util.spec_from_file_location("ascp", os.path.join(ROOT, "scripts", "asc-products.py"))
 ascp = importlib.util.module_from_spec(_s); _s.loader.exec_module(ascp)
 SKIP = {"com.devkoan.FireTracker", "com.leeo.slidesnap"}
+# 앱마다 따로 값을 정한 앱 — asc-app-prices.py 가 맡는다(2026-12-14).
+SKIP |= {"com.leeo.HandsFreeMetronome", "com.leeo.geusaie", "com.leeo.RotoscopeiPad", "com.burningparchment.app", "com.leeo.wifisnap",
+         "com.Ysoup.restaurantmap", "com.kora.leeo", "com.family.familycourt", "com.leeo.DontGoMart"}
 PAT = re.compile(r"(\.pro(\.1?lifetime)?|\.lifetime)$")
 USD = 9.99
 def usa_now(asc, iap_id):

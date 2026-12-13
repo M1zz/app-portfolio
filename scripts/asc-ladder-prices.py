@@ -10,6 +10,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _s = importlib.util.spec_from_file_location("ascp", os.path.join(ROOT, "scripts", "asc-products.py"))
 ascp = importlib.util.module_from_spec(_s); _s.loader.exec_module(ascp)
 SKIP = {"com.devkoan.FireTracker", "com.leeo.slidesnap"}
+# 앱마다 따로 값을 정한 앱 — asc-app-prices.py 가 맡는다(2026-12-14).
+SKIP |= {"com.leeo.HandsFreeMetronome", "com.leeo.geusaie", "com.leeo.RotoscopeiPad", "com.burningparchment.app", "com.leeo.wifisnap",
+         "com.Ysoup.restaurantmap", "com.kora.leeo", "com.family.familycourt", "com.leeo.DontGoMart"}
 RULES = [(r"\.pro\.upgrade$", 4.99), (r"\.pro\.graduate$", 6.99), (r"\.gift\.pro$", 9.99), (r"\.gift\.plus$", 4.99),
          (r"\.plus(\.lifetime)?$", 4.99), (r"^com\.Ysoup\.TokenMemo\.slots5$", 4.99)]
 
