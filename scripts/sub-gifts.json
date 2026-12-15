@@ -1,0 +1,742 @@
+{
+  "com.Ysoup.CoolTime": [
+    {
+      "grantsProductID": "com.Ysoup.CoolTime.plus.monthly",
+      "productID": "com.Ysoup.CoolTime.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.CoolTime.plus.yearly",
+      "productID": "com.Ysoup.CoolTime.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.CoolTime.pro.monthly",
+      "productID": "com.Ysoup.CoolTime.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.Ysoup.CoolTime.pro.yearly",
+      "productID": "com.Ysoup.CoolTime.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.Ysoup.LeaveWise": [
+    {
+      "grantsProductID": "com.Ysoup.LeaveWise.plus.annual",
+      "productID": "com.Ysoup.LeaveWise.gift.plus.annual",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.LeaveWise.plus.monthly",
+      "productID": "com.Ysoup.LeaveWise.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.LeaveWise.pro.monthly",
+      "productID": "com.Ysoup.LeaveWise.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.Ysoup.LeaveWise.pro.yearly",
+      "productID": "com.Ysoup.LeaveWise.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.Ysoup.TokenMemo": [
+    {
+      "grantsProductID": "com.Ysoup.TokenMemo.plus.monthly",
+      "productID": "com.Ysoup.TokenMemo.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.TokenMemo.plus.yearly",
+      "productID": "com.Ysoup.TokenMemo.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.TokenMemo.pro.monthly",
+      "productID": "com.Ysoup.TokenMemo.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.Ysoup.TokenMemo.pro.yearly",
+      "productID": "com.Ysoup.TokenMemo.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.Ysoup.restaurantmap": [
+    {
+      "grantsProductID": "com.Ysoup.restaurantmap.plus.monthly",
+      "productID": "com.Ysoup.restaurantmap.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.restaurantmap.plus.yearly",
+      "productID": "com.Ysoup.restaurantmap.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.Ysoup.restaurantmap.pro.monthly",
+      "productID": "com.Ysoup.restaurantmap.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.Ysoup.restaurantmap.pro.yearly",
+      "productID": "com.Ysoup.restaurantmap.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.burningparchment.app": [
+    {
+      "grantsProductID": "com.burningparchment.app.plus.yearly",
+      "productID": "com.burningparchment.app.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.burningparchment.app.pro.yearly",
+      "productID": "com.burningparchment.app.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.CalendarSnap": [
+    {
+      "grantsProductID": "com.devkoan.CalendarSnap.plus.monthly",
+      "productID": "com.devkoan.CalendarSnap.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.CalendarSnap.plus.yearly",
+      "productID": "com.devkoan.CalendarSnap.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.CalendarSnap.pro.monthly",
+      "productID": "com.devkoan.CalendarSnap.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.CalendarSnap.pro.yearly",
+      "productID": "com.devkoan.CalendarSnap.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.FireTracker": [
+    {
+      "grantsProductID": "com.devkoan.FireTracker.plus.monthly",
+      "productID": "com.devkoan.FireTracker.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.FireTracker.plus.yearly",
+      "productID": "com.devkoan.FireTracker.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.FireTracker.pro.monthly",
+      "productID": "com.devkoan.FireTracker.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.FireTracker.pro.yearly",
+      "productID": "com.devkoan.FireTracker.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.IndonesianSmallTalk": [
+    {
+      "grantsProductID": "com.devkoan.IndonesianSmallTalk.plus.monthly",
+      "productID": "com.devkoan.IndonesianSmallTalk.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.IndonesianSmallTalk.plus.yearly",
+      "productID": "com.devkoan.IndonesianSmallTalk.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.IndonesianSmallTalk.pro.monthly",
+      "productID": "com.devkoan.IndonesianSmallTalk.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.IndonesianSmallTalk.pro.yearly",
+      "productID": "com.devkoan.IndonesianSmallTalk.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.PairCompass": [
+    {
+      "grantsProductID": "com.devkoan.PairCompass.pro.yearly",
+      "productID": "com.devkoan.PairCompass.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.ScheduleDensityApp": [
+    {
+      "grantsProductID": "com.devkoan.ScheduleDensityApp.plus.yearly",
+      "productID": "com.devkoan.ScheduleDensityApp.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.ScheduleDensityApp.pro.monthly",
+      "productID": "com.devkoan.ScheduleDensityApp.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.ScheduleDensityApp.pro.yearly",
+      "productID": "com.devkoan.ScheduleDensityApp.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.StaffSinger": [
+    {
+      "grantsProductID": "com.devkoan.StaffSinger.pro.monthly",
+      "productID": "com.devkoan.StaffSinger.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.StaffSinger.pro.yearly",
+      "productID": "com.devkoan.StaffSinger.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.StampCamera": [
+    {
+      "grantsProductID": "com.devkoan.StampCamera.plus.monthly",
+      "productID": "com.devkoan.StampCamera.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.StampCamera.plus.yearly",
+      "productID": "com.devkoan.StampCamera.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.devkoan.StampCamera.pro.monthly",
+      "productID": "com.devkoan.StampCamera.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.StampCamera.pro.yearly",
+      "productID": "com.devkoan.StampCamera.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.devkoan.worryparking": [
+    {
+      "grantsProductID": "com.devkoan.worryparking.pro.monthly",
+      "productID": "com.devkoan.worryparking.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.devkoan.worryparking.pro.yearly",
+      "productID": "com.devkoan.worryparking.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.example.MoonlitOrder": [
+    {
+      "grantsProductID": "com.example.MoonlitOrder.pro.monthly",
+      "productID": "com.example.MoonlitOrder.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.example.MoonlitOrder.pro.yearly",
+      "productID": "com.example.MoonlitOrder.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.example.ScheduleDensityApp": [
+    {
+      "grantsProductID": "com.example.ScheduleDensityApp.plus.annual",
+      "productID": "com.example.ScheduleDensityApp.gift.plus.annual",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.example.ScheduleDensityApp.pro.annual",
+      "productID": "com.example.ScheduleDensityApp.gift.pro.annual",
+      "term": "year",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.example.ScheduleDensityApp.pro.monthly",
+      "productID": "com.example.ScheduleDensityApp.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    }
+  ],
+  "com.lectureq.LectureQ": [
+    {
+      "grantsProductID": "com.lectureq.LectureQ.plus.monthly",
+      "productID": "com.lectureq.LectureQ.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.lectureq.LectureQ.plus.yearly",
+      "productID": "com.lectureq.LectureQ.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.lectureq.LectureQ.pro.monthly",
+      "productID": "com.lectureq.LectureQ.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.lectureq.LectureQ.pro.yearly",
+      "productID": "com.lectureq.LectureQ.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.FootprintDiary": [
+    {
+      "grantsProductID": "com.leeo.FootprintDiary.plus.monthly",
+      "productID": "com.leeo.FootprintDiary.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.FootprintDiary.plus.yearly",
+      "productID": "com.leeo.FootprintDiary.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.FootprintDiary.pro.monthly",
+      "productID": "com.leeo.FootprintDiary.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.FootprintDiary.pro.yearly",
+      "productID": "com.leeo.FootprintDiary.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.HandsFreeMetronome": [
+    {
+      "grantsProductID": "com.leeo.HandsFreeMetronome.pro.yearly",
+      "productID": "com.leeo.HandsFreeMetronome.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.JuJob": [
+    {
+      "grantsProductID": "com.leeo.JuJob.pro.monthly",
+      "productID": "com.leeo.JuJob.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.JuJob.pro.yearly",
+      "productID": "com.leeo.JuJob.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.JuniorDevMistakes": [
+    {
+      "grantsProductID": "com.leeo.JuniorDevMistakes.pro.1monthly",
+      "productID": "com.leeo.JuniorDevMistakes.gift.pro.1monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.JuniorDevMistakes.pro.1yearly",
+      "productID": "com.leeo.JuniorDevMistakes.gift.pro.1yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.LullabyRecipe": [
+    {
+      "grantsProductID": "com.leeo.LullabyRecipe.pro.yearly",
+      "productID": "com.leeo.LullabyRecipe.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "month",
+      "productID": "com.leeo.LullabyRecipe.gift.month",
+      "term": "month",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.PixelMe": [
+    {
+      "grantsProductID": "com.hantam.pro.monthly",
+      "productID": "com.leeo.PixelMe.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.hantam.pro.yearly",
+      "productID": "com.leeo.PixelMe.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.PixelMe.plus.monthly",
+      "productID": "com.leeo.PixelMe.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.PixelMe.plus.yearly",
+      "productID": "com.leeo.PixelMe.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    }
+  ],
+  "com.leeo.ReboundJournal": [
+    {
+      "grantsProductID": "com.leeo.ReboundJournal.pro.monthly",
+      "productID": "com.leeo.ReboundJournal.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.ReboundJournal.pro.yearly",
+      "productID": "com.leeo.ReboundJournal.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.SkyDex": [
+    {
+      "grantsProductID": "com.leeo.SkyDex.plus.monthly",
+      "productID": "com.leeo.SkyDex.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.SkyDex.plus.yearly",
+      "productID": "com.leeo.SkyDex.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.SkyDex.pro.monthly",
+      "productID": "com.leeo.SkyDex.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.SkyDex.pro.yearly",
+      "productID": "com.leeo.SkyDex.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.StickyPresenter": [
+    {
+      "grantsProductID": "com.leeo.StickyPresenter.mac.plus.monthly",
+      "productID": "com.leeo.StickyPresenter.gift.mac.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.StickyPresenter.mac.plus.yearly",
+      "productID": "com.leeo.StickyPresenter.gift.mac.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.StickyPresenter.mac.pro.monthly",
+      "productID": "com.leeo.StickyPresenter.gift.mac.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.StickyPresenter.mac.pro.yearly",
+      "productID": "com.leeo.StickyPresenter.gift.mac.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.TetraTint": [
+    {
+      "grantsProductID": "com.leeo.TetraTint.plus.monthly",
+      "productID": "com.leeo.TetraTint.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.TetraTint.plus.yearly",
+      "productID": "com.leeo.TetraTint.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.TetraTint.pro.monthly",
+      "productID": "com.leeo.TetraTint.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.TetraTint.pro.yearly",
+      "productID": "com.leeo.TetraTint.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.bookmarkshot": [
+    {
+      "grantsProductID": "com.leeo.bookmarkshot.plus.monthly",
+      "productID": "com.leeo.bookmarkshot.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.bookmarkshot.plus.yearly",
+      "productID": "com.leeo.bookmarkshot.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.bookmarkshot.pro.monthly",
+      "productID": "com.leeo.bookmarkshot.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.bookmarkshot.pro.yearly",
+      "productID": "com.leeo.bookmarkshot.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.geusaie": [
+    {
+      "grantsProductID": "com.leeo.geusaie.pro.monthly",
+      "productID": "com.leeo.geusaie.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.geusaie.pro.yearly",
+      "productID": "com.leeo.geusaie.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.higgym": [
+    {
+      "grantsProductID": "com.leeo.higgym.pro.monthly",
+      "productID": "com.leeo.higgym.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.jomul": [
+    {
+      "grantsProductID": "com.leeo.jomul.monthly",
+      "productID": "com.leeo.jomul.gift.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.jomul.yearly",
+      "productID": "com.leeo.jomul.gift.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.slidesnap": [
+    {
+      "grantsProductID": "com.leeo.slidesnap.plus.monthly",
+      "productID": "com.leeo.slidesnap.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.slidesnap.plus.yearly",
+      "productID": "com.leeo.slidesnap.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.slidesnap.pro.monthly",
+      "productID": "com.leeo.slidesnap.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.slidesnap.pro.yearly",
+      "productID": "com.leeo.slidesnap.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.sunflower": [
+    {
+      "grantsProductID": "com.leeo.sunflower.pro.monthly",
+      "productID": "com.leeo.sunflower.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.sunflower.pro.yearly",
+      "productID": "com.leeo.sunflower.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.thinkflow": [
+    {
+      "grantsProductID": "com.leeo.thinkflow.pro.monthly",
+      "productID": "com.leeo.thinkflow.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.thinkflow.pro.yearly",
+      "productID": "com.leeo.thinkflow.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.wifisnap": [
+    {
+      "grantsProductID": "com.leeo.wifisnap.plus.monthly",
+      "productID": "com.leeo.wifisnap.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.wifisnap.plus.yearly",
+      "productID": "com.leeo.wifisnap.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.wifisnap.pro.monthly",
+      "productID": "com.leeo.wifisnap.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.wifisnap.pro.yearly",
+      "productID": "com.leeo.wifisnap.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.leeo.yeoul": [
+    {
+      "grantsProductID": "com.leeo.yeoul.plus.monthly",
+      "productID": "com.leeo.yeoul.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.yeoul.plus.yearly",
+      "productID": "com.leeo.yeoul.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.leeo.yeoul.pro.monthly",
+      "productID": "com.leeo.yeoul.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.yeoul.pro.yearly",
+      "productID": "com.leeo.yeoul.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.xa.toki": [
+    {
+      "grantsProductID": "com.xa.toki.plus.yearly",
+      "productID": "com.xa.toki.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.xa.toki.pro.yearly",
+      "productID": "com.xa.toki.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.ysoup.RoutineCamera": [
+    {
+      "grantsProductID": "com.ysoup.routinecamera.plus.monthly",
+      "productID": "com.ysoup.routinecamera.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.ysoup.routinecamera.plus.yearly",
+      "productID": "com.ysoup.routinecamera.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.ysoup.routinecamera.pro.monthly",
+      "productID": "com.ysoup.routinecamera.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.ysoup.routinecamera.pro.yearly",
+      "productID": "com.ysoup.routinecamera.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ]
+}
