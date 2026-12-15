@@ -47,7 +47,10 @@ PRO = {
     "com.example.ScheduleDensityApp": 14.99,  # 투두메이트 평생 $14.99~29.99, Structured 평생 $99.99
 }
 # 상품마다 직접 정한 값. 장표스냅: Plus $14.99 + 올리기 $9.99 = Pro $24.99 (이미 산 사람이 낸 값 그대로).
-EXACT = {"com.leeo.slidesnap.pro": 24.99, "com.leeo.slidesnap.pro.upgrade": 9.99, "com.leeo.slidesnap.gift.pro": 24.99}
+EXACT = {"com.leeo.slidesnap.pro": 24.99, "com.leeo.slidesnap.pro.upgrade": 9.99, "com.leeo.slidesnap.gift.pro": 24.99,
+         # 토키: Plus(Remember) $4.99 · Pro $6.99 (사용자 결정 2026-12-15). 올리기 = Pro − Plus, 졸업은 6.99 사다리.
+         "com.xa.toki.remember": 4.99, "com.xa.toki.gift.plus": 4.99, "com.xa.toki.pro": 6.99, "com.xa.toki.gift.pro": 6.99,
+         "com.xa.toki.pro.upgrade": 1.99, "com.xa.toki.pro.graduate": 4.99}
 
 
 def target(bundle, pid):
