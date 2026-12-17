@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 APPS_DIR = ROOT / "projects/PortfolioCEO/PortfolioCEO/Data/apps"
 OUT_DIR = ROOT / "docs"
 OUT_FILE = OUT_DIR / "index.html"
+POSTS_FILE = ROOT / "scripts" / "from-posts.json"
 CACHE_FILE = ROOT / "scripts" / ".appstore-cache.json"
 CONTENT_FILE = ROOT / "scripts" / "showcase-content.json"
 CONTENT_EN_FILE = ROOT / "scripts" / "showcase-content.en.json"
@@ -769,6 +770,30 @@ GRAPH_JS = r"""
 """
 
 
+def render_from_posts(by_slug, copy_map, copy_map_en):
+    """프로필 링크로 온 사람이 글에서 본 앱을 맨 위에서 바로 찾게 한다. 순서는 scripts/from-posts.json (새 글이 앞)."""
+    if not POSTS_FILE.exists():
+        return ""
+    items = []
+    for slug in json.loads(POSTS_FILE.read_text(encoding="utf-8")):
+        app = by_slug.get(slug)
+        if not app:
+            print(f"   ⚠️ from-posts.json 의 {slug} 을(를) 찾지 못함")
+            continue
+        store = app.get("_store") or {}
+        name = app.get("name") or slug
+        items.append(
+            f'<a class="fp" href="#app-{slug}"><img src="{escape(store.get("icon") or "")}" alt="" width="52" height="52">'
+            f'<span><b>{bi(name, app.get("nameEn") or name)}</b>'
+            f'<small>{bi((copy_map.get(slug) or {}).get("tagline", ""), (copy_map_en.get(slug) or {}).get("tagline"))}</small></span></a>'
+        )
+    return f"""
+    <section class="from-posts" id="posts">
+      <h2>{bi("글에서 보신 앱", "From my posts")}</h2>
+      <div class="fp-list">{"".join(items)}</div>
+    </section>"""
+
+
 def render(apps, content=None, content_en=None, problem_map=None):
     content = content or {"groups": [], "apps": {}}
     content_en = content_en or {"groups": [], "apps": {}}
@@ -971,6 +996,17 @@ try {{
   .hero p {{ color: var(--muted); margin-top: 10px; font-size: 1.02rem; }}
 
   main {{ padding: 18px 0 90px; }}
+
+  /* 글에서 보신 앱 */
+  .from-posts {{ margin: 8px 0 28px; }}
+  .from-posts h2 {{ font-size: 1.25rem; font-weight: 800; margin-bottom: 12px; }}
+  .fp-list {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }}
+  .fp {{ display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; }}
+  .fp:hover {{ border-color: var(--accent); }}
+  .fp img {{ border-radius: 12px; flex-shrink: 0; }}
+  .fp span {{ min-width: 0; }}
+  .fp b, .fp small {{ display: block; line-height: 1.35; }}
+  .fp small {{ color: var(--muted); font-size: .84rem; margin-top: 2px; }}
 
   /* 문제 목차 */
   .toc {{
@@ -1204,6 +1240,7 @@ try {{
 
   <main>
     <div class="wrap">
+      {render_from_posts(by_slug, copy_map, copy_map_en)}
       {toc_html}
       {sections_html}
     </div>
@@ -1259,6 +1296,7 @@ try {{
     for (var i = 0; i < links.length; i++) {{
       try {{
         var u = new URL(links[i].href);
+        u.pathname = '/app/' + u.pathname.split('/').pop();   // 나라를 빼면 보는 사람의 스토어로 열린다
         u.searchParams.set('pt', '121139664');
         u.searchParams.set('ct', ct);
         links[i].href = u.toString();
