@@ -841,14 +841,14 @@
   },
   "6794597095": {
     "trackName": "질문노트 - 수업 필기와 복습 · 시험공부",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/64/ba/e164baba-c90a-6f58-9cd1-c2e3a3cb64cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/52/49/57524936-5610-1355-57ab-f58f53a3c0c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0,
     "ratingCount": 0,
     "genre": "Lifestyle",
     "price": "무료",
     "description": "강의를 듣다 떠오른 질문을 흘려보내지 않게 해 주는 학습 노트입니다.\n질문을 쉬운 말로 바로 적고, 그 시점의 메모와 함께 남겨 두었다가, 답을 찾아 내 말로 정리하면 배운 점이 됩니다.\n\n빠른 질문\n툴바의 질문 추가 버튼이나 Command Shift N으로 입력 창을 띄웁니다. 시점은 지금 시각으로 자동으로 채워지고, Return으로 저장하거나 Command Return으로 저장하고 바로 다음 질문을 적을 수 있습니다.\n\n질문 목록\n원질문 아래에 꼬리질문이 들여쓰기로 쌓입니다. 아직 풀지 못한 질문과 해결한 질문이 색으로 구분되고, 미해결만 모아 볼 수도 있습니다.\n\n타임블록 메모\n강의 하나를 여러 시간 블록으로 나눠 블록마다 메모합니다. 질문은 그 시점에 맞춰 블록 옆에 표시되고, 누르면 바로 그 질문으로 이동합니다. 블록 밖 시각에 질문을 남기면 블록이 알아서 추가됩니다.\n\n질문 상세\n해결 여부, 배운 점에 넣을지, 시점, 내가 정리한 답, 원질문과 꼬리질문을 한곳에서 다룹니다.\n\nAI로 답 찾기\n질문 다듬기, 답 찾기, 답 되묻기, 꼬리질문 뽑기, 내 답 채점받기까지 다섯 단계 프롬프트를 강의 이름과 그 시점의 메모를 채워 클립보드에 복사합니다. 쓰던 AI 서비스에 붙여 넣기만 하면 됩니다. 앱이 직접 외부로 보내는 것은 없습니다.\n\n한눈에 보기\n강의 요약에서는 던질 질문과 배운 점, 메모만 모아 복습 노트처럼 읽습니다. 그래프에서는 원질문에서 꼬리질문으로 생각이 어떻게 뻗어 갔는지 확인하고, 타임블록 모아보기에서는 언제 무엇을 배웠는지 시간순으로 훑어봅니다.\n\n학습 상태\n강의를 듣기 전의 나, 강의를 마친 뒤 되고 싶은 나, 배우고 싶은 것을 적어 두고 비교해 볼 수 있습니다.\n\n대화 마크다운 가져오기\n제목과 섹션, 화자별 발화로 된 마크다운을 가져오면 강의와 질문, 답으로 나눠 넣어 줍니다.\n\n글씨 크기는 Command 더하기와 빼기로 조절할 수 있습니다.\n\n개인정보\n계정이 없습니다. 기록은 기기에 저장되고, iCloud에 로그인되어 있으면 내 iCloud를 통해서만 내 기기들 사이에 동기화됩니다. 개발자는 내 기록을 볼 수 없습니다.\n\nMac, iPhone, iPad에서 함께 쓸 수 있고, 기록은 iCloud로 동기화됩니다.\nmacOS 14 이상, iOS 18 및 iPadOS 18 이상에서 사용할 수 있습니다.\n\n구독 안내\n질문노트 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.\n이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보처리방침: https://m1zz.github.io/LectureQ/privacy.html",
     "seller": "hyunho lee",
-    "version": "2026.50.2",
+    "version": "2026.51.1",
     "url": "https://apps.apple.com/kr/app/%EC%A7%88%EB%AC%B8%EB%85%B8%ED%8A%B8-%EC%88%98%EC%97%85-%ED%95%84%EA%B8%B0%EC%99%80-%EB%B3%B5%EC%8A%B5-%EC%8B%9C%ED%97%98%EA%B3%B5%EB%B6%80/id6794597095?uo=4",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/83/d9/1583d9ba-0276-d03a-d8ac-d8d96b92a7fa/iphone-01-list.png/320x480bb.jpg",
