@@ -236,6 +236,10 @@ BOOTSTRAP = re.compile(r"LeeoKit\.bootstrap\(([^)]*)\)")
 # 확장 안에서 self 로 부르면 점 없이 쓴다(모찌모 `leeoCelebrations(appName:)`)
 LEEO_WHATS_NEW = re.compile(r"\bleeoCelebrations\(|\bleeoUpdateBanner\(")
 LEEO_WHATS_NEW_SINCE = (3, 69)
+# 내 다른 앱 소개 — LeeoKit v3.87 부터 `LeeoSupportSection` 이 "함께 쓰는 앱" 줄(LeeoFamilySettingsRow)을 저절로 단다.
+# `showFamily: false` 로 끈 앱은 따로 둔 LeeoFamily 줄이 있어 위 패턴이 잡는다.
+LEEO_FAMILY_ROW = re.compile(r"\bLeeoSupportSection\b(?![^\n]*showFamily:\s*false)")
+LEEO_FAMILY_SINCE = (3, 87)
 
 
 def find_projects():
@@ -292,6 +296,7 @@ def scan_source(root, exclude_roots):
     tests = 0
     crash_by_bootstrap = False
     leeo_update = False
+    leeo_family = False
     for path in swift_files(root, exclude_roots):
         try:
             text = open(path, errors="ignore").read()
@@ -325,6 +330,7 @@ def scan_source(root, exclude_roots):
             mk["shareImage"] = mk["shareImage"] or SHARE_IMAGE.search(code) is not None
         mk["shareVideo"] = mk["shareVideo"] or SHARE_VIDEO.search(code) is not None
         leeo_update = leeo_update or LEEO_WHATS_NEW.search(code) is not None
+        leeo_family = leeo_family or LEEO_FAMILY_ROW.search(code) is not None
         for args in BOOTSTRAP.findall(text):
             if "diagnostics: false" not in args:
                 crash_by_bootstrap = True
@@ -338,6 +344,8 @@ def scan_source(root, exclude_roots):
     top = os.popen("git -C '%s' rev-parse --show-toplevel 2>/dev/null" % root).read().strip() or root
     if leeo_update and (leeokit_version(top) or (0,)) >= LEEO_WHATS_NEW_SINCE:
         found["comms"]["whatsNew"] = True
+    if leeo_family and (leeokit_version(top) or (0,)) >= LEEO_FAMILY_SINCE:
+        found["more"]["family"] = True
     locales = set()
     for dp, ds, fs in os.walk(top):
         ds[:] = [d for d in ds if d not in SKIP_DIRS and d != ".build"]
