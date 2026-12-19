@@ -1,0 +1,31 @@
+{
+  "allTasks": [],
+  "appStoreId": "6846082938",
+  "appStoreUrl": "https://apps.apple.com/kr/app/id6846082938",
+  "bundleId": "com.leeo.hapryu",
+  "categories": [
+    "라이프스타일",
+    "여행"
+  ],
+  "currentVersion": "2026.50.3",
+  "folderId": "tripmates",
+  "githubRepo": "https://github.com/M1zz/Hapryu",
+  "localProjectPath": "",
+  "minimumOS": "17.0",
+  "name": "일행",
+  "nameEn": "Tripmates",
+  "nextTasks": [],
+  "notes": "[2026-12-20 인스타 프로필 링크 페이지에 넣으며 추가] 스토어명: 일행: 같이 가는 여행 플래너 (2026-12-12 출시)",
+  "priority": "medium",
+  "recentlyCompleted": [],
+  "sharedModules": [],
+  "stats": {
+    "done": 0,
+    "inProgress": 0,
+    "todo": 0,
+    "notStarted": 0,
+    "totalTasks": 0
+  },
+  "status": "active",
+  "supportUrl": "https://m1zz.github.io/tripmates-site/support.html"
+}

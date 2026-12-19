@@ -1007,6 +1007,12 @@ try {{
   .fp span {{ min-width: 0; }}
   .fp b, .fp small {{ display: block; line-height: 1.35; }}
   .fp small {{ color: var(--muted); font-size: .84rem; margin-top: 2px; }}
+  @media (max-width: 640px) {{  /* 폰: 아이콘과 이름만 세 칸으로 — 글에서 본 앱을 한눈에 찾게 */
+    .fp-list {{ grid-template-columns: repeat(3, 1fr); gap: 8px; }}
+    .fp {{ flex-direction: column; gap: 8px; padding: 12px 6px; text-align: center; }}
+    .fp small {{ display: none; }}
+    .fp b {{ font-size: .84rem; }}
+  }}
 
   /* 문제 목차 */
   .toc {{
