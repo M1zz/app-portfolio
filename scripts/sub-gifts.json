@@ -311,6 +311,46 @@
       "tierName": "Pro"
     }
   ],
+  "com.family.FamilyBank": [
+    {
+      "grantsProductID": "com.family.FamilyBank.plus.monthly",
+      "productID": "com.family.FamilyBank.gift.plus.monthly",
+      "term": "month",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.family.FamilyBank.plus.yearly",
+      "productID": "com.family.FamilyBank.gift.plus.yearly",
+      "term": "year",
+      "tierName": "Plus"
+    },
+    {
+      "grantsProductID": "com.family.FamilyBank.pro.monthly",
+      "productID": "com.family.FamilyBank.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.family.FamilyBank.pro.yearly",
+      "productID": "com.family.FamilyBank.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
+  "com.family.familycourt": [
+    {
+      "grantsProductID": "com.family.familycourt.pro.monthly",
+      "productID": "com.family.familycourt.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.family.familycourt.pro.yearly",
+      "productID": "com.family.familycourt.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
   "com.lectureq.LectureQ": [
     {
       "grantsProductID": "com.lectureq.LectureQ.plus.monthly",

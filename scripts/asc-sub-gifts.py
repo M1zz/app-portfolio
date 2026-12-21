@@ -105,7 +105,8 @@ def main():
             subs += asc.all("/v1/subscriptionGroups/%s/subscriptions?limit=50&fields[subscriptions]=productId,subscriptionPeriod,state" % g["id"])
         subs = [s for s in subs if s["attributes"]["subscriptionPeriod"] in TERM
                 and s["attributes"]["state"] == "APPROVED"
-                and not any(x in s["attributes"]["productId"] for x in ("forever", "family"))]
+                # 번들 이름(com.family.FamilyBank)이 아니라 상품 ID 의 꼬리만 본다 — 가족 · 평생 패스를 뺀다
+                and not any(x in gift_id(bundle, s["attributes"]["productId"])[1].lower() for x in ("forever", "family"))]
         if not subs:
             continue
         iaps = {x["attributes"]["productId"]: x for x in asc.all("/v1/apps/%s/inAppPurchasesV2?limit=200&fields[inAppPurchases]=productId,name" % app["id"])}
