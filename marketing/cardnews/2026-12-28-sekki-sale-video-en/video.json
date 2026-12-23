@@ -1,0 +1,13 @@
+{
+  "source": "source.mp4",
+  "bg": ["#E2703A", "#A83A08"],
+  "accent": "#B23F0A",
+  "cuts": [
+    {"from": 0.0, "to": 3.2, "caption": "One photo = *meal logged*"},
+    {"from": 5.3, "to": 7.6, "caption": "Sorted by *the time you ate*"},
+    {"from": 7.8, "to": 10.4, "caption": "*One meal a day* keeps the streak"},
+    {"from": 10.4, "to": 13.3, "caption": "Looking for you if you *quit every food diary*"}
+  ],
+  "end": {"icon": "icon.png", "name": "Sekki", "title": "Snap meals,\nkeep your streak", "what": "Plus Lifetime", "now": "$0.99", "was": "$4.99",
+          "until": "Until Jan 3", "note": "Logging meals is free", "seconds": 3.5}
+}
