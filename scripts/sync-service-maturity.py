@@ -268,6 +268,9 @@ def pick_root(roots):
     같으면 짧은 경로(한글은 NFC 로 맞춰 센다 — 맥 폴더 이름은 NFD 일 수 있어 글자 수가 달라진다)."""
     if not roots:
         return None
+    # 워크트리(.git 이 파일)는 본 레포의 커밋 기록을 같이 보여 줘 "가장 최근" 으로 뽑히지만, 파일은 옛 실험 그대로다.
+    # 본 레포(.git 이 폴더)가 있으면 그것으로만 잰다.
+    roots = [r for r in roots if os.path.isdir(os.path.join(r, ".git"))] or roots
     def key(r):
         t = os.popen("git -C '%s' log -1 --format=%%ct 2>/dev/null" % r).read().strip()
         return (-(int(t) if t.isdigit() else 0), len(unicodedata.normalize("NFC", r)))
