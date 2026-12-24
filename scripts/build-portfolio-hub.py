@@ -3628,7 +3628,15 @@ def _unless_mac_only(fn):
     return lambda a: NA if _mac_only(a) else fn(a)
 
 
-_restore = _if_sells(_src("money", "restore"))
+def _restore(a):
+    """되찾을 것(평생권 · 구독)을 팔 때만 묻는다. 팁 · 선물은 쓰고 없어지는 상품이라 복원할 것이 없다 —
+    소스에 페이월 · 등급 · 무료 문턱 · 평생권이 하나도 없으면 해당 없음."""
+    if not _sells(a):
+        return NA
+    money = mat(a).get("money") or {}
+    if money.get("restore") is False and not any(money.get(k) for k in ("paywall", "tiers", "freeGate", "foreverPass")):
+        return NA
+    return money.get("restore")
 
 
 def _tip_jar(a):

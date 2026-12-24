@@ -76,7 +76,9 @@ SRC = {
                      r"cloudKitDatabase:\s*\.(?:private|automatic)|"
                      r"NSUbiquitousKeyValueStore|CKSyncEngine",
         "tips": r"import TipKit",
-        "onboarding": r"(?:struct|class) \w*Onboarding\w*|hasSeenOnboarding|hasCompletedOnboarding",
+        # 첫 화면을 Welcome 이라 부르는 앱도 있다(인생 맛집 · 서로나침반) — 처음 연 사람에게 앱이 무엇인지 알리는 화면이면 센다
+        "onboarding": r"(?:struct|class) \w*Onboarding\w*|hasSeenOnboarding|hasCompletedOnboarding|"
+                      r"struct Welcome\w*\s*:\s*View|onboarding_completed",
         "backup": r"\.fileExporter\(|exportBackup|UIDocumentPickerViewController\(forExporting",
     },
     # 접근성 — App Store 접근성 정보 9개 항목(VoiceOver · 음성 제어 · 큰 텍스트 · 다크 인터페이스 · 색상 없이 구별 ·
