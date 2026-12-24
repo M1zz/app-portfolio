@@ -4,6 +4,7 @@
 사용법:
   python3 scripts/sync-global-reach.py               # App Store 조회 후 기록
   python3 scripts/sync-global-reach.py --from x.json # 미리 받은 조회 결과로 기록 (재조회 생략)
+  python3 scripts/sync-global-reach.py --missing     # 영어가 빠졌다고 적힌 앱만 다시 (매일 밤)
 
 수명주기(lifecycle)가 '시장에서 어디까지 왔나'라면, 글로벌 지원은 '어디까지 닿을 수 있나'다.
 판정 근거는 App Store가 공개하는 사실만 쓴다.
@@ -98,6 +99,8 @@ def classify(raw):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="src", help="미리 받은 조회 결과 JSON {slug: raw}")
+    ap.add_argument("--missing", action="store_true",
+                    help="영어 소개나 앱 영어가 없다고 적힌 앱만 다시 잰다 — 매일 밤용(전체는 한 시간 넘게 걸린다)")
     args = ap.parse_args()
     cached = json.load(open(args.src, encoding="utf-8")) if args.src else {}
 
@@ -107,6 +110,10 @@ def main():
             app = json.load(fh)
         if not app.get("appStoreId") or (app.get("lifecycle") or {}).get("stage") == 0:
             continue
+        if args.missing:
+            g = app.get("globalReach") or {}
+            if g.get("englishPage") and "EN" in (g.get("languages") or []) and len(g["languages"]) >= 2:
+                continue
         raw = cached.get(slug) or fetch(app["appStoreId"])
         if not raw.get("stores"):
             print("  %-24s 스토어 조회 결과 없음 — 건너뜀" % slug)
