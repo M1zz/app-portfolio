@@ -1,0 +1,13 @@
+{
+  "source": "source.mp4",
+  "bg": ["#2FA37A", "#0B5A44"],
+  "accent": "#0B7A55",
+  "cuts": [
+    {"from": 2.5, "to": 5.5, "caption": "Clothes again? *20 days left*"},
+    {"from": 8.6, "to": 9.9, "caption": "Bought it? *The cooldown starts*"},
+    {"from": 11.3, "to": 14.4, "caption": "Bought it? *The cooldown starts*"},
+    {"from": 15.6, "to": 18.8, "caption": "Looking for you if *payday never lasts*"}
+  ],
+  "end": {"icon": "icon.png", "name": "CoolTime", "title": "A cooldown for\nimpulse buys", "what": "Plus Lifetime", "now": "$0.99", "was": "$4.99",
+          "until": "Until Jan 3", "note": "5 cooldowns are free", "seconds": 3.5}
+}
