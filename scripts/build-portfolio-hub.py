@@ -3870,8 +3870,15 @@ CHECK_HELP = {"appEn": "앱 화면을 영어로 쓸 수 있습니다.",
 
 
 def checklist(app):
-    """{키: (등급, 분류, 이름, 값)} — CHECKLIST 순서."""
-    return {k: (t, c, n, fn(app)) for t, c, k, n, fn in CHECKLIST}
+    """{키: (등급, 분류, 이름, 값)} — CHECKLIST 순서.
+    앱 JSON 의 `maturityNotApplicable`({키: 이유})에 적힌 항목은 그 앱에 일부러 두지 않는 것이라 해당 없음으로 본다
+    (예: 유아 앱의 리뷰 요청). 사람이 정해서 적는다 — 나중에 갖추면 있음이 그대로 보인다."""
+    skip = app.get("maturityNotApplicable") or {}
+    out = {}
+    for t, c, k, n, fn in CHECKLIST:
+        v = fn(app)
+        out[k] = (t, c, n, NA if k in skip and v is False else v)
+    return out
 
 
 def todo_of(app):

@@ -67,7 +67,7 @@
     "storefronts": 18,
     "storefrontsChecked": 18,
     "basis": "앱 언어 EN, KO · 미국 스토어 소개 영어 · 주요 18개국 중 18곳 판매",
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-24"
   },
   "usStore": {
     "available": true,
@@ -81,22 +81,22 @@
     "set": true,
     "reachable": true,
     "intro": true,
-    "screens": false,
+    "screens": true,
     "video": false,
     "tryIt": false,
-    "scenario": false,
+    "scenario": true,
     "steps": false,
     "proof": false,
-    "storeLink": false,
-    "ogImage": false,
+    "storeLink": true,
+    "ogImage": true,
     "english": true,
     "urlEn": "https://m1zz.github.io/Jomul/en/",
-    "evaluatedAt": "2026-12-08"
+    "evaluatedAt": "2026-12-25"
   },
   "serviceMaturity": {
     "source": true,
     "feedback": {
-      "inAppFeedback": false,
+      "inAppFeedback": true,
       "mailContact": false,
       "instagram": false,
       "reviewPrompt": false,
@@ -108,7 +108,7 @@
       "killSwitch": false,
       "leeoKit": true,
       "crashLoop": false,
-      "tests": false,
+      "tests": true,
       "privacyManifest": true
     },
     "ux": {
@@ -160,7 +160,7 @@
       "discount": false,
       "tipJar": true,
       "tipAsk": false,
-      "gift": false,
+      "gift": true,
       "subscription": true,
       "trial": false,
       "graduation": false,
@@ -190,9 +190,9 @@
       "haptics": true,
       "preflight": false,
       "appSpec": true,
-      "family": false,
+      "family": true,
       "fold": false,
-      "uiTests": false,
+      "uiTests": true,
       "swiftlint": false,
       "ci": false
     },
@@ -202,7 +202,7 @@
       "offerCode": false,
       "invite": false,
       "installNudge": false,
-      "shareApp": false,
+      "shareApp": true,
       "shareImage": false,
       "shareVideo": false,
       "storeCopy": true,
@@ -223,7 +223,7 @@
     },
     "counts": {
       "accessibilityLabels": 64,
-      "testFiles": 0
+      "testFiles": 7
     },
     "data": {
       "storeOpenSafe": "na",
@@ -241,6 +241,14 @@
       "host": "m1zz.github.io",
       "status": 200
     },
-    "evaluatedAt": "2026-12-11"
+    "evaluatedAt": "2026-12-25"
+  },
+  "maturityNotApplicable": {
+    "reviewPrompt": "유아 앱 — 아이 화면에 바깥으로 이어지는 것을 띄우지 않고, 모으는 정보가 없다 (사용자 결정 2026-12-25)",
+    "analytics": "유아 앱 — 아이 화면에 바깥으로 이어지는 것을 띄우지 않고, 모으는 정보가 없다 (사용자 결정 2026-12-25)",
+    "crash": "유아 앱 — 아이 화면에 바깥으로 이어지는 것을 띄우지 않고, 모으는 정보가 없다 (사용자 결정 2026-12-25)",
+    "whatsNew": "유아 앱 — 아이 화면에 바깥으로 이어지는 것을 띄우지 않고, 모으는 정보가 없다 (사용자 결정 2026-12-25)",
+    "darkMode": "그림으로 그린 장난감 세상이라 화면 색이 정해져 있다 (사용자 결정 2026-12-25)",
+    "onboarding": "글을 못 읽는 아이가 쓴다 — 목장 하나에서 시작해 세상이 넓어지는 것이 안내다 (사용자 결정 2026-12-25)"
   }
 }
