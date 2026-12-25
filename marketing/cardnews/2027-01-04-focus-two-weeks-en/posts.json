@@ -1,0 +1,159 @@
+[
+ {
+  "date": "2027-01-04",
+  "app": "goldweek",
+  "tag": "mlk",
+  "title": "2 PTO days, 5 days off in January",
+  "head": "2 PTO days.\n5 days off.",
+  "shot": "골드위크/02-recommend",
+  "top": 60,
+  "text": "New year, new PTO balance.\n\nTake Jan 19 and 20 off, right after MLK Day, and you get 5 days in a row for 2 days of leave.\n\nGoldweek finds the next ones for you, holiday by holiday."
+ },
+ {
+  "date": "2027-01-05",
+  "app": "catchslide",
+  "tag": "search",
+  "title": "Find a slide by one word",
+  "head": "One word.\nThat slide.",
+  "shot": "장표스냅/05-search",
+  "top": 330,
+  "text": "You remember one word from that slide. Not the date, not the lecture.\n\nCatchSlide reads the text on every slide you photograph, so that one word is enough to bring it back weeks later."
+ },
+ {
+  "date": "2027-01-06",
+  "app": "sekki",
+  "tag": "streak",
+  "title": "A streak that survives a missed lunch",
+  "head": "Missed lunch?\nStill day 21.",
+  "shot": "세끼/03-stats",
+  "top": 130,
+  "text": "The food diary usually ends the day you miss lunch.\n\nIn Sekki, one meal a day keeps the streak going, and your total days logged never go down. It counts what you did, not what you skipped."
+ },
+ {
+  "date": "2027-01-07",
+  "app": "goldweek",
+  "tag": "left",
+  "title": "How much PTO is left, exactly",
+  "head": "How much PTO\nis left?",
+  "shot": "골드위크/01-home",
+  "top": 130,
+  "text": "\"I think I have about 12 days left.\"\n\nGoldweek keeps used, planned and left on one screen, down to half and quarter days, so you know before you book."
+ },
+ {
+  "date": "2027-01-08",
+  "app": "catchslide",
+  "tag": "straight",
+  "title": "Shot from the side, straight anyway",
+  "head": "Bad seat.\nStraight slide.",
+  "shot": "장표스냅/03-slide",
+  "top": 860,
+  "before": "장표스냅/before.jpg",
+  "text": "You got the seat by the wall, so every slide you photograph leans.\n\nCatchSlide finds the four corners while you aim and flattens the slide as if you were facing it head on."
+ },
+ {
+  "date": "2027-01-09",
+  "app": "sekki",
+  "tag": "onephoto",
+  "title": "One photo, filed for you",
+  "head": "One photo.\nMeal logged.",
+  "shot": "세끼/01-feed",
+  "top": 1180,
+  "text": "No searching for \"rice, 1 bowl\".\n\nTake one photo before you eat. Sekki looks at the time and files it under breakfast, lunch, dinner or a snack. That's the whole entry."
+ },
+ {
+  "date": "2027-01-10",
+  "app": "goldweek",
+  "tag": "presidents",
+  "title": "Presidents' Day, stretched to 5 days",
+  "head": "Feb 16 + 17\n= 5 days off",
+  "shot": "골드위크/02-recommend",
+  "top": 960,
+  "text": "The next one after MLK: Presidents' Day.\n\nTake Feb 16 and 17 off and you're away from Saturday to Wednesday. 2 days of leave, 5 days in a row.\n\nGoldweek puts it on your schedule in one tap."
+ },
+ {
+  "date": "2027-01-11",
+  "app": "catchslide",
+  "tag": "silent",
+  "title": "No shutter sound in the lecture",
+  "head": "No shutter sound.\nNobody turns.",
+  "shot": "장표스냅/04-detail",
+  "top": 130,
+  "text": "The room is quiet, the slide is good, and your phone goes CLICK.\n\nCatchSlide has no shutter sound. It skips blurry shots and keeps every slide from the same talk together.",
+  "parts": [
+   [
+    330,
+    1010
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "app": "sekki",
+  "tag": "pace",
+  "title": "How long does your lunch take?",
+  "head": "How long does\nlunch take you?",
+  "shot": "세끼/03-stats",
+  "top": 1960,
+  "text": "Do you know how many minutes your lunch takes?\n\nTake a photo before you eat and one after, and Sekki shows how long the meal took, then your usual pace for each meal."
+ },
+ {
+  "date": "2027-01-13",
+  "app": "goldweek",
+  "tag": "lastcall",
+  "title": "MLK weekend, last call",
+  "head": "3 days off,\nor 5?",
+  "shot": "골드위크/03-calendar",
+  "top": 130,
+  "text": "MLK Day is this Monday, so you already have 3 days off.\n\nIf you can still ask for Tuesday and Wednesday, it's 5.\n\nGoldweek shows this for every holiday, early enough to ask."
+ },
+ {
+  "date": "2027-01-14",
+  "app": "catchslide",
+  "tag": "memo",
+  "title": "Write it on the slide",
+  "head": "\"This is on\nthe final.\"",
+  "shot": "장표스냅/06-memo",
+  "top": 860,
+  "text": "\"This will be on the exam.\"\n\nWrite that on the slide itself, not on a page you'll lose. In CatchSlide the note stays with the slide, and you can find it again by searching.",
+  "parts": [
+   [
+    900,
+    1720
+   ],
+   [
+    2230,
+    2740
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "app": "sekki",
+  "tag": "finish",
+  "title": "The before photo sets the reminder",
+  "head": "Before photo.\nAfter? Reminded.",
+  "shot": "세끼/02-detail",
+  "top": 130,
+  "text": "You took the \"before\" photo, ate, and forgot the rest.\n\nIn Sekki the before photo sets a reminder. When it arrives, you mark the meal finished right there, without opening the app."
+ },
+ {
+  "date": "2027-01-16",
+  "app": "goldweek",
+  "tag": "countries",
+  "title": "Holidays in 42 countries",
+  "head": "Your holidays,\nnot just the US",
+  "shot": "골드위크/03-calendar",
+  "top": 130,
+  "text": "Most \"best PTO dates\" lists are for one country.\n\nGoldweek has public holidays for 42, down to the state or region where they differ. Yours isn't there? Add your own."
+ },
+ {
+  "date": "2027-01-17",
+  "app": "catchslide",
+  "tag": "photos",
+  "title": "From a messy camera roll to one deck",
+  "head": "5 lecture photos.\nOne deck.",
+  "shot": "장표스냅/01-share",
+  "top": 130,
+  "text": "Your camera roll is already full of lecture photos? Good.\n\nSelect them in Photos and share them to CatchSlide. They get straightened, sorted by the time you took them, and filed as one presentation."
+ }
+]
