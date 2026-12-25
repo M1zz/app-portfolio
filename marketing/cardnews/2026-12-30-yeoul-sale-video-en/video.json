@@ -1,0 +1,13 @@
+{
+  "source": "source.mp4",
+  "bg": ["#3E8573", "#1B463C"],
+  "accent": "#2E6B5E",
+  "cuts": [
+    {"from": 0.2, "to": 3.1, "caption": "3 days close, *5 months far*"},
+    {"from": 3.1, "to": 6.4, "caption": "A long gap folds into *1 yr 9 mo*"},
+    {"from": 9.0, "to": 11.4, "caption": "Tap a moment for *its photo*"},
+    {"from": 11.4, "to": 13.8, "caption": "Looking for you if *the years blur*"}
+  ],
+  "end": {"icon": "icon.png", "name": "Yeoul", "title": "A timeline with\nreal distances", "what": "Plus Lifetime", "now": "$0.99", "was": "$4.99",
+          "until": "Until Jan 3", "note": "2 timelines are free", "seconds": 3.5}
+}
