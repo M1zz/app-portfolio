@@ -1,0 +1,43 @@
+{
+  "source": "source.mp4",
+  "crop": [
+    0,
+    924,
+    1206,
+    1560
+  ],
+  "width": 940,
+  "bg": [
+    "#4A5BD8",
+    "#232E86"
+  ],
+  "accent": "#3B4CCA",
+  "cuts": [
+    {
+      "from": 4.3,
+      "to": 7.4,
+      "caption": "They ask. *You pick a reply*"
+    },
+    {
+      "from": 8.5,
+      "to": 11.3,
+      "caption": "*Your reply* steers the talk"
+    },
+    {
+      "from": 11.3,
+      "to": 13.25,
+      "caption": "For when you *freeze up*"
+    }
+  ],
+  "end": {
+    "icon": "icon.png",
+    "name": "Malmun",
+    "title": "Say it before\nyou freeze up",
+    "what": "Plus Lifetime",
+    "now": "$0.99",
+    "was": "$4.99",
+    "until": "Until Jan 3",
+    "note": "Basics and casual chat are free",
+    "seconds": 3.5
+  }
+}
