@@ -597,6 +597,20 @@
       "tierName": "Pro"
     }
   ],
+  "com.leeo.focuslog": [
+    {
+      "grantsProductID": "com.leeo.focuslog.pro.monthly",
+      "productID": "com.leeo.focuslog.gift.pro.monthly",
+      "term": "month",
+      "tierName": "Pro"
+    },
+    {
+      "grantsProductID": "com.leeo.focuslog.pro.yearly",
+      "productID": "com.leeo.focuslog.gift.pro.yearly",
+      "term": "year",
+      "tierName": "Pro"
+    }
+  ],
   "com.leeo.geusaie": [
     {
       "grantsProductID": "com.leeo.geusaie.pro.monthly",
