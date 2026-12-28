@@ -1,0 +1,5 @@
+{"source":"source.mp4","bg":["#4A6CF0","#1F37A8"],"accent":"#2F50D8",
+ "cuts":[{"from":0.6,"to":3.6,"caption":"Bad seat? *Straight slide.*"},
+ {"from":6.9,"to":9.6,"caption":"Every lecture *in its own deck*"},
+ {"from":10.2,"to":14.2,"caption":"Find a slide by *one word* on it"}],
+ "end":{"icon":"icon.png","name":"CatchSlide","title":"Stop losing slides\nin your camera roll","what":"Free to start","seconds":3.0}}
