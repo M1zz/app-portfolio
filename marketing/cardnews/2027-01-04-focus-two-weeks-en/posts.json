@@ -35,8 +35,8 @@
   "tag": "left",
   "title": "How much PTO is left, exactly",
   "head": "How much PTO\nis left?",
-  "shot": "골드위크/01-home",
-  "top": 130,
+  "shot": "골드위크/01-home", "file": "status-jan.png",
+  "top": 190,
   "text": "\"I think I have about 12 days left.\"\n\nGoldweek keeps used, planned and left on one screen, down to half and quarter days, so you know before you book."
  },
  {
@@ -104,7 +104,7 @@
   "head": "3 days off,\nor 5?",
   "shot": "골드위크/03-calendar",
   "top": 130,
-  "text": "MLK Day is this Monday, so you already have 3 days off.\n\nIf you can still ask for Tuesday and Wednesday, it's 5.\n\nGoldweek shows this for every holiday, early enough to ask."
+  "text": "MLK Day is Monday, Jan 18, so you already have 3 days off.\n\nIf you can still ask for Tuesday and Wednesday, it's 5.\n\nGoldweek shows this for every holiday, early enough to ask."
  },
  {
   "date": "2027-01-14",
@@ -144,7 +144,8 @@
   "head": "Your holidays,\nnot just the US",
   "shot": "골드위크/03-calendar",
   "top": 130,
-  "text": "Most \"best PTO dates\" lists are for one country.\n\nGoldweek has public holidays for 42, down to the state or region where they differ. Yours isn't there? Add your own."
+  "text": "Most \"best PTO dates\" lists are for one country.\n\nGoldweek has public holidays for 42, down to the state or region where they differ. Yours isn't there? Add your own.",
+  "flags": true
  },
  {
   "date": "2027-01-17",

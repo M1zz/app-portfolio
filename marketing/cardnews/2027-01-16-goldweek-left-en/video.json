@@ -1,0 +1,5 @@
+{"source":"left.mp4","bg":["#F7B32B","#E8890C"],"accent":"#C96A00",
+ "cuts":[{"from":3.3,"to":6.3,"caption":"Long weekend: *2 PTO → 5 off*"},
+ {"from":8.0,"to":10.6,"caption":"One more? *Presidents' Day*"},
+ {"from":18.2,"to":22.6,"caption":"4 planned, *11 days left*"}],
+ "end":{"icon":"icon.png","name":"Goldweek","title":"Longer breaks\nfrom fewer PTO days","what":"Free to start","seconds":3.0}}
